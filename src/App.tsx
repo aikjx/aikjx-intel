@@ -203,17 +203,17 @@ export function App() {
                 <span className="whitespace-nowrap font-mono text-sm font-bold tracking-tight">
                   AI科级星 · AIKJX.com
                 </span>
-                <span className="hidden whitespace-nowrap rounded-md border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 sm:inline-block dark:text-emerald-400">
+                <span className="hidden whitespace-nowrap rounded-md border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 xl:inline-block dark:text-emerald-400">
                   10m 企业级自动同步
                 </span>
               </div>
-              <p className="hidden truncate text-[11px] text-slate-500 lg:block">
+              <p className="hidden truncate text-[11px] text-slate-500 xl:block">
                 所有人的 AI 网 · 12 月 AI / 科技 / 物理 / 数学融合与 Git 历史归档
               </p>
             </div>
           </div>
 
-          <nav className="hidden shrink-0 items-center gap-1 md:flex">
+          <nav className="hidden shrink-0 items-center gap-1 lg:flex">
             {navItems.map(({ key, label, icon: Icon }) => (
               <button
                 key={key}
@@ -252,8 +252,8 @@ export function App() {
           </div>
         </div>
 
-        {/* Mobile Nav */}
-        <div className="flex gap-1 overflow-x-auto border-t border-slate-200/70 px-4 py-2 md:hidden dark:border-slate-800">
+        {/* Mobile / Tablet Nav */}
+        <div className="flex gap-1 overflow-x-auto border-t border-slate-200/70 px-4 py-2 lg:hidden dark:border-slate-800">
           {navItems.map(({ key, label }) => (
             <button
               key={key}
