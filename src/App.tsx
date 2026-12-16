@@ -192,13 +192,13 @@ export function App() {
                   AI Daily Auto-Sync
                 </span>
               </div>
-              <p className="hidden text-[11px] text-slate-500 sm:block">
+              <p className="hidden truncate text-[11px] text-slate-500 lg:block">
                 软件生态破坏性变更雷达 · 开源实战 · 数理科技图谱
               </p>
             </div>
           </div>
 
-          <nav className="hidden items-center gap-1 md:flex">
+          <nav className="hidden shrink-0 items-center gap-1 md:flex">
             {[
               { key: 'radar', label: '情报雷达', icon: Radio },
               { key: 'tools', label: '开源工具', icon: Wrench },
@@ -209,22 +209,22 @@ export function App() {
               <button
                 key={key}
                 onClick={() => setTab(key as TabKey)}
-                className={`inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-medium transition ${
+                className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-1.5 text-xs font-medium transition ${
                   tab === key
                     ? 'bg-indigo-600 text-white shadow-sm'
                     : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
                 }`}
               >
-                <Icon className="h-3.5 w-3.5" />
+                <Icon className="h-3.5 w-3.5 shrink-0" />
                 {label}
               </button>
             ))}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="flex shrink-0 items-center gap-2">
             <button
               onClick={() => setSearchOpen(true)}
-              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-indigo-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
+              className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-indigo-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
             >
               <Search className="h-3.5 w-3.5" />
               <span className="hidden sm:inline">全局搜索</span>

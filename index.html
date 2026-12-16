@@ -9,6 +9,13 @@
       content="AIKJX.com — 每日 AI 自动更新的软件破坏性变更雷达、开源工具实战库与 AI × 数学物理硬核学习平台"
     />
     <link rel="alternate" type="application/rss+xml" title="AIKJX Radar RSS" href="/rss.xml" />
+    <script>
+      try {
+        if (localStorage.getItem('aikjx-theme') !== 'light') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body class="antialiased selection:bg-indigo-500/20 selection:text-indigo-600 dark:selection:text-indigo-300">
     <div id="root"></div>

@@ -159,7 +159,7 @@ export function WatchView({
       <div>
         <div className="mb-4">
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-            `aikjx.com` 商业化订阅体系设计
+            AIKJX.com 商业化订阅体系设计
           </h2>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
             免费公开层负责聚拢硬核流量与长期 SEO，专业监控与自动化接口负责持续盈利。
