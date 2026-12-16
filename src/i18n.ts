@@ -3,12 +3,12 @@ export type Lang = 'zh' | 'en'
 export const MESSAGES = {
   zh: {
     brandTitle: 'AI科级星 · AIKJX.com',
-    brandBadge: 'AI 自动化 · 10m 同步',
-    brandSubtitle: 'AI 自动化最新技术监控 · 实战教程落地 · 极客交流网站',
-    positioningBadge: '网站与开源库定位',
-    positioningTitle: 'AI 自动化驱动的最新技术监控、教程落地与极客交流平台',
+    brandBadge: '每个人的 AI 科技星球',
+    brandSubtitle: '每个人的 AI 科技星球 · AI 自动化监控 · 教程落地 · 交流',
+    positioningBadge: 'AI科级星 · 每个人的 AI 科技星球',
+    positioningTitle: 'AI科级星：每个人的 AI 科技星球 — AI 自动化监控、实战教程落地与交流平台',
     positioningDesc:
-      '本库集成 Rust 高性能采集与检索核心（SimHash / BM25 / Aho-Corasick / SQLite WAL），每 10 分钟自动追踪 AI、科技、物理、数学前沿与破坏性变更，提供可复制的实战教程与开源工具，并支持社区交流与合规审计。',
+      '本库集成 Rust 高性能采集与检索核心（SimHash / BM25 / Aho-Corasick / SQLite WAL），每 10 分钟自动追踪 AI、世界模型、硬件芯片、科技、物理与数学前沿，提供可复制的实战教程与核心工具，并支持社区交流与合规审计。',
     pillars: [
       { label: 'AI 自动化', detail: '10 分钟无人值守采集 + 合规闸门' },
       { label: '技术监控', detail: '模型/框架破坏性变更与调价雷达' },
@@ -35,7 +35,7 @@ export const MESSAGES = {
       auditWatch: '审计链 / 我的监控',
     },
     footerText:
-      'AI科级星 (AIKJX.com) · AI 自动化技术监控、教程落地与交流网站 · Git 历史留证',
+      'AI科级星 (AIKJX.com) · 每个人的 AI 科技星球 · AI 自动化技术监控、教程落地与交流网站',
     rssLabel: 'RSS 订阅',
     githubLabel: 'GitHub 开源库',
     langToggleLabel: 'EN',
@@ -82,7 +82,7 @@ export const MESSAGES = {
       allPlatforms: '全部',
     },
     tools: {
-      title: '所有人的 AI 工具、核心网站与落地教程大全',
+      title: '每个人的 AI 工具、核心网站与落地教程大全',
       desc: '汇集全球主力大模型官网、AI 编程智能体、开源推理基建、数理科研与系统调优神器，附一键命令与避坑指南。',
       searchPlaceholder: '搜索 ChatGPT、Claude、Lean 4、vLLM...',
       all: '全部',
@@ -110,8 +110,8 @@ export const MESSAGES = {
       },
     },
     learn: {
-      title: 'AI × 数学 × 物理 · 30 年常青知识图谱与实操代码',
-      desc: '框架每两年都会换代，但线性代数、信息论、统计物理与分布式一致性 30 年不变。点击节点查看原理与可运行落地代码。',
+      title: 'AI × 数学 × 物理 · 核心原理图谱与实操代码',
+      desc: '工具与框架迭代飞快，但线性代数、信息论、热力学、硬件内存墙与分布式一致性是贯通底层的基础。点击节点查看原理与可运行代码。',
       allTracks: '全图谱',
       graphHint: '知识依赖图谱（点击任意节点切换下方精讲）',
       nodeCount: '个核心节点',
@@ -120,7 +120,7 @@ export const MESSAGES = {
       minutes: '分钟',
       intuition: '底层直觉',
       aiConnection: '与 AI / 现代工程的连接',
-      evergreen: '为什么 30 年不过时：',
+      evergreen: '底层原理与长期价值：',
       codeTitle: '可运行验证片段',
       copyCode: '复制代码',
       copied: '已复制',
@@ -181,12 +181,12 @@ export const MESSAGES = {
     },
   },
   en: {
-    brandTitle: 'AIKJX · Tech Star',
-    brandBadge: 'AI Automated · 10m Sync',
-    brandSubtitle: 'AI-Automated Tech Monitoring · Hands-On Tutorials · Community Hub',
-    positioningBadge: 'Repository & Site Mission',
+    brandTitle: 'AIKJX · Tech Planet',
+    brandBadge: 'AI Tech Planet for Everyone',
+    brandSubtitle: 'An AI Tech Planet for Everyone · Automated Monitoring · Tutorials · Discussion',
+    positioningBadge: 'AIKJX · AI Tech Planet for Everyone',
     positioningTitle:
-      'AI-Automated Platform for Real-Time Tech Monitoring, Practical Tutorials & Engineering Discussion',
+      'AIKJX: An AI Tech Planet for Everyone — Automated Tech Monitoring, Tutorials & Discussion',
     positioningDesc:
       'Powered by a Rust core engine (SimHash LSH, Okapi BM25, Aho-Corasick compliance scanner, SQLite WAL), this repository collects AI, tech, physics, and math updates every 10 minutes, delivers actionable migration guides & open-source tool tutorials, and archives every verified run in Git.',
     pillars: [
@@ -215,7 +215,7 @@ export const MESSAGES = {
       auditWatch: 'Audit Chain / Watchlist',
     },
     footerText:
-      'AIKJX.com · AI-Automated Tech Monitoring, Practical Tutorials & Engineering Community · Git Audited',
+      'AIKJX.com · An AI Tech Planet for Everyone · Automated Tech Monitoring, Tutorials & Discussion',
     rssLabel: 'RSS Feed',
     githubLabel: 'GitHub Repo',
     langToggleLabel: '中文',
@@ -290,8 +290,8 @@ export const MESSAGES = {
       },
     },
     learn: {
-      title: 'AI × Math × Physics · 30-Year Evergreen Knowledge Graph',
-      desc: 'Frameworks rotate every two years, but linear algebra, information theory, statistical physics, and distributed consensus endure. Click any node for theory & runnable code.',
+      title: 'AI × Math × Physics · Foundational Principles & Runnable Code',
+      desc: 'Frameworks rotate quickly, while linear algebra, information theory, statistical physics, memory walls, and distributed consensus anchor every system. Click any node for theory & runnable code.',
       allTracks: 'Full Graph',
       graphHint: 'Dependency Knowledge Graph (click any node to inspect)',
       nodeCount: 'core nodes',
@@ -300,7 +300,7 @@ export const MESSAGES = {
       minutes: 'min',
       intuition: 'Core Intuition',
       aiConnection: 'Connection to AI & Modern Engineering',
-      evergreen: 'Why It Endures 30 Years:',
+      evergreen: 'Core Principle & Long-Term Value:',
       codeTitle: 'Runnable Verification Snippet',
       copyCode: 'Copy Code',
       copied: 'Copied',
