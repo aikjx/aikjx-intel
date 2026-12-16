@@ -1,17 +1,20 @@
 import { useState } from 'react'
 import { MessageSquarePlus, ThumbsUp, User } from 'lucide-react'
+import { MESSAGES, type Lang } from '../i18n'
 import type { DiscussionNote } from '../types/intel'
 
 interface TalkViewProps {
+  lang: Lang
   notes: DiscussionNote[]
   targets: Array<{ id: string; title: string }>
   onAddNote: (targetId: string, author: string, content: string) => void
   onUpvote: (id: string) => void
 }
 
-export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps) {
+export function TalkView({ lang, notes, targets, onAddNote, onUpvote }: TalkViewProps) {
+  const tk = MESSAGES[lang].talk
   const [targetId, setTargetId] = useState(targets[0]?.id ?? '')
-  const [author, setAuthor] = useState('技术访客')
+  const [author, setAuthor] = useState(lang === 'zh' ? '技术访客' : 'Tech Visitor')
   const [content, setContent] = useState('')
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -26,10 +29,10 @@ export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps)
       <div className="space-y-4 lg:col-span-7">
         <div>
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-            实测反馈与技术交流区
+            {tk.title}
           </h2>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-            围绕具体变更、开源工具踩坑或数理推导交流一手实测经验（演示环境已自动持久化到本地浏览器）。
+            {tk.desc}
           </p>
         </div>
 
@@ -66,7 +69,7 @@ export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps)
                   onClick={() => onUpvote(note.id)}
                   className="inline-flex items-center gap-1.5 rounded-lg border border-slate-200 px-2.5 py-1 text-xs text-slate-600 hover:border-indigo-400 hover:text-indigo-600 dark:border-slate-700 dark:text-slate-300"
                 >
-                  <ThumbsUp className="h-3.5 w-3.5" /> 有帮助 ({note.votes})
+                  <ThumbsUp className="h-3.5 w-3.5" /> {tk.helpful} ({note.votes})
                 </button>
               </div>
             </div>
@@ -81,12 +84,12 @@ export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps)
         >
           <div className="flex items-center gap-2 text-sm font-bold text-slate-900 dark:text-white">
             <MessageSquarePlus className="h-4 w-4 text-indigo-500" />
-            提交实测笔记 / 提问
+            {tk.formTitle}
           </div>
 
           <div>
             <label className="mb-1 block text-xs font-medium text-slate-600 dark:text-slate-400">
-              关联情报或知识点
+              {tk.targetLabel}
             </label>
             <select
               value={targetId}
@@ -103,7 +106,7 @@ export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps)
 
           <div>
             <label className="mb-1 block text-xs font-medium text-slate-600 dark:text-slate-400">
-              署名
+              {tk.authorLabel}
             </label>
             <input
               value={author}
@@ -114,13 +117,13 @@ export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps)
 
           <div>
             <label className="mb-1 block text-xs font-medium text-slate-600 dark:text-slate-400">
-              实测经验 / 避坑记录 / 疑问
+              {tk.contentLabel}
             </label>
             <textarea
               rows={4}
               value={content}
               onChange={(e) => setContent(e.target.value)}
-              placeholder="例如：在 RTX 3080 16GB 上开启 --enable-prefix-caching 后，多轮 Agent 首字延迟降幅明显..."
+              placeholder={tk.placeholder}
               className="w-full rounded-xl border border-slate-200 bg-slate-50 px-3 py-2 text-xs text-slate-800 outline-none focus:border-indigo-500 dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100"
             />
           </div>
@@ -129,7 +132,7 @@ export function TalkView({ notes, targets, onAddNote, onUpvote }: TalkViewProps)
             type="submit"
             className="w-full rounded-xl bg-indigo-600 py-2.5 text-xs font-semibold text-white transition hover:bg-indigo-500"
           >
-            发布实测记录
+            {tk.submit}
           </button>
         </form>
       </div>

@@ -6,6 +6,7 @@ import {
   History,
   ShieldCheck,
 } from 'lucide-react'
+import { MESSAGES, type Lang } from '../i18n'
 import type {
   AuditLogEntry,
   HistoryArchiveItem,
@@ -13,13 +14,14 @@ import type {
 } from '../types/intel'
 
 interface HistoryAuditViewProps {
+  lang: Lang
   historyItems: HistoryArchiveItem[]
   auditLogs: AuditLogEntry[]
   syncStatus: SyncStatusReport
 }
 
-const CATEGORIES: Array<'全部' | HistoryArchiveItem['category']> = [
-  '全部',
+const CATEGORIES: Array<'ALL' | HistoryArchiveItem['category']> = [
+  'ALL',
   '融合',
   'AI',
   '物理',
@@ -28,15 +30,17 @@ const CATEGORIES: Array<'全部' | HistoryArchiveItem['category']> = [
 ]
 
 export function HistoryAuditView({
+  lang,
   historyItems,
   auditLogs,
   syncStatus,
 }: HistoryAuditViewProps) {
-  const [cat, setCat] = useState<'全部' | HistoryArchiveItem['category']>('全部')
+  const th = MESSAGES[lang].history
+  const [cat, setCat] = useState<'ALL' | HistoryArchiveItem['category']>('ALL')
 
   const filtered = useMemo(
     () =>
-      cat === '全部'
+      cat === 'ALL'
         ? historyItems
         : historyItems.filter((item) => item.category === cat),
     [historyItems, cat],
@@ -51,25 +55,25 @@ export function HistoryAuditView({
             <div className="flex flex-wrap items-center gap-2">
               <Activity className="h-5 w-5 text-indigo-500" />
               <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-                企业级 10 分钟自动采集与 Git 历史归档台
+                {th.title}
               </h2>
               <span className="rounded-full border border-indigo-500/25 bg-indigo-500/10 px-2.5 py-0.5 font-mono text-xs text-indigo-600 dark:text-indigo-300">
                 {syncStatus.scheduleInterval}
               </span>
             </div>
             <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
-              {syncStatus.summaryNote}（运行批次：<code className="font-mono">{syncStatus.runId}</code>）
+              {syncStatus.summaryNote} ({th.batch} <code className="font-mono">{syncStatus.runId}</code>)
             </p>
           </div>
           <div className="flex gap-3 text-xs">
             <div className="rounded-xl border border-slate-200 px-3 py-2 dark:border-slate-800">
-              <div className="text-slate-500">历史归档数</div>
+              <div className="text-slate-500">{th.archiveCount}</div>
               <div className="font-mono text-base font-bold text-slate-900 dark:text-white">
                 {historyItems.length}
               </div>
             </div>
             <div className="rounded-xl border border-slate-200 px-3 py-2 dark:border-slate-800">
-              <div className="text-slate-500">本轮新增 / 去重</div>
+              <div className="text-slate-500">{th.deltaLabel}</div>
               <div className="font-mono text-base font-bold text-emerald-500">
                 +{syncStatus.addedCount} / {syncStatus.dedupedCount}
               </div>
@@ -115,7 +119,7 @@ export function HistoryAuditView({
             <div className="flex items-center gap-2">
               <History className="h-4 w-4 text-indigo-500" />
               <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                2026 年 12 月 Git 历史归档时间线
+                {th.timelineTitle}
               </h3>
             </div>
             <div className="flex flex-wrap gap-1">
@@ -129,7 +133,7 @@ export function HistoryAuditView({
                       : 'border border-slate-200 bg-white text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
                   }`}
                 >
-                  {c}
+                  {c === 'ALL' ? th.all : c}
                 </button>
               ))}
             </div>
@@ -164,14 +168,14 @@ export function HistoryAuditView({
                   {item.summary}
                 </p>
                 <div className="mt-3 flex items-center justify-between text-[11px] text-slate-500">
-                  <span>来源：{item.sourceName}</span>
+                  <span>{th.sourceLabel}{item.sourceName}</span>
                   <a
                     href={item.sourceUrl}
                     target="_blank"
                     rel="noreferrer"
                     className="inline-flex items-center gap-1 text-indigo-600 hover:underline dark:text-indigo-400"
                   >
-                    原文链接 <ExternalLink className="h-3 w-3" />
+                    {th.sourceLink} <ExternalLink className="h-3 w-3" />
                   </a>
                 </div>
               </article>
@@ -184,12 +188,12 @@ export function HistoryAuditView({
           <div className="flex items-center gap-2">
             <ShieldCheck className="h-4 w-4 text-emerald-500" />
             <h3 className="text-base font-bold text-slate-900 dark:text-white">
-              不可篡改哈希链审计账本
+              {th.auditTitle}
             </h3>
           </div>
           <div className="space-y-2.5 rounded-2xl border border-slate-200 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/80">
             <p className="text-xs text-slate-500">
-              每次 10 分钟定时任务运行均写入 SHA-256 前向哈希链（<code className="font-mono">audit-log.ndjson</code>）并同步到 Git 历史。
+              {th.auditDesc}
             </p>
             {auditLogs.slice(0, 8).map((entry) => (
               <div

@@ -1,7 +1,13 @@
-# AI科级星 (AIKJX.com) · 所有人的 AI · 科技 · 物理 · 数学情报网
+# AI科级星 (AIKJX.com) · AI 自动化技术监控、教程落地与交流平台
 
-> **定位**：融合 **AI、科技、物理、数学** 的前沿动态与常青原理，汇总 **核心 AI 工具与网站**，以 **高性能 Rust 核心引擎 + 每 10 分钟企业级自动采集 + Git 历史归档 + 哈希链审计** 长期稳定运营。  
-> **技术栈**：Rust (`aikjx-core` + `aikjx-cli`: SimHash LSH / Okapi BM25 / Aho-Corasick / SQLite WAL / Axum) + React 19 + TypeScript + Vite 6 + Tailwind CSS v4。
+> **仓库与网站核心定位（默认简体中文，支持右上角 `中 / EN` 一键切换）**  
+> 本库是一个 **AI 自动化驱动的最新技术内容监控、实战教程落地与技术交流网站**：  
+> - **AI 自动化**：Rust 高性能引擎（`SimHash LSH` / `Okapi BM25` / `Aho-Corasick` / `SQLite WAL`）每 10 分钟自动巡检 AI、科技、物理、数学一手信源与社交热议，通过合规验证闸门后自动写入 Git 历史并更新站点。  
+> - **最新技术内容监控**：追踪大模型发布/调价、开发框架破坏性变更、安全基线与社交热点趋势。  
+> - **教程落地**：提供核心 AI 网站与开源工具大全、一键安装/迁移命令、避坑清单，以及 AI × 数学 × 物理常青知识图谱与可运行代码。  
+> - **技术交流**：内置关联监控与教程主题的实测反馈区，沉淀可复核的一手工程经验。
+>
+> **English Summary**: *AIKJX.com (AI Tech Star)* is an AI-automated technology monitoring, hands-on tutorial implementation, and engineering discussion platform (defaults to Simplified Chinese with an instant `中 / EN` language switcher), powered by a Rust core engine and Git-audited 10-minute sync.
 
 ## Rust 高性能核心引擎 (`crates/`)
 

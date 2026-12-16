@@ -4,11 +4,13 @@ import {
   BrainCircuit,
   Flame,
   History,
+  Languages,
   MessageSquare,
   Moon,
   Radio,
   Rss,
   Search,
+  Sparkles,
   Sun,
   Wrench,
   Zap,
@@ -21,6 +23,7 @@ import historyData from './data/history-2026-12.json'
 import auditLogData from './data/audit-log.json'
 import socialPulseData from './data/social-pulse.json'
 import complianceReportData from './data/compliance-report.json'
+import { MESSAGES, type Lang } from './i18n'
 import type {
   AuditLogEntry,
   ComplianceReport,
@@ -79,6 +82,13 @@ export function App() {
   const complianceReport = complianceReportData as ComplianceReport
 
   const [tab, setTab] = useState<TabKey>('radar')
+  const [lang, setLang] = useState<Lang>(() => {
+    try {
+      return localStorage.getItem('aikjx-lang') === 'en' ? 'en' : 'zh'
+    } catch {
+      return 'zh'
+    }
+  })
   const [dark, setDark] = useState<boolean>(() => {
     try {
       return localStorage.getItem('aikjx-theme') !== 'light'
@@ -106,6 +116,17 @@ export function App() {
       return SEED_NOTES
     }
   })
+
+  const t = MESSAGES[lang]
+
+  useEffect(() => {
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en'
+    try {
+      localStorage.setItem('aikjx-lang', lang)
+    } catch {
+      // ignore
+    }
+  }, [lang])
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', dark)
@@ -160,7 +181,7 @@ export function App() {
   const discussionTargets = useMemo(
     () => [
       ...signals.map((s) => ({ id: s.id, title: s.title })),
-      ...tools.map((t) => ({ id: t.id, title: t.name })),
+      ...tools.map((tl) => ({ id: tl.id, title: tl.name })),
       ...learnNodes.map((n) => ({ id: n.id, title: n.title })),
     ],
     [signals, tools, learnNodes],
@@ -168,13 +189,13 @@ export function App() {
 
   const addNote = (targetId: string, author: string, content: string) => {
     const targetTitle =
-      discussionTargets.find((t) => t.id === targetId)?.title ?? targetId
+      discussionTargets.find((item) => item.id === targetId)?.title ?? targetId
     const next: DiscussionNote = {
       id: `note-${Date.now()}`,
       targetId,
       targetTitle,
       author,
-      role: '社区实测',
+      role: lang === 'zh' ? '社区实测' : 'Community Note',
       createdAt: new Date().toISOString().slice(0, 10),
       content,
       votes: 1,
@@ -189,13 +210,13 @@ export function App() {
   }
 
   const navItems: Array<{ key: TabKey; label: string; icon: typeof Radio }> = [
-    { key: 'radar', label: '12月雷达', icon: Radio },
-    { key: 'social', label: '社交热议', icon: Flame },
-    { key: 'tools', label: 'AI 工具网址', icon: Wrench },
-    { key: 'learn', label: '数理图谱', icon: BrainCircuit },
-    { key: 'history', label: 'Git 归档', icon: History },
-    { key: 'watch', label: '监控订阅', icon: BellRing },
-    { key: 'talk', label: '交流区', icon: MessageSquare },
+    { key: 'radar', label: t.nav.radar, icon: Radio },
+    { key: 'social', label: t.nav.social, icon: Flame },
+    { key: 'tools', label: t.nav.tools, icon: Wrench },
+    { key: 'learn', label: t.nav.learn, icon: BrainCircuit },
+    { key: 'history', label: t.nav.history, icon: History },
+    { key: 'watch', label: t.nav.watch, icon: BellRing },
+    { key: 'talk', label: t.nav.talk, icon: MessageSquare },
   ]
 
   return (
@@ -210,14 +231,14 @@ export function App() {
             <div className="min-w-0">
               <div className="flex items-center gap-2">
                 <span className="whitespace-nowrap font-mono text-sm font-bold tracking-tight">
-                  AI科级星 · AIKJX.com
+                  {t.brandTitle}
                 </span>
-                <span className="hidden whitespace-nowrap rounded-md border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 xl:inline-block dark:text-emerald-400">
-                  10m 企业级自动同步
+                <span className="hidden whitespace-nowrap rounded-md border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 2xl:inline-block dark:text-emerald-400">
+                  {t.brandBadge}
                 </span>
               </div>
-              <p className="hidden truncate text-[11px] text-slate-500 xl:block">
-                所有人的 AI 网 · 12 月 AI / 科技 / 物理 / 数学融合与 Git 历史归档
+              <p className="hidden truncate text-[11px] text-slate-500 2xl:block">
+                {t.brandSubtitle}
               </p>
             </div>
           </div>
@@ -227,7 +248,7 @@ export function App() {
               <button
                 key={key}
                 onClick={() => setTab(key)}
-                className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-1.5 text-xs font-medium transition ${
+                className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-2.5 py-1.5 text-xs font-medium transition ${
                   tab === key
                     ? 'bg-indigo-600 text-white shadow-sm'
                     : 'text-slate-600 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-slate-800'
@@ -245,10 +266,19 @@ export function App() {
               className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-indigo-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
             >
               <Search className="h-3.5 w-3.5 shrink-0" />
-              <span className="hidden sm:inline">全局搜索</span>
+              <span className="hidden sm:inline">{t.searchBtn}</span>
               <kbd className="rounded bg-slate-200/80 px-1.5 py-0.5 font-mono text-[10px] dark:bg-slate-800">
                 Ctrl K
               </kbd>
+            </button>
+
+            <button
+              onClick={() => setLang((prev) => (prev === 'zh' ? 'en' : 'zh'))}
+              className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap rounded-xl border border-slate-200 px-2.5 py-1.5 text-xs font-semibold text-slate-700 hover:border-indigo-400 hover:text-indigo-600 dark:border-slate-700 dark:text-slate-200 dark:hover:text-indigo-400"
+              aria-label="切换语言 / Switch Language"
+            >
+              <Languages className="h-3.5 w-3.5" />
+              <span>{t.langToggleLabel}</span>
             </button>
 
             <button
@@ -281,28 +311,61 @@ export function App() {
 
       {/* Main Content */}
       <main className="mx-auto max-w-7xl px-4 py-6 sm:px-6">
+        {/* Site & Repository Positioning Banner */}
+        <section className="mb-5 rounded-2xl border border-indigo-500/20 bg-gradient-to-r from-indigo-500/10 via-violet-500/5 to-emerald-500/10 p-5 dark:border-indigo-500/30 dark:bg-slate-900/70">
+          <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
+            <div className="max-w-3xl">
+              <div className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-700 dark:text-indigo-300">
+                <Sparkles className="h-3 w-3" />
+                {t.positioningBadge}
+              </div>
+              <h1 className="mt-2 text-lg font-bold text-slate-900 sm:text-xl dark:text-white">
+                {t.positioningTitle}
+              </h1>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-300">
+                {t.positioningDesc}
+              </p>
+            </div>
+            <div className="grid shrink-0 grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
+              {t.pillars.map((pillar) => (
+                <div
+                  key={pillar.label}
+                  className="rounded-xl border border-slate-200/80 bg-white/80 px-3 py-2 dark:border-slate-800 dark:bg-slate-950/70"
+                >
+                  <div className="text-xs font-bold text-indigo-600 dark:text-indigo-400">
+                    {pillar.label}
+                  </div>
+                  <div className="mt-0.5 text-[11px] text-slate-600 dark:text-slate-400">
+                    {pillar.detail}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         {/* Compact Overview Metrics */}
         <section className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">12 月融合情报</div>
+            <div className="text-xs text-slate-500">{t.stats.signals}</div>
             <div className="mt-1 font-mono text-2xl font-bold text-slate-900 dark:text-white">
               {signals.length}
             </div>
           </div>
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">核心 AI 工具与网站</div>
+            <div className="text-xs text-slate-500">{t.stats.tools}</div>
             <div className="mt-1 font-mono text-2xl font-bold text-indigo-500">
               {tools.length}
             </div>
           </div>
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">数理图谱 & Git 归档</div>
+            <div className="text-xs text-slate-500">{t.stats.learnHistory}</div>
             <div className="mt-1 font-mono text-2xl font-bold text-violet-500">
               {learnNodes.length + historyItems.length}
             </div>
           </div>
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">审计链记录 / 监控</div>
+            <div className="text-xs text-slate-500">{t.stats.auditWatch}</div>
             <div className="mt-1 font-mono text-2xl font-bold text-emerald-500">
               {auditLogs.length} / {watchedProjects.length}
             </div>
@@ -311,6 +374,7 @@ export function App() {
 
         {tab === 'radar' && (
           <RadarView
+            lang={lang}
             signals={signals}
             syncStatus={syncStatus}
             selectedId={selectedSignalId}
@@ -322,17 +386,19 @@ export function App() {
 
         {tab === 'social' && (
           <SocialPulseView
+            lang={lang}
             socialReport={socialReport}
             complianceReport={complianceReport}
           />
         )}
 
         {tab === 'tools' && (
-          <ToolsView tools={tools} highlightedId={highlightedToolId} />
+          <ToolsView lang={lang} tools={tools} highlightedId={highlightedToolId} />
         )}
 
         {tab === 'learn' && (
           <LearnGraphView
+            lang={lang}
             nodes={learnNodes}
             selectedId={selectedLearnId}
             onSelectId={setSelectedLearnId}
@@ -341,6 +407,7 @@ export function App() {
 
         {tab === 'history' && (
           <HistoryAuditView
+            lang={lang}
             historyItems={historyItems}
             auditLogs={auditLogs}
             syncStatus={syncStatus}
@@ -349,6 +416,7 @@ export function App() {
 
         {tab === 'watch' && (
           <WatchView
+            lang={lang}
             availableProjects={availableProjects}
             watchedProjects={watchedProjects}
             onToggleWatch={toggleWatch}
@@ -357,6 +425,7 @@ export function App() {
 
         {tab === 'talk' && (
           <TalkView
+            lang={lang}
             notes={notes}
             targets={discussionTargets}
             onAddNote={addNote}
@@ -368,15 +437,13 @@ export function App() {
       {/* Footer */}
       <footer className="mt-12 border-t border-slate-200/80 py-6 text-xs text-slate-500 dark:border-slate-800">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6">
-          <div>
-            AI科级星 (AIKJX.com) · 所有人的 AI 网 · 每 10 分钟企业级自动搜集与 Git 历史留证
-          </div>
+          <div>{t.footerText}</div>
           <div className="flex items-center gap-4">
             <a
               href="/rss.xml"
               className="inline-flex items-center gap-1 hover:text-indigo-500"
             >
-              <Rss className="h-3.5 w-3.5" /> RSS 订阅
+              <Rss className="h-3.5 w-3.5" /> {t.rssLabel}
             </a>
             <a
               href="https://github.com/aikjx/aikjx-intel"
@@ -384,13 +451,14 @@ export function App() {
               rel="noreferrer"
               className="hover:text-indigo-500"
             >
-              GitHub 开源仓库
+              {t.githubLabel}
             </a>
           </div>
         </div>
       </footer>
 
       <CommandSearchModal
+        lang={lang}
         open={searchOpen}
         onClose={() => setSearchOpen(false)}
         signals={signals}

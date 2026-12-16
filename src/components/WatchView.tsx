@@ -1,7 +1,10 @@
 import { useMemo, useState } from 'react'
 import { BellRing, Check, Copy, Crown, Rss, Webhook } from 'lucide-react'
 
+import { MESSAGES, type Lang } from '../i18n'
+
 interface WatchViewProps {
+  lang: Lang
   availableProjects: string[]
   watchedProjects: string[]
   onToggleWatch: (project: string) => void
@@ -10,10 +13,12 @@ interface WatchViewProps {
 type ChannelType = 'mcp' | 'webhook' | 'rss'
 
 export function WatchView({
+  lang,
   availableProjects,
   watchedProjects,
   onToggleWatch,
 }: WatchViewProps) {
+  const tw = MESSAGES[lang].watch
   const [channel, setChannel] = useState<ChannelType>('mcp')
   const [copiedCfg, setCopiedCfg] = useState(false)
 
@@ -66,11 +71,11 @@ export function WatchView({
           <div className="flex items-center gap-2">
             <BellRing className="h-5 w-5 text-indigo-500" />
             <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-              我的技术栈监控列表（{watchedProjects.length}）
+              {tw.title} ({watchedProjects.length})
             </h2>
           </div>
           <p className="mt-1 text-xs text-slate-600 dark:text-slate-400">
-            勾选你依赖的模型、框架或系统工具；发生破坏性变更或调价时自动触发推送（本地已持久化）。
+            {tw.desc}
           </p>
 
           <div className="mt-4 flex flex-wrap gap-2">
@@ -97,7 +102,7 @@ export function WatchView({
         <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm lg:col-span-6 dark:border-slate-800 dark:bg-slate-900/80">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h3 className="text-sm font-bold text-slate-900 dark:text-white">
-              订阅交付方式预览
+              {tw.deliveryTitle}
             </h3>
             <div className="flex gap-1 rounded-xl bg-slate-100 p-1 dark:bg-slate-800">
               <button
@@ -143,11 +148,11 @@ export function WatchView({
             >
               {copiedCfg ? (
                 <>
-                  <Check className="h-3 w-3 text-emerald-400" /> 已复制
+                  <Check className="h-3 w-3 text-emerald-400" /> {tw.copied}
                 </>
               ) : (
                 <>
-                  <Copy className="h-3 w-3" /> 复制配置
+                  <Copy className="h-3 w-3" /> {tw.copyCfg}
                 </>
               )}
             </button>
@@ -159,10 +164,10 @@ export function WatchView({
       <div>
         <div className="mb-4">
           <h2 className="text-xl font-bold text-slate-900 dark:text-white">
-            AIKJX.com 商业化订阅体系设计
+            {tw.pricingTitle}
           </h2>
           <p className="mt-1 text-sm text-slate-600 dark:text-slate-400">
-            免费公开层负责聚拢硬核流量与长期 SEO，专业监控与自动化接口负责持续盈利。
+            {tw.pricingDesc}
           </p>
         </div>
 

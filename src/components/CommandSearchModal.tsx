@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Search, X, Radio, Wrench, BrainCircuit, ArrowRight } from 'lucide-react'
+import { MESSAGES, type Lang } from '../i18n'
 import type { LearnNode, OpenSourceTool, RadarSignal } from '../types/intel'
 
 interface CommandSearchModalProps {
+  lang: Lang
   open: boolean
   onClose: () => void
   signals: RadarSignal[]
@@ -14,6 +16,7 @@ interface CommandSearchModalProps {
 }
 
 export function CommandSearchModal({
+  lang,
   open,
   onClose,
   signals,
@@ -23,6 +26,7 @@ export function CommandSearchModal({
   onSelectTool,
   onSelectLearn,
 }: CommandSearchModalProps) {
+  const t = MESSAGES[lang]
   const [query, setQuery] = useState('')
 
   useEffect(() => {
@@ -90,13 +94,13 @@ export function CommandSearchModal({
             autoFocus
             value={query}
             onChange={(e) => setQuery(e.target.value)}
-            placeholder="搜索破坏性变更、开源工具命令、数学/物理知识节点..."
+            placeholder={t.searchPlaceholder}
             className="w-full bg-transparent text-sm text-slate-900 placeholder-slate-400 outline-none dark:text-slate-100"
           />
           <button
             onClick={onClose}
             className="rounded-lg p-1 text-slate-400 hover:bg-slate-100 hover:text-slate-600 dark:hover:bg-slate-800 dark:hover:text-slate-200"
-            aria-label="关闭搜索"
+            aria-label="Close"
           >
             <X className="h-4 w-4" />
           </button>
@@ -105,14 +109,14 @@ export function CommandSearchModal({
         <div className="max-h-[60vh] overflow-y-auto p-3">
           {total === 0 && (
             <div className="py-10 text-center text-sm text-slate-500">
-              未找到与「{query}」匹配的条目
+              {t.searchEmpty}
             </div>
           )}
 
           {results.matchSignal.length > 0 && (
             <div className="mb-4">
               <div className="mb-1.5 px-2 text-xs font-semibold tracking-wider text-slate-400 uppercase">
-                情报雷达
+                {t.nav.radar}
               </div>
               {results.matchSignal.map((s) => (
                 <button
@@ -141,7 +145,7 @@ export function CommandSearchModal({
           {results.matchTools.length > 0 && (
             <div className="mb-4">
               <div className="mb-1.5 px-2 text-xs font-semibold tracking-wider text-slate-400 uppercase">
-                开源工具库
+                {t.nav.tools}
               </div>
               {results.matchTools.map((t) => (
                 <button
@@ -170,7 +174,7 @@ export function CommandSearchModal({
           {results.matchLearn.length > 0 && (
             <div>
               <div className="mb-1.5 px-2 text-xs font-semibold tracking-wider text-slate-400 uppercase">
-                数理与 AI 学习图谱
+                {t.nav.learn}
               </div>
               {results.matchLearn.map((n) => (
                 <button

@@ -8,6 +8,7 @@ import {
   ShieldCheck,
   TrendingUp,
 } from 'lucide-react'
+import { MESSAGES, type Lang } from '../i18n'
 import type {
   ComplianceReport,
   SocialPostItem,
@@ -15,12 +16,13 @@ import type {
 } from '../types/intel'
 
 interface SocialPulseViewProps {
+  lang: Lang
   socialReport: SocialPulseReport
   complianceReport: ComplianceReport
 }
 
-const PLATFORMS: Array<'全部' | SocialPostItem['platform']> = [
-  '全部',
+const PLATFORMS: Array<'ALL' | SocialPostItem['platform']> = [
+  'ALL',
   'Hacker News',
   'HuggingFace',
   'V2EX',
@@ -30,14 +32,16 @@ const PLATFORMS: Array<'全部' | SocialPostItem['platform']> = [
 ]
 
 export function SocialPulseView({
+  lang,
   socialReport,
   complianceReport,
 }: SocialPulseViewProps) {
-  const [platform, setPlatform] = useState<'全部' | SocialPostItem['platform']>('全部')
+  const ts = MESSAGES[lang].social
+  const [platform, setPlatform] = useState<'ALL' | SocialPostItem['platform']>('ALL')
 
   const filteredPosts = useMemo(
     () =>
-      platform === '全部'
+      platform === 'ALL'
         ? socialReport.posts
         : socialReport.posts.filter((p) => p.platform === platform),
     [socialReport.posts, platform],
@@ -51,7 +55,7 @@ export function SocialPulseView({
           <div className="flex flex-wrap items-center gap-2">
             <Flame className="h-5 w-5 text-orange-500" />
             <h2 className="text-lg font-bold text-slate-900 dark:text-white">
-              社交网络正在讨论什么（AI 自动搜集与主题聚类）
+              {ts.title}
             </h2>
             <span className="rounded-full bg-indigo-500/10 px-2.5 py-0.5 font-mono text-xs text-indigo-600 dark:text-indigo-300">
               {socialReport.mode}
@@ -93,7 +97,7 @@ export function SocialPulseView({
                 <ShieldAlert className="h-5 w-5 text-rose-500" />
               )}
               <h3 className="text-base font-bold text-slate-900 dark:text-white">
-                上传前合规验证闸门
+                {ts.gateTitle}
               </h3>
             </div>
             <span
@@ -103,7 +107,7 @@ export function SocialPulseView({
                   : 'bg-rose-500/10 text-rose-600 dark:text-rose-400'
               }`}
             >
-              {complianceReport.passed ? '全部合规 · 放行上传' : '未通过 · 阻断上传'}
+              {complianceReport.passed ? ts.gatePass : ts.gateFail}
             </span>
           </div>
 
@@ -141,7 +145,7 @@ export function SocialPulseView({
         <div className="mb-4 flex items-center gap-2">
           <TrendingUp className="h-4 w-4 text-indigo-500" />
           <h3 className="text-base font-bold text-slate-900 dark:text-white">
-            社交网络热议话题占比与洞察
+            {ts.topicTitle}
           </h3>
         </div>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
@@ -186,7 +190,7 @@ export function SocialPulseView({
           <div className="flex items-center gap-2">
             <MessageCircle className="h-4 w-4 text-indigo-500" />
             <h3 className="text-base font-bold text-slate-900 dark:text-white">
-              跨平台实时热议原声（{filteredPosts.length}）
+              {ts.feedTitle} ({filteredPosts.length})
             </h3>
           </div>
           <div className="flex flex-wrap gap-1.5">
@@ -200,7 +204,7 @@ export function SocialPulseView({
                     : 'border border-slate-200 bg-white text-slate-600 dark:border-slate-800 dark:bg-slate-900 dark:text-slate-300'
                 }`}
               >
-                {p}
+                {p === 'ALL' ? ts.allPlatforms : p}
               </button>
             ))}
           </div>
@@ -223,7 +227,7 @@ export function SocialPulseView({
                     </span>
                   </div>
                   <span className="font-mono text-[11px] text-slate-400">
-                    热度 {post.engagementScore}
+                    {ts.heat} {post.engagementScore}
                   </span>
                 </div>
                 <h4 className="mt-2 text-sm font-bold leading-snug text-slate-900 dark:text-white">
@@ -242,7 +246,7 @@ export function SocialPulseView({
                   rel="noreferrer"
                   className="inline-flex items-center gap-1 text-indigo-600 hover:underline dark:text-indigo-400"
                 >
-                  查看原帖讨论 <ExternalLink className="h-3 w-3" />
+                  {ts.openThread} <ExternalLink className="h-3 w-3" />
                 </a>
               </div>
             </article>
