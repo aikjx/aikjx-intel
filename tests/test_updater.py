@@ -5,7 +5,7 @@ import sys
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from updater import daily_sync
+from updater import compliance_gate, daily_sync, social_pulse
 
 
 SAMPLE_ATOM = """<?xml version="1.0" encoding="UTF-8"?>
@@ -70,6 +70,18 @@ class TestDailySync(unittest.TestCase):
             [{"id": "a", "title": "Test & <Verify>", "sourceUrl": "https://aikjx.com", "summary": "OK"}]
         )
         self.assertIn("Test &amp; &lt;Verify&gt;", rss)
+
+    def test_social_cluster_and_compliance_gate(self) -> None:
+        posts = [
+            {"id": "1", "title": "Claude Code Agent MCP workflow", "topic": social_pulse.classify_topic("Claude Code Agent MCP")},
+            {"id": "2", "title": "Lean 4 math theorem proof", "topic": social_pulse.classify_topic("Lean 4 math theorem proof")},
+        ]
+        clusters, overall = social_pulse.build_clusters(posts)
+        self.assertEqual(len(clusters), 2)
+        self.assertIn("2 条实时讨论", overall)
+        gate = compliance_gate.run_gate(write_report=False)
+        self.assertIn("passed", gate)
+        self.assertEqual(len(gate["checks"]), 3)
 
 
 if __name__ == "__main__":

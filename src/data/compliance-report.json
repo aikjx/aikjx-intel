@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-16T10:55:41+00:00",
+  "passed": true,
+  "datasetSha256": "429d838bd5e9f5f411d4fc1d99f5e605c0150ec64839519819cc0ce282b99b3a",
+  "checks": [
+    {
+      "name": "公开信源与 HTTPS 合规校验",
+      "passed": true,
+      "detail": "已核验 85 个公开来源链接，全部符合 HTTPS 公开可访问策略"
+    },
+    {
+      "name": "PII 隐私与密钥防泄漏扫描",
+      "passed": true,
+      "detail": "扫描 9 个数据与审计文件，未发现个人隐私或密钥凭据"
+    },
+    {
+      "name": "开源许可证与依赖合规校验",
+      "passed": true,
+      "detail": "前端依赖 11 项 + Python 采集依赖（MIT/BSD）均无 GPL 传染冲突"
+    }
+  ]
+}

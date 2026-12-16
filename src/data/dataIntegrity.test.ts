@@ -5,6 +5,8 @@ import learn from './learn.json'
 import syncStatus from './sync-status.json'
 import historyItems from './history-2026-12.json'
 import auditLogs from './audit-log.json'
+import socialPulse from './social-pulse.json'
+import complianceReport from './compliance-report.json'
 
 describe('AI科级星 data integrity', () => {
   it('validates radar signals have primary sources and diff fields', () => {
@@ -40,5 +42,7 @@ describe('AI科级星 data integrity', () => {
     expect(auditLogs[0].hash.length).toBe(64)
     expect(syncStatus.sources.length).toBeGreaterThan(0)
     expect(typeof syncStatus.executionReady).toBe('boolean')
+    expect(typeof socialPulse.overallTakeaway).toBe('string')
+    expect(typeof complianceReport.passed).toBe('boolean')
   })
 })

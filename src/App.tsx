@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import {
   BellRing,
   BrainCircuit,
+  Flame,
   History,
   MessageSquare,
   Moon,
@@ -18,13 +19,17 @@ import learnData from './data/learn.json'
 import syncStatusData from './data/sync-status.json'
 import historyData from './data/history-2026-12.json'
 import auditLogData from './data/audit-log.json'
+import socialPulseData from './data/social-pulse.json'
+import complianceReportData from './data/compliance-report.json'
 import type {
   AuditLogEntry,
+  ComplianceReport,
   DiscussionNote,
   HistoryArchiveItem,
   LearnNode,
   OpenSourceTool,
   RadarSignal,
+  SocialPulseReport,
   SyncStatusReport,
 } from './types/intel'
 import { CommandSearchModal } from './components/CommandSearchModal'
@@ -34,8 +39,9 @@ import { LearnGraphView } from './components/LearnGraphView'
 import { WatchView } from './components/WatchView'
 import { TalkView } from './components/TalkView'
 import { HistoryAuditView } from './components/HistoryAuditView'
+import { SocialPulseView } from './components/SocialPulseView'
 
-type TabKey = 'radar' | 'tools' | 'learn' | 'history' | 'watch' | 'talk'
+type TabKey = 'radar' | 'social' | 'tools' | 'learn' | 'history' | 'watch' | 'talk'
 
 const SEED_NOTES: DiscussionNote[] = [
   {
@@ -69,6 +75,8 @@ export function App() {
   const syncStatus = syncStatusData as SyncStatusReport
   const historyItems = historyData as HistoryArchiveItem[]
   const auditLogs = auditLogData as AuditLogEntry[]
+  const socialReport = socialPulseData as SocialPulseReport
+  const complianceReport = complianceReportData as ComplianceReport
 
   const [tab, setTab] = useState<TabKey>('radar')
   const [dark, setDark] = useState<boolean>(() => {
@@ -182,6 +190,7 @@ export function App() {
 
   const navItems: Array<{ key: TabKey; label: string; icon: typeof Radio }> = [
     { key: 'radar', label: '12月雷达', icon: Radio },
+    { key: 'social', label: '社交热议', icon: Flame },
     { key: 'tools', label: 'AI 工具网址', icon: Wrench },
     { key: 'learn', label: '数理图谱', icon: BrainCircuit },
     { key: 'history', label: 'Git 归档', icon: History },
@@ -308,6 +317,13 @@ export function App() {
             onSelectId={setSelectedSignalId}
             watchedProjects={watchedProjects}
             onToggleWatch={toggleWatch}
+          />
+        )}
+
+        {tab === 'social' && (
+          <SocialPulseView
+            socialReport={socialReport}
+            complianceReport={complianceReport}
           />
         )}
 

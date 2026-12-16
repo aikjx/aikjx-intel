@@ -1,0 +1,4 @@
+# 全部采用宽松开源许可证（MIT / BSD），避免 GPL 传染风险
+duckduckgo-search>=5.0.0
+feedparser>=6.0.11
+httpx>=0.27.0

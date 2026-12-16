@@ -142,3 +142,53 @@ export interface DiscussionNote {
   content: string
   votes: number
 }
+
+export interface SocialTopicCluster {
+  topic: string
+  count: number
+  sharePct: number
+  takeaway: string
+  keywords: string[]
+}
+
+export interface SocialPostItem {
+  id: string
+  platform: 'Hacker News' | 'V2EX' | 'HuggingFace' | 'Lobsters' | 'Mastodon' | 'AI Search'
+  title: string
+  summary: string
+  url: string
+  topic: string
+  engagementScore: number
+  publishedAt: string
+}
+
+export interface SocialSourceHealth {
+  platform: string
+  status: 'ok' | 'skipped' | 'error'
+  fetchedCount: number
+  latencyMs: number
+  note: string
+}
+
+export interface SocialPulseReport {
+  runId: string
+  generatedAt: string
+  mode: 'auto-social' | 'llm-synthesized' | 'seed'
+  overallTakeaway: string
+  clusters: SocialTopicCluster[]
+  posts: SocialPostItem[]
+  sources: SocialSourceHealth[]
+}
+
+export interface ComplianceCheckItem {
+  name: string
+  passed: boolean
+  detail: string
+}
+
+export interface ComplianceReport {
+  checkedAt: string
+  passed: boolean
+  datasetSha256: string
+  checks: ComplianceCheckItem[]
+}

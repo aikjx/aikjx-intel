@@ -24,15 +24,21 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: Install Python open-source collectors
+        run: pip install -r requirements.txt
+
       - name: Run Python updater unit tests
         run: python -m unittest discover -s tests -p "test_*.py"
 
-      - name: Run enterprise 10-minute collector & audit ledger
+      - name: Run enterprise 10-minute collector, social pulse & compliance gate
         env:
           AIKJX_LLM_API_KEY: ${{ secrets.AIKJX_LLM_API_KEY }}
           AIKJX_LLM_BASE_URL: ${{ secrets.AIKJX_LLM_BASE_URL }}
           AIKJX_LLM_MODEL: ${{ secrets.AIKJX_LLM_MODEL }}
-        run: python updater/daily_sync.py
+        run: |
+          python updater/daily_sync.py
+          python updater/social_pulse.py
+          python updater/compliance_gate.py
 
       - name: Setup pnpm & Node
         uses: pnpm/action-setup@v4
@@ -53,7 +59,7 @@ jobs:
         run: |
           git config user.name "aikjx-bot"
           git config user.email "aikjx-bot@users.noreply.github.com"
-          git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson public/rss.xml
+          git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json public/rss.xml
           if ! git diff --cached --quiet; then
             git commit -m "chore(radar): 10m enterprise sync & git history archive"
             git push
