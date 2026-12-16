@@ -12,6 +12,22 @@ struct TopicRule {
 
 const TOPIC_RULES: &[TopicRule] = &[
     TopicRule {
+        topic: "世界模型与具身智能",
+        keywords: &[
+            "world model", "jepa", "genie", "cosmos", "embodied", "sim-to-real",
+            "robotics", "humanoid", "physics-based", "kinematics", "世界模型", "具身", "机器人",
+        ],
+        takeaway: "研究界正从静态图文转向动作条件世界仿真（Genie/Cosmos）与抽象表征预测（JEPA），加速机器人 Sim-to-Real 落地。",
+    },
+    TopicRule {
+        topic: "AI 硬件、芯片与算力基建",
+        keywords: &[
+            "nvidia", "amd", "asic", "tpu", "hbm", "cowos", "chip", "gpu", "silicon",
+            "photonics", "rtx", "hardware", "cpu", "芯片", "显卡", "算力", "硬件",
+        ],
+        takeaway: "出口管制与 HBM/CoWoS 封装瓶颈倒逼云厂商加码自研 ASIC 与异构推理栈，光子互连与新材料成为突破口。",
+    },
+    TopicRule {
         topic: "AI Agent 与编程自治",
         keywords: &[
             "agent", "claude", "codex", "cursor", "mcp", "coding", "workflow", "vibecod",
@@ -22,18 +38,18 @@ const TOPIC_RULES: &[TopicRule] = &[
     TopicRule {
         topic: "大模型与本地开源算力",
         keywords: &[
-            "llm", "qwen", "deepseek", "gpt", "gemini", "vllm", "ollama", "gpu",
+            "llm", "qwen", "deepseek", "gpt", "gemini", "vllm", "ollama",
             "open-weight", "openpilot", "model", "token", "开源", "大模型",
         ],
-        takeaway: "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧/具身落地。",
+        takeaway: "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
     },
     TopicRule {
         topic: "数学、物理与硬核科学",
         keywords: &[
             "math", "physics", "quantum", "lean", "theorem", "arxiv", "proof",
-            "material", "robotics", "数学", "物理", "证明",
+            "material", "数学", "物理", "证明",
         ],
-        takeaway: "基于物理仿真的机器人学习（AGX Cave）、Lean 形式化验证与 AI 科研预印本加速产出，学界同步强调独立复核。",
+        takeaway: "Lean 形式化验证与 AI 科研预印本加速产出，学界同步强调独立复核。",
     },
     TopicRule {
         topic: "隐私、安全与合规治理",

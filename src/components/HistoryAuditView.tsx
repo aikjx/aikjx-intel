@@ -23,6 +23,8 @@ interface HistoryAuditViewProps {
 const CATEGORIES: Array<'ALL' | HistoryArchiveItem['category']> = [
   'ALL',
   '融合',
+  '世界模型',
+  '硬件',
   'AI',
   '物理',
   '数学',

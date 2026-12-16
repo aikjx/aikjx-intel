@@ -5,6 +5,7 @@ import {
   Flame,
   History,
   Languages,
+  Layers,
   MessageSquare,
   Moon,
   Radio,
@@ -43,8 +44,9 @@ import { WatchView } from './components/WatchView'
 import { TalkView } from './components/TalkView'
 import { HistoryAuditView } from './components/HistoryAuditView'
 import { SocialPulseView } from './components/SocialPulseView'
+import { DimensionsMatrixView } from './components/DimensionsMatrixView'
 
-type TabKey = 'radar' | 'social' | 'tools' | 'learn' | 'history' | 'watch' | 'talk'
+type TabKey = 'radar' | 'matrix' | 'social' | 'tools' | 'learn' | 'history' | 'watch' | 'talk'
 
 const SEED_NOTES: DiscussionNote[] = [
   {
@@ -211,6 +213,7 @@ export function App() {
 
   const navItems: Array<{ key: TabKey; label: string; icon: typeof Radio }> = [
     { key: 'radar', label: t.nav.radar, icon: Radio },
+    { key: 'matrix', label: t.nav.matrix, icon: Layers },
     { key: 'social', label: t.nav.social, icon: Flame },
     { key: 'tools', label: t.nav.tools, icon: Wrench },
     { key: 'learn', label: t.nav.learn, icon: BrainCircuit },
@@ -243,7 +246,7 @@ export function App() {
             </div>
           </div>
 
-          <nav className="hidden shrink-0 items-center gap-1 lg:flex">
+          <nav className="hidden shrink-0 items-center gap-1 xl:flex">
             {navItems.map(({ key, label, icon: Icon }) => (
               <button
                 key={key}
@@ -292,7 +295,7 @@ export function App() {
         </div>
 
         {/* Mobile / Tablet Nav */}
-        <div className="flex gap-1 overflow-x-auto border-t border-slate-200/70 px-4 py-2 lg:hidden dark:border-slate-800">
+        <div className="flex gap-1 overflow-x-auto border-t border-slate-200/70 px-4 py-2 xl:hidden dark:border-slate-800">
           {navItems.map(({ key, label }) => (
             <button
               key={key}
@@ -381,6 +384,29 @@ export function App() {
             onSelectId={setSelectedSignalId}
             watchedProjects={watchedProjects}
             onToggleWatch={toggleWatch}
+          />
+        )}
+
+        {tab === 'matrix' && (
+          <DimensionsMatrixView
+            lang={lang}
+            signals={signals}
+            tools={tools}
+            learnNodes={learnNodes}
+            historyItems={historyItems}
+            socialReport={socialReport}
+            onJumpSignal={(id) => {
+              setSelectedSignalId(id)
+              setTab('radar')
+            }}
+            onJumpTool={(id) => {
+              setHighlightedToolId(id)
+              setTab('tools')
+            }}
+            onJumpLearn={(id) => {
+              setSelectedLearnId(id)
+              setTab('learn')
+            }}
           />
         )}
 

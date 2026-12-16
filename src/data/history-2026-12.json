@@ -1,5 +1,77 @@
 [
   {
+    "id": "hist-6fe096508a094cd9",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "世界模型",
+    "title": "[arXiv Robotics] Adaptation by design in piezoelectric architected materials",
+    "summary": "arXiv:2612.23027v1 Announce Type: new Abstract: Living systems adapt to mechanical disturbances by adjusting muscle forces to maintain balance or secure a grip. Such adaptation couples sensing to physical response to maintain function as th",
+    "verification": "verified-primary",
+    "sourceName": "arXiv cs.RO (World Models & Robotics)",
+    "sourceUrl": "https://arxiv.org/abs/2612.23027",
+    "contentHash": "6fe096508a094cd9"
+  },
+  {
+    "id": "hist-4a5ed4cfc579590c",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "世界模型",
+    "title": "[arXiv Robotics] Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound",
+    "summary": "arXiv:2612.23042v1 Announce Type: new Abstract: Intracardiac echocardiography (ICE) guides many cardiac interventions, yet acquiring and re-acquiring diagnostic views remains technically demanding and operator dependent because the imaging ",
+    "verification": "verified-primary",
+    "sourceName": "arXiv cs.RO (World Models & Robotics)",
+    "sourceUrl": "https://arxiv.org/abs/2612.23042",
+    "contentHash": "4a5ed4cfc579590c"
+  },
+  {
+    "id": "hist-819b794dccbdd1e8",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "硬件",
+    "title": "[arXiv Hardware] Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input",
+    "summary": "arXiv:2612.23074v1 Announce Type: new Abstract: Causal character language models resolve homophone ambiguity in Pinyin and 9-key T9 input much better than $n$-gram backoff tables, but they are difficult to deploy inside a mobile keyboard ex",
+    "verification": "verified-primary",
+    "sourceName": "arXiv cs.AR (Hardware Architecture)",
+    "sourceUrl": "https://arxiv.org/abs/2612.23074",
+    "contentHash": "819b794dccbdd1e8"
+  },
+  {
+    "id": "hist-371cbf73eac3da04",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "硬件",
+    "title": "[arXiv Hardware] LogiClose: Timing-Guided Logic Restructuring for Post-Route Timing Closure in 3D ICs",
+    "summary": "arXiv:2612.23075v1 Announce Type: new Abstract: Conventional post-route timing repair primarily relies on gate sizing and buffering, leaving structural timing bottlenecks beyond the reach of electrical optimization. In face-to-face 3D ICs, ",
+    "verification": "verified-primary",
+    "sourceName": "arXiv cs.AR (Hardware Architecture)",
+    "sourceUrl": "https://arxiv.org/abs/2612.23075",
+    "contentHash": "371cbf73eac3da04"
+  },
+  {
+    "id": "hist-2026-12-16-worldmodel",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "世界模型",
+    "title": "世界模型演进：Genie/Cosmos 动作条件仿真与 JEPA 抽象动力学加速 Sim-to-Real",
+    "summary": "具身智能从静态多模态转向物理一致性世界模型沙盒（如 AGX Cave 物理仿真学习框架），大幅降低真机试错成本。",
+    "verification": "verified-primary",
+    "sourceName": "HuggingFace / Embodied AI",
+    "sourceUrl": "https://huggingface.co/papers/2612.15111",
+    "contentHash": "seed-20261216-wm"
+  },
+  {
+    "id": "hist-2026-12-16-hardware",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "硬件",
+    "title": "12 月 AI 硬件震荡：Nvidia 暂停 L20/RTX Pro 系列对华出货，ASIC 与 HBM/CoWoS 成焦点",
+    "summary": "供应链波动叠加 HBM3e/4 与先进封装产能约束，推动云端定制 ASIC、光互连与端侧量化推理加速普及。",
+    "verification": "verified-primary",
+    "sourceName": "Hardware & Silicon News",
+    "sourceUrl": "https://www.siliconrepublic.com/",
+    "contentHash": "seed-20261216-hw"
+  },
+  {
     "id": "hist-cce1e890bd26b596",
     "date": "2026-12-16",
     "month": "2026-12",

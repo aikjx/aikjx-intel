@@ -304,5 +304,39 @@
     "pros": ["解析与安装速度比传统 pip 快 10–100 倍", "单二进制零依赖"],
     "caveats": ["定期执行 uv cache clean 控制 C 盘缓存体积"],
     "alternatives": ["pip + venv", "Poetry", "Conda"]
+  },
+  {
+    "id": "tool-lerobot",
+    "name": "LeRobot (Hugging Face)",
+    "kind": "open-source",
+    "tagline": "开源具身智能与世界模型机器人框架，提供真实机械臂数据、仿真环境与策略训练基线",
+    "category": "world-hardware",
+    "license": "Apache-2.0",
+    "pricing": "完全开源免费",
+    "repo": "https://github.com/huggingface/lerobot",
+    "starsLabel": "具身智能开源核心",
+    "platforms": ["Linux", "macOS", "Windows (WSL2)"],
+    "installCommand": "pip install lerobot",
+    "quickStart": "结合 MuJoCo/Isaac 仿真与 ACT / Diffusion Policy 策略，低成本入门端到端机器人控制。",
+    "pros": ["开箱即用的标准化数据集与预训练策略权重", "兼容低成本开源机械臂硬件"],
+    "caveats": ["真机控制需严格校验关节限位与安全急停"],
+    "alternatives": ["NVIDIA Isaac Lab", "Genesis"]
+  },
+  {
+    "id": "tool-sglang-triton",
+    "name": "SGLang & OpenAI Triton",
+    "kind": "open-source",
+    "tagline": "面向异构算力硬件的高吞吐 RadixAttention 推理引擎（SGLang）与 GPU 算子编程语言（Triton）",
+    "category": "world-hardware",
+    "license": "Apache-2.0 / MIT",
+    "pricing": "完全开源免费",
+    "repo": "https://github.com/sgl-project/sglang",
+    "starsLabel": "硬件算子与推理底座",
+    "platforms": ["Linux", "WSL2", "Nvidia / AMD GPU"],
+    "installCommand": "pip install \"sglang[all]\"",
+    "quickStart": "当受制于显存带宽墙或需要跨 Nvidia/AMD 异构算力迁移时，使用 Triton 自定义融合算子与 SGLang 前缀树缓存。",
+    "pros": ["RadixAttention 极大提升多轮结构化 Agent 命中率", "Triton 降低跨硬件算子优化门槛"],
+    "caveats": ["不同 GPU 架构需匹配对应 ROCm 或 CUDA 驱动栈"],
+    "alternatives": ["vLLM", "llama.cpp", "TensorRT-LLM"]
   }
 ]

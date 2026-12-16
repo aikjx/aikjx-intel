@@ -89,6 +89,22 @@ pub const RADAR_SOURCES: &[FeedSourceSpec] = &[
         project: "Physics World",
         url: "https://physicsworld.com/feed/",
     },
+    FeedSourceSpec {
+        name: "arXiv cs.RO (World Models & Robotics)",
+        kind: "arxiv-rss",
+        domain: "world-model",
+        history_category: "世界模型",
+        project: "arXiv Robotics",
+        url: "https://rss.arxiv.org/rss/cs.RO",
+    },
+    FeedSourceSpec {
+        name: "arXiv cs.AR (Hardware Architecture)",
+        kind: "arxiv-rss",
+        domain: "hardware",
+        history_category: "硬件",
+        project: "arXiv Hardware",
+        url: "https://rss.arxiv.org/rss/cs.AR",
+    },
 ];
 
 pub fn build_http_client() -> anyhow::Result<Client> {

@@ -3,6 +3,8 @@ export type SignalSeverity = 'breaking' | 'pricing' | 'release' | 'security' | '
 export type SignalDomain =
   | 'ai-infra'
   | 'llm-api'
+  | 'world-model'
+  | 'hardware'
   | 'open-source'
   | 'frontend'
   | 'systems'
@@ -42,6 +44,7 @@ export type ToolCategory =
   | 'llm-hub'
   | 'coding-agent'
   | 'ai-runtime'
+  | 'world-hardware'
   | 'math-science'
   | 'system-ops'
   | 'dev-infra'
@@ -112,7 +115,7 @@ export interface HistoryArchiveItem {
   id: string
   date: string
   month: string
-  category: 'AI' | '科技' | '物理' | '数学' | '融合'
+  category: 'AI' | '世界模型' | '硬件' | '科技' | '物理' | '数学' | '融合'
   title: string
   summary: string
   verification: VerificationStatus

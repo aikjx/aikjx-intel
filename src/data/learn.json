@@ -64,8 +64,42 @@
     "codeSnippet": "# Compute budget C = 6 * N * D => balanced N, D\nflops = 1e21\nn_params = (flops / (6 * 20)) ** 0.5\nprint(f'Roughly optimal params (~20 tokens/param): {n_params/1e9:.2f}B')",
     "codeLanguage": "python",
     "prereqIds": ["learn-linear-algebra-attention", "learn-thermo-diffusion"],
-    "nextIds": ["learn-consensus-audit"],
+    "nextIds": ["learn-world-model-jepa", "learn-hardware-memory-wall", "learn-consensus-audit"],
     "position": { "x": 34, "y": 68 }
+  },
+  {
+    "id": "learn-world-model-jepa",
+    "title": "世界模型、JEPA 与物理动力学仿真",
+    "subtitle": "为什么智能体需要预测抽象表征而非逐像素重绘世界",
+    "track": "ai-core",
+    "difficulty": "硬核",
+    "readMinutes": 9,
+    "evergreenReason": "无论物理引擎与机器人形态如何变化，『状态转移预测 + 能量函数评估』都是控制论与世界模型的恒久核心。",
+    "formula": "s_{t+1} = F_theta(s_t, a_t),  L = || s_{t+1} - Enc(x_{t+1}) ||_2^2 + Reg(s)",
+    "intuition": "如果让模型预测树叶飘落的每个像素，算力全被随机噪点吞噬；JEPA 先将观测编码进语义空间，只预测对动作决策有用的物理状态转移。",
+    "aiConnection": "结合 Genie/Cosmos 类动作条件仿真与 Sim-to-Real，让具身智能在进入现实前先在世界模型里完成百万次安全试错。",
+    "codeSnippet": "# Minimal latent world-model transition step\ns_t = [1.0, 0.4]  # [position, velocity]\na_t = 0.5         # applied force\ndt = 0.1\ns_next = [s_t[0] + s_t[1] * dt, s_t[1] + a_t * dt]\nprint('Predicted next latent state:', s_next)",
+    "codeLanguage": "python",
+    "prereqIds": ["learn-transformer-scaling"],
+    "nextIds": ["learn-hardware-memory-wall"],
+    "position": { "x": 16, "y": 84 }
+  },
+  {
+    "id": "learn-hardware-memory-wall",
+    "title": "算力硬件、Roofline 模型与 HBM 内存墙",
+    "subtitle": "从晶体管铜互连物理限制到 HBM/CoWoS 与 ASIC 异构计算",
+    "track": "systems",
+    "difficulty": "进阶",
+    "readMinutes": 8,
+    "evergreenReason": "算力受限于热力学功耗与光速/电容延迟，计算强度（FLOPs/Byte）永远决定芯片与模型设计的真实上限。",
+    "formula": "Perf <= min(Peak_FLOPs, Arithmetic_Intensity * Memory_Bandwidth)",
+    "intuition": "大模型自回归解码每生成 1 个 Token 都要把整个权重搬运一次，瓶颈不在算力峰值而在显存带宽（HBM）；这也是量化 KV Cache 与 ASIC/PIM 爆发的根因。",
+    "aiConnection": "解释了为什么 HBM/CoWoS 决定芯片出货量上限，以及为什么斯坦福磷化铌互连材料和 Triton 算子融合能直接换来推理加速。",
+    "codeSnippet": "# Roofline bottleneck check: decode is usually memory-bound\npeak_tflops = 300.0\nhbm_tb_s = 3.0\nai_flops_per_byte = 2.0  # low arithmetic intensity in batch=1 decode\nachievable_tflops = min(peak_tflops, ai_flops_per_byte * hbm_tb_s)\nprint(f'Memory-bound ceiling: {achievable_tflops} TFLOPs')",
+    "codeLanguage": "python",
+    "prereqIds": ["learn-transformer-scaling"],
+    "nextIds": ["learn-consensus-audit"],
+    "position": { "x": 52, "y": 86 }
   },
   {
     "id": "learn-consensus-audit",
@@ -80,8 +114,8 @@
     "aiConnection": "当 AI 每天自动采集情报、改写数据库并触发收费用户推送时，可回滚版本与禁假成功分类是系统信任的核心。",
     "codeSnippet": "import hashlib\nprev = '0' * 64\npayload = 'signal:sig-tailwind-v4-config|status:verified'\nh_cur = hashlib.sha256((prev + payload).encode()).hexdigest()\nprint(h_cur[:16])",
     "codeLanguage": "python",
-    "prereqIds": ["learn-transformer-scaling"],
+    "prereqIds": ["learn-transformer-scaling", "learn-hardware-memory-wall"],
     "nextIds": [],
-    "position": { "x": 70, "y": 72 }
+    "position": { "x": 84, "y": 78 }
   }
 ]
