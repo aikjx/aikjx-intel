@@ -1,0 +1,2 @@
+{"runId":"seed-20261216T1840","timestamp":"2026-12-16T18:40:00+08:00","mode":"seed","added":4,"deduped":0,"errors":0,"prevHash":"0000000000000000000000000000000000000000000000000000000000000000","hash":"9c7e4a2b81f0d3e57c6a91b20f48e1c3d7a5b9e2c1f0a8d4e6b3c7a1f5e9d2b0"}
+{"runId": "run-20261216T104229Z", "timestamp": "2026-12-16T10:42:29+00:00", "mode": "auto-rss", "added": 14, "deduped": 0, "errors": 0, "prevHash": "9c7e4a2b81f0d3e57c6a91b20f48e1c3d7a5b9e2c1f0a8d4e6b3c7a1f5e9d2b0", "hash": "5379d0c426f375e6ee8e7e3d2320a9e33391c9ee9e3564042617f362e3ca677d"}

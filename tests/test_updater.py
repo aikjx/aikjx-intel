@@ -27,6 +27,7 @@ class TestDailySync(unittest.TestCase):
             "name": "Example Releases",
             "kind": "github-releases",
             "domain": "ai-infra",
+            "historyCategory": "AI",
             "project": "example/repo",
             "url": "https://example.com/releases.atom",
         }
@@ -35,16 +36,29 @@ class TestDailySync(unittest.TestCase):
         self.assertEqual(items[0]["severity"], "breaking")
         self.assertIn("Removed deprecated /sse endpoint.", items[0]["summary"])
         self.assertEqual(items[0]["publishedAt"], "2026-12-16")
+        self.assertEqual(items[0]["_historyCategory"], "AI")
 
-    def test_merge_deduplicates_by_source_url(self) -> None:
+    def test_merge_deduplicates_and_strips_internal_keys(self) -> None:
         existing = [{"id": "1", "sourceUrl": "https://a.test/1", "title": "old"}]
         incoming = [
-            {"id": "new-1", "sourceUrl": "https://a.test/1", "title": "dup"},
-            {"id": "new-2", "sourceUrl": "https://a.test/2", "title": "fresh"},
+            {"id": "new-1", "sourceUrl": "https://a.test/1", "title": "dup", "_historyCategory": "AI"},
+            {"id": "new-2", "sourceUrl": "https://a.test/2", "title": "fresh", "_historyCategory": "物理"},
         ]
-        merged = daily_sync.merge_signals(existing, incoming)
+        merged, added, deduped = daily_sync.merge_signals(existing, incoming)
         self.assertEqual(len(merged), 2)
-        self.assertEqual(merged[0]["id"], "new-2")
+        self.assertEqual(len(added), 1)
+        self.assertEqual(deduped, 1)
+        self.assertNotIn("_historyCategory", merged[0])
+
+    def test_append_history_deduplicates_by_hash(self) -> None:
+        existing_hist = [{"id": "h1", "contentHash": "abc", "sourceUrl": "https://a.test/1"}]
+        added_raw = [
+            {"id": "a1", "_contentHash": "abc", "sourceUrl": "https://a.test/1", "title": "dup"},
+            {"id": "a2", "_contentHash": "def", "sourceUrl": "https://a.test/2", "title": "fresh", "_historyCategory": "数学"},
+        ]
+        hist = daily_sync.append_history(existing_hist, added_raw)
+        self.assertEqual(len(hist), 2)
+        self.assertEqual(hist[0]["category"], "数学")
 
     def test_offline_dry_run_honest_status(self) -> None:
         report = daily_sync.run_sync(dry_run=True, offline=True)

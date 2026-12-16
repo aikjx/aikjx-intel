@@ -100,10 +100,10 @@ export function RadarView({
           <div>
             <div className="flex flex-wrap items-center gap-2">
               <span className="text-sm font-semibold text-slate-900 dark:text-slate-100">
-                AI 每日自动巡检管线
+                AI 科级星 · 企业级 10 分钟自动巡检
               </span>
               <span className="rounded-full border border-indigo-500/25 bg-indigo-500/10 px-2 py-0.5 text-xs font-medium text-indigo-600 dark:text-indigo-300">
-                模式：{syncStatus.mode}
+                {syncStatus.scheduleInterval} · {syncStatus.mode}
               </span>
               <span className="text-xs text-slate-500">
                 最近校验：{syncStatus.lastRunAt.slice(0, 16).replace('T', ' ')}
@@ -237,9 +237,19 @@ export function RadarView({
                     <span className="rounded-md bg-slate-100 px-2 py-0.5 font-mono text-xs text-slate-700 dark:bg-slate-800 dark:text-slate-300">
                       {active.project} · {active.version}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-xs text-emerald-600 dark:text-emerald-400">
+                    <span
+                      className={`inline-flex items-center gap-1 text-xs ${
+                        active.confidence === 'community-auditing'
+                          ? 'text-amber-600 dark:text-amber-400'
+                          : 'text-emerald-600 dark:text-emerald-400'
+                      }`}
+                    >
                       <Sparkles className="h-3 w-3" />
-                      {active.confidence === 'verified-primary' ? '一手信源核验' : 'AI 提炼校验'}
+                      {active.confidence === 'verified-primary'
+                        ? '一手信源核验'
+                        : active.confidence === 'community-auditing'
+                          ? '学界独立审计中'
+                          : 'AI 提炼校验'}
                     </span>
                   </div>
                   <h2 className="text-lg font-bold text-slate-900 dark:text-white">
@@ -262,6 +272,13 @@ export function RadarView({
               <p className="mt-4 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
                 {active.summary}
               </p>
+
+              {active.fusionNote && (
+                <div className="mt-3 rounded-xl border border-indigo-500/20 bg-indigo-500/5 px-3.5 py-2.5 text-xs leading-relaxed text-indigo-950 dark:text-indigo-200">
+                  <strong>跨学科融合洞察：</strong>
+                  {active.fusionNote}
+                </div>
+              )}
 
               {/* Before / After Diff */}
               <div className="mt-5 rounded-xl border border-slate-200 bg-slate-50/80 p-4 dark:border-slate-800 dark:bg-slate-950/60">

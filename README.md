@@ -1,35 +1,30 @@
-# AIKJX.com · 软件生态与 AI 基础设施情报网 (`aikjx-intel`)
+# AI科级星 (AIKJX.com) · 所有人的 AI · 科技 · 物理 · 数学情报网
 
-> **定位**：面向未来 30 年可持续运营的 **AI 自动化情报与数理科技学习平台**。  
-> 核心技术栈：**React 19 + TypeScript + Vite 6 + Tailwind CSS v4 + Lucide Icons + Python 每日自动采集管线 + GitHub Actions**。
+> **定位**：融合 **AI、科技、物理、数学** 的前沿动态与常青原理，汇总 **核心 AI 工具与网站**，以 **每 10 分钟企业级自动采集 + Git 历史归档 + 哈希链审计** 长期稳定运营。  
+> **技术栈**：React 19 + TypeScript + Vite 6 + Tailwind CSS v4 + Lucide Icons + Python 企业级采集引擎 + GitHub Actions。
 
-## 核心模块
+## 核心板块
 
-1. **今日情报雷达 (`RadarView`)**：聚焦大模型 API 调价、框架破坏性变更、开源重要发布与安全基线，每条附 `Before → After` 结构化 Diff、迁移命令与一手来源链接。
-2. **开源工具实战库 (`ToolsView`)**：精选 AI 推理引擎、系统调优、开发基建工具，含一键复制安装命令、实操建议与已知局限。
-3. **数理 × AI 常青知识图谱 (`LearnGraphView`)**：交互式 SVG 依赖图谱，打通线性代数、信息论、统计物理、Scaling Laws 与分布式审计系统的 30 年底层规律。
-4. **监控与商业化订阅 (`WatchView`)**：自定义技术栈监控清单，生成 MCP Server / Webhook / RSS 订阅配置，配套 Free / Pro / Team 分层订阅体系。
-5. **实测交流区 (`TalkView`)**：关联情报与工具的工程实测经验记录。
+1. **12 月融合情报雷达 (`RadarView`)**：2026 年 12 月最新 AI（GPT-6.3 Astra、Qwen4、DeepSeek-V4.1-Flash、MiniMax M4、MicroVM Durable Execution）、数学（Lean 4 形式化证明浪潮）、物理（磷化铌纳米互连、反向音爆、时空涨落）与工程破坏性变更。
+2. **所有人的 AI 工具与网站大全 (`ToolsView`)**：收录 ChatGPT、Claude / Claude Code、Gemini、DeepSeek、通义千问、Kimi、Perplexity、Hugging Face、Antigravity / Cursor / Windsurf、Dify & n8n、arXiv / Lean 4、Wolfram Alpha / Semantic Scholar、vLLM / Ollama、ComfyUI、Lenovo Legion Toolkit、UXTU、WinDirStat、System Informer、uv。
+3. **数理 × AI 常青知识图谱 (`LearnGraphView`)**：交互式 SVG 图谱串联线性代数、香农熵、热力学扩散、Scaling Laws 与分布式哈希链审计。
+4. **Git 历史归档与企业级审计台 (`HistoryAuditView`)**：按月/分类回溯历史记录，公开展示每个信源的健康状态、响应耗时与 SHA-256 前向哈希链审计账本。
+5. **监控与商业化订阅 (`WatchView`)** + **实测交流区 (`TalkView`)**。
 
-## 本地开发与验证
+## 企业级 10 分钟自动更新与 Git 归档
 
-```bash
-pnpm install
-pnpm run test
-pnpm run build
-pnpm run dev
-```
+- 采集引擎：[updater/daily_sync.py](updater/daily_sync.py)
+  - 锁文件防并发（`updater/.sync.lock`）
+  - SHA-256 内容指纹幂等去重（杜绝重复数据与无效提交）
+  - 单信源故障隔离 + 连续失败 3 次自动熔断器
+  - 原子文件替换（`.tmp -> os.replace`）+ 哈希链审计日志（`src/data/audit-log.ndjson`）
+- 云端定时调度：[.github/workflows/daily-update.yml](.github/workflows/daily-update.yml)（`*/10 * * * *`）
+- 本地 / VPS 10 分钟守护脚本：[scripts/enterprise-10m-sync.ps1](scripts/enterprise-10m-sync.ps1)
 
-## AI 每日自动更新管线
+```powershell
+# 本地单次同步、校验并推送到 GitHub
+.\scripts\enterprise-10m-sync.ps1 -Once
 
-- 采集脚本：[updater/daily_sync.py](updater/daily_sync.py)（纯 Python 标准库实现，遵循禁假成功纪律）
-- 自动调度：[.github/workflows/daily-update.yml](.github/workflows/daily-update.yml)（每日北京时间 06:00 自动执行）
-- 环境变量（可选，在 GitHub Repo Secrets 中配置即可启用 LLM 摘要提炼）：
-  - `AIKJX_LLM_API_KEY`
-  - `AIKJX_LLM_BASE_URL`
-  - `AIKJX_LLM_MODEL`
-
-```bash
-python -m unittest discover -s tests -p "test_*.py"
-python updater/daily_sync.py --dry-run --offline
+# 本地每 10 分钟循环运行
+.\scripts\enterprise-10m-sync.ps1
 ```

@@ -1,15 +1,19 @@
-name: AIKJX Daily Intelligence Sync
+name: AIKJX Enterprise 10m Intelligence Sync
 
 on:
   schedule:
-    - cron: '0 22 * * *' # 每日北京时间 06:00 自动运行
+    - cron: '*/10 * * * *' # 每 10 分钟自动巡检（注：GitHub Actions 免费队列可能存在数分钟调度抖动，高频精准调度可配合 scripts/enterprise-10m-sync.ps1）
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: aikjx-enterprise-sync
+  cancel-in-progress: false
+
 jobs:
-  daily-sync:
+  enterprise-sync:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -20,10 +24,10 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Run unit tests
+      - name: Run Python updater unit tests
         run: python -m unittest discover -s tests -p "test_*.py"
 
-      - name: Run daily AI intelligence sync
+      - name: Run enterprise 10-minute collector & audit ledger
         env:
           AIKJX_LLM_API_KEY: ${{ secrets.AIKJX_LLM_API_KEY }}
           AIKJX_LLM_BASE_URL: ${{ secrets.AIKJX_LLM_BASE_URL }}
@@ -39,17 +43,18 @@ jobs:
           node-version: 22
           cache: 'pnpm'
 
-      - name: Verify production build
+      - name: Verify tests and production build
         run: |
           pnpm install --frozen-lockfile
+          pnpm run test
           pnpm run build
 
-      - name: Commit updated intelligence data
+      - name: Commit history archive and push if changed
         run: |
           git config user.name "aikjx-bot"
           git config user.email "aikjx-bot@users.noreply.github.com"
-          git add src/data/radar.json src/data/sync-status.json public/rss.xml
+          git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson public/rss.xml
           if ! git diff --cached --quiet; then
-            git commit -m "chore(radar): daily automated intelligence sync"
+            git commit -m "chore(radar): 10m enterprise sync & git history archive"
             git push
           fi

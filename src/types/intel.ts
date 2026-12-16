@@ -8,6 +8,11 @@ export type SignalDomain =
   | 'systems'
   | 'math-physics'
 
+export type VerificationStatus =
+  | 'verified-primary'
+  | 'ai-extracted'
+  | 'community-auditing'
+
 export interface SignalDiff {
   before: string
   after: string
@@ -27,17 +32,28 @@ export interface RadarSignal {
   sourceName: string
   sourceUrl: string
   tags: string[]
-  confidence: 'verified-primary' | 'ai-extracted'
+  confidence: VerificationStatus
+  fusionNote?: string
   diff: SignalDiff
   actionChecklist: string[]
 }
 
+export type ToolCategory =
+  | 'llm-hub'
+  | 'coding-agent'
+  | 'ai-runtime'
+  | 'math-science'
+  | 'system-ops'
+  | 'dev-infra'
+
 export interface OpenSourceTool {
   id: string
   name: string
+  kind: 'website' | 'open-source' | 'hybrid'
   tagline: string
-  category: 'ai-runtime' | 'system-ops' | 'dev-infra' | 'agent-mcp'
+  category: ToolCategory
   license: string
+  pricing: string
   repo: string
   starsLabel: string
   platforms: string[]
@@ -70,19 +86,50 @@ export interface LearnNode {
 
 export interface SyncSourceStatus {
   name: string
-  kind: 'github-releases' | 'arxiv-rss' | 'changelog'
-  status: 'ok' | 'skipped' | 'error'
+  kind: 'github-releases' | 'arxiv-rss' | 'changelog' | 'physics-rss'
+  status: 'ok' | 'skipped' | 'error' | 'circuit-open'
   fetchedCount: number
+  latencyMs?: number
+  consecutiveErrors?: number
   lastCheckedAt: string
   note: string
 }
 
 export interface SyncStatusReport {
+  runId: string
   lastRunAt: string
+  scheduleInterval: string
   mode: 'seed' | 'auto-rss' | 'llm-enriched'
   executionReady: boolean
+  totalSignals: number
+  addedCount: number
+  dedupedCount: number
   summaryNote: string
   sources: SyncSourceStatus[]
+}
+
+export interface HistoryArchiveItem {
+  id: string
+  date: string
+  month: string
+  category: 'AI' | '科技' | '物理' | '数学' | '融合'
+  title: string
+  summary: string
+  verification: VerificationStatus
+  sourceName: string
+  sourceUrl: string
+  contentHash: string
+}
+
+export interface AuditLogEntry {
+  runId: string
+  timestamp: string
+  mode: string
+  added: number
+  deduped: number
+  errors: number
+  prevHash: string
+  hash: string
 }
 
 export interface DiscussionNote {

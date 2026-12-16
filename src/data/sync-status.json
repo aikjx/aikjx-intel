@@ -1,32 +1,93 @@
 {
-  "lastRunAt": "2026-12-16T17:30:00+08:00",
-  "mode": "seed",
+  "runId": "run-20261216T104229Z",
+  "lastRunAt": "2026-12-16T10:42:29+00:00",
+  "scheduleInterval": "每 10 分钟自动巡检 (*/10 * * * *)",
+  "mode": "auto-rss",
   "executionReady": true,
-  "summaryNote": "当前展示首批人工核验的一手情报与图谱基线；每日 06:00 (UTC+8) 由 GitHub Actions 触发 updater/daily_sync.py 自动拉取 GitHub Releases / arXiv 并按真实抓取状态更新。",
+  "totalSignals": 21,
+  "addedCount": 14,
+  "dedupedCount": 0,
+  "summaryNote": "本轮企业级巡检完成：新增 14 条，去重跳过 0 条，错误 0 个信源。",
   "sources": [
     {
-      "name": "GitHub Releases (AI Infra & DevTools)",
+      "name": "vLLM Releases",
       "kind": "github-releases",
       "status": "ok",
-      "fetchedCount": 4,
-      "lastCheckedAt": "2026-12-16T17:30:00+08:00",
-      "note": "基线已核验来源链接与版本号"
+      "fetchedCount": 2,
+      "latencyMs": 9343,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（9343ms）"
     },
     {
-      "name": "arXiv cs.AI / cs.CL / math / physics",
-      "kind": "arxiv-rss",
-      "status": "ok",
-      "fetchedCount": 1,
-      "lastCheckedAt": "2026-12-16T17:30:00+08:00",
-      "note": "已建立信息论 × RAG 与数理图谱映射"
-    },
-    {
-      "name": "LLM API Pricing & Protocol Changelogs",
-      "kind": "changelog",
+      "name": "Lean 4 Releases",
+      "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "lastCheckedAt": "2026-12-16T17:30:00+08:00",
-      "note": "已覆盖 Prompt Caching 计费与 MCP Streamable HTTP"
+      "latencyMs": 2702,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（2702ms）"
+    },
+    {
+      "name": "uv Releases",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 3422,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（3422ms）"
+    },
+    {
+      "name": "Tailwind CSS Releases",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 2077,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（2077ms）"
+    },
+    {
+      "name": "arXiv cs.AI",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 9375,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（9375ms）"
+    },
+    {
+      "name": "arXiv math.GM",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 766,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（766ms）"
+    },
+    {
+      "name": "arXiv physics.gen-ph",
+      "kind": "physics-rss",
+      "status": "ok",
+      "fetchedCount": 0,
+      "latencyMs": 750,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（750ms）"
+    },
+    {
+      "name": "Physics World",
+      "kind": "physics-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 14608,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2026-12-16T10:42:29+00:00",
+      "note": "抓取成功（14608ms）"
     }
   ]
 }

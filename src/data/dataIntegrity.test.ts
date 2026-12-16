@@ -3,8 +3,10 @@ import radar from './radar.json'
 import tools from './tools.json'
 import learn from './learn.json'
 import syncStatus from './sync-status.json'
+import historyItems from './history-2026-12.json'
+import auditLogs from './audit-log.json'
 
-describe('AIKJX data integrity', () => {
+describe('AI科级星 data integrity', () => {
   it('validates radar signals have primary sources and diff fields', () => {
     expect(radar.length).toBeGreaterThanOrEqual(5)
     for (const sig of radar) {
@@ -16,8 +18,8 @@ describe('AIKJX data integrity', () => {
     }
   })
 
-  it('validates tools catalog entries', () => {
-    expect(tools.length).toBeGreaterThanOrEqual(4)
+  it('validates core AI tools and websites directory', () => {
+    expect(tools.length).toBeGreaterThanOrEqual(10)
     for (const tool of tools) {
       expect(tool.installCommand.length).toBeGreaterThan(0)
       expect(tool.repo).toMatch(/^https:\/\//)
@@ -32,7 +34,10 @@ describe('AIKJX data integrity', () => {
     }
   })
 
-  it('validates sync status telemetry', () => {
+  it('validates history archive, audit chain, and sync telemetry', () => {
+    expect(historyItems.length).toBeGreaterThanOrEqual(4)
+    expect(auditLogs.length).toBeGreaterThanOrEqual(1)
+    expect(auditLogs[0].hash.length).toBe(64)
     expect(syncStatus.sources.length).toBeGreaterThan(0)
     expect(typeof syncStatus.executionReady).toBe('boolean')
   })

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import {
   BellRing,
   BrainCircuit,
+  History,
   MessageSquare,
   Moon,
   Radio,
@@ -15,8 +16,12 @@ import radarData from './data/radar.json'
 import toolsData from './data/tools.json'
 import learnData from './data/learn.json'
 import syncStatusData from './data/sync-status.json'
+import historyData from './data/history-2026-12.json'
+import auditLogData from './data/audit-log.json'
 import type {
+  AuditLogEntry,
   DiscussionNote,
+  HistoryArchiveItem,
   LearnNode,
   OpenSourceTool,
   RadarSignal,
@@ -28,20 +33,21 @@ import { ToolsView } from './components/ToolsView'
 import { LearnGraphView } from './components/LearnGraphView'
 import { WatchView } from './components/WatchView'
 import { TalkView } from './components/TalkView'
+import { HistoryAuditView } from './components/HistoryAuditView'
 
-type TabKey = 'radar' | 'tools' | 'learn' | 'watch' | 'talk'
+type TabKey = 'radar' | 'tools' | 'learn' | 'history' | 'watch' | 'talk'
 
 const SEED_NOTES: DiscussionNote[] = [
   {
     id: 'note-1',
-    targetId: 'sig-vllm-fp8-kv',
-    targetTitle: 'vLLM Prefix Caching 与 KV 显存基线',
+    targetId: 'sig-2026-12-lean-math-surge',
+    targetTitle: '12 月数学 × AI：Lean 4 形式化证明爆发与独立复核',
     author: 'Mo · 基础设施',
     role: '站长实测',
     createdAt: '2026-12-16',
     content:
-      '把固定 System Prompt 和工具 Schema 放进提示词头部后，无论走云端 Prompt Caching 还是本地 vLLM Prefix Caching，长对话吞吐和成本都稳定得多。',
-    votes: 14,
+      '大模型把数学推导速度推上了新台阶，但越是重大猜想越必须经过 Lean 4 内核检查和同行独立审计。把形式化验证和软件安全审计结合起来，是未来 30 年最值钱的能力。',
+    votes: 18,
   },
   {
     id: 'note-2',
@@ -61,6 +67,8 @@ export function App() {
   const tools = toolsData as OpenSourceTool[]
   const learnNodes = learnData as LearnNode[]
   const syncStatus = syncStatusData as SyncStatusReport
+  const historyItems = historyData as HistoryArchiveItem[]
+  const auditLogs = auditLogData as AuditLogEntry[]
 
   const [tab, setTab] = useState<TabKey>('radar')
   const [dark, setDark] = useState<boolean>(() => {
@@ -172,43 +180,44 @@ export function App() {
     )
   }
 
-  const breakingCount = signals.filter(
-    (s) => s.severity === 'breaking' || s.severity === 'security',
-  ).length
+  const navItems: Array<{ key: TabKey; label: string; icon: typeof Radio }> = [
+    { key: 'radar', label: '12月雷达', icon: Radio },
+    { key: 'tools', label: 'AI 工具网址', icon: Wrench },
+    { key: 'learn', label: '数理图谱', icon: BrainCircuit },
+    { key: 'history', label: 'Git 归档', icon: History },
+    { key: 'watch', label: '监控订阅', icon: BellRing },
+    { key: 'talk', label: '交流区', icon: MessageSquare },
+  ]
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 dark:bg-[#090b10] dark:text-slate-100">
       {/* Sticky Top Navbar */}
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/80 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#090b10]/85">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
-          <div className="flex items-center gap-3">
-            <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/20">
+          <div className="flex min-w-0 items-center gap-3">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/20">
               <Zap className="h-4 w-4" />
             </div>
-            <div>
+            <div className="min-w-0">
               <div className="flex items-center gap-2">
-                <span className="font-mono text-sm font-bold tracking-tight">AIKJX.com</span>
-                <span className="hidden rounded-md border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 sm:inline-block dark:text-emerald-400">
-                  AI Daily Auto-Sync
+                <span className="whitespace-nowrap font-mono text-sm font-bold tracking-tight">
+                  AI科级星 · AIKJX.com
+                </span>
+                <span className="hidden whitespace-nowrap rounded-md border border-emerald-500/30 bg-emerald-500/10 px-1.5 py-0.5 text-[10px] font-medium text-emerald-600 sm:inline-block dark:text-emerald-400">
+                  10m 企业级自动同步
                 </span>
               </div>
               <p className="hidden truncate text-[11px] text-slate-500 lg:block">
-                软件生态破坏性变更雷达 · 开源实战 · 数理科技图谱
+                所有人的 AI 网 · 12 月 AI / 科技 / 物理 / 数学融合与 Git 历史归档
               </p>
             </div>
           </div>
 
           <nav className="hidden shrink-0 items-center gap-1 md:flex">
-            {[
-              { key: 'radar', label: '情报雷达', icon: Radio },
-              { key: 'tools', label: '开源工具', icon: Wrench },
-              { key: 'learn', label: '数理图谱', icon: BrainCircuit },
-              { key: 'watch', label: '监控订阅', icon: BellRing },
-              { key: 'talk', label: '交流区', icon: MessageSquare },
-            ].map(({ key, label, icon: Icon }) => (
+            {navItems.map(({ key, label, icon: Icon }) => (
               <button
                 key={key}
-                onClick={() => setTab(key as TabKey)}
+                onClick={() => setTab(key)}
                 className={`inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-xl px-3 py-1.5 text-xs font-medium transition ${
                   tab === key
                     ? 'bg-indigo-600 text-white shadow-sm'
@@ -226,7 +235,7 @@ export function App() {
               onClick={() => setSearchOpen(true)}
               className="inline-flex shrink-0 items-center gap-2 whitespace-nowrap rounded-xl border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 hover:border-indigo-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-400"
             >
-              <Search className="h-3.5 w-3.5" />
+              <Search className="h-3.5 w-3.5 shrink-0" />
               <span className="hidden sm:inline">全局搜索</span>
               <kbd className="rounded bg-slate-200/80 px-1.5 py-0.5 font-mono text-[10px] dark:bg-slate-800">
                 Ctrl K
@@ -245,17 +254,11 @@ export function App() {
 
         {/* Mobile Nav */}
         <div className="flex gap-1 overflow-x-auto border-t border-slate-200/70 px-4 py-2 md:hidden dark:border-slate-800">
-          {[
-            { key: 'radar', label: '情报雷达' },
-            { key: 'tools', label: '开源工具' },
-            { key: 'learn', label: '数理图谱' },
-            { key: 'watch', label: '监控订阅' },
-            { key: 'talk', label: '交流区' },
-          ].map(({ key, label }) => (
+          {navItems.map(({ key, label }) => (
             <button
               key={key}
-              onClick={() => setTab(key as TabKey)}
-              className={`shrink-0 rounded-lg px-3 py-1 text-xs font-medium ${
+              onClick={() => setTab(key)}
+              className={`shrink-0 whitespace-nowrap rounded-lg px-3 py-1 text-xs font-medium ${
                 tab === key
                   ? 'bg-indigo-600 text-white'
                   : 'text-slate-600 dark:text-slate-300'
@@ -272,27 +275,27 @@ export function App() {
         {/* Compact Overview Metrics */}
         <section className="mb-6 grid grid-cols-2 gap-3 sm:grid-cols-4">
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">已核验情报</div>
+            <div className="text-xs text-slate-500">12 月融合情报</div>
             <div className="mt-1 font-mono text-2xl font-bold text-slate-900 dark:text-white">
               {signals.length}
             </div>
           </div>
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">破坏性 / 安全预警</div>
-            <div className="mt-1 font-mono text-2xl font-bold text-rose-500">
-              {breakingCount}
-            </div>
-          </div>
-          <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">开源工具 & 图谱节点</div>
+            <div className="text-xs text-slate-500">核心 AI 工具与网站</div>
             <div className="mt-1 font-mono text-2xl font-bold text-indigo-500">
-              {tools.length + learnNodes.length}
+              {tools.length}
             </div>
           </div>
           <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="text-xs text-slate-500">我的订阅监控</div>
+            <div className="text-xs text-slate-500">数理图谱 & Git 归档</div>
+            <div className="mt-1 font-mono text-2xl font-bold text-violet-500">
+              {learnNodes.length + historyItems.length}
+            </div>
+          </div>
+          <div className="rounded-2xl border border-slate-200/80 bg-white p-4 dark:border-slate-800 dark:bg-slate-900/70">
+            <div className="text-xs text-slate-500">审计链记录 / 监控</div>
             <div className="mt-1 font-mono text-2xl font-bold text-emerald-500">
-              {watchedProjects.length}
+              {auditLogs.length} / {watchedProjects.length}
             </div>
           </div>
         </section>
@@ -320,6 +323,14 @@ export function App() {
           />
         )}
 
+        {tab === 'history' && (
+          <HistoryAuditView
+            historyItems={historyItems}
+            auditLogs={auditLogs}
+            syncStatus={syncStatus}
+          />
+        )}
+
         {tab === 'watch' && (
           <WatchView
             availableProjects={availableProjects}
@@ -342,7 +353,7 @@ export function App() {
       <footer className="mt-12 border-t border-slate-200/80 py-6 text-xs text-slate-500 dark:border-slate-800">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6">
           <div>
-            AIKJX.com · 以一手信源 Diff、开源实战与 30 年常青数理原理构建的 AI 自动化情报网
+            AI科级星 (AIKJX.com) · 所有人的 AI 网 · 每 10 分钟企业级自动搜集与 Git 历史留证
           </div>
           <div className="flex items-center gap-4">
             <a
