@@ -1,5 +1,29 @@
 [
   {
+    "id": "hist-122b98dae01ce499",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "数学",
+    "title": "[leanprover/lean4] v4.38.0-rc1",
+    "summary": "<p>chore: prepare release</p>",
+    "verification": "verified-primary",
+    "sourceName": "Lean 4 Releases",
+    "sourceUrl": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1",
+    "contentHash": "122b98dae01ce499"
+  },
+  {
+    "id": "hist-761d6a8abffbcdab",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "物理",
+    "title": "[Physics World] New microscope uses light and electrons to overcome the diffraction limit at high speed",
+    "summary": "Near-field instrument achieves rapid imaging The post New microscope uses light and electrons to overcome the diffraction limit at high speed appeared first on Physics World .",
+    "verification": "verified-primary",
+    "sourceName": "Physics World",
+    "sourceUrl": "https://physicsworld.com/a/new-microscope-uses-light-and-electrons-to-overcome-the-diffraction-limit-at-high-speed/",
+    "contentHash": "761d6a8abffbcdab"
+  },
+  {
     "id": "hist-6fe096508a094cd9",
     "date": "2026-12-16",
     "month": "2026-12",
