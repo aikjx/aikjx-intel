@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>AIKJX.com · 软件生态与 AI 基础设施情报雷达</title>
+    <link>https://aikjx.com</link>
+    <description>每日 AI 自动更新的破坏性变更、开源工具与数理科技情报</description>
+    <item>
+      <title>Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme</title>
+      <link>https://tailwindcss.com/docs/upgrade-guide</link>
+      <guid isPermaLink="false">sig-tailwind-v4-config</guid>
+      <description>新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。</description>
+    </item>
+    <item>
+      <title>Model Context Protocol (MCP) 传输规范聚焦 Streamable HTTP，逐步淘汰旧版分体 SSE</title>
+      <link>https://modelcontextprotocol.io/specification</link>
+      <guid isPermaLink="false">sig-mcp-streamable-http</guid>
+      <description>远程 Agent 工具服务不再强制维持双端点（/sse + /messages），单端点 Streamable HTTP 成为跨云平台部署标准。</description>
+    </item>
+  </channel>
+</rss>

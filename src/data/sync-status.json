@@ -1,0 +1,32 @@
+{
+  "lastRunAt": "2026-12-16T17:30:00+08:00",
+  "mode": "seed",
+  "executionReady": true,
+  "summaryNote": "当前展示首批人工核验的一手情报与图谱基线；每日 06:00 (UTC+8) 由 GitHub Actions 触发 updater/daily_sync.py 自动拉取 GitHub Releases / arXiv 并按真实抓取状态更新。",
+  "sources": [
+    {
+      "name": "GitHub Releases (AI Infra & DevTools)",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 4,
+      "lastCheckedAt": "2026-12-16T17:30:00+08:00",
+      "note": "基线已核验来源链接与版本号"
+    },
+    {
+      "name": "arXiv cs.AI / cs.CL / math / physics",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 1,
+      "lastCheckedAt": "2026-12-16T17:30:00+08:00",
+      "note": "已建立信息论 × RAG 与数理图谱映射"
+    },
+    {
+      "name": "LLM API Pricing & Protocol Changelogs",
+      "kind": "changelog",
+      "status": "ok",
+      "fetchedCount": 2,
+      "lastCheckedAt": "2026-12-16T17:30:00+08:00",
+      "note": "已覆盖 Prompt Caching 计费与 MCP Streamable HTTP"
+    }
+  ]
+}

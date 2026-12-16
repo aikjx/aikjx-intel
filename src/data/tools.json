@@ -1,0 +1,127 @@
+[
+  {
+    "id": "tool-llt",
+    "name": "Lenovo Legion Toolkit",
+    "tagline": "轻量开源替代联想 Vantage / 电脑管家，精准控制功耗、风扇曲线与独显切换",
+    "category": "system-ops",
+    "license": "GPL-3.0",
+    "repo": "https://github.com/LenovoLegionToolkit-Team/LenovoLegionToolkit",
+    "starsLabel": "社区活跃维护",
+    "platforms": ["Windows 10/11"],
+    "installCommand": "winget install LenovoLegionToolkitTeam.LenovoLegionToolkit",
+    "quickStart": "安装后在设置中勾选禁用冲突的官方 Vantage / Hotkeys 服务，并可开启长期插电电池养护模式。",
+    "pros": [
+      "几乎零后台内存占用，无商业推广与广告弹窗",
+      "支持触发器自动化（插拔电源/启动游戏自动切模式）",
+      "内置命令行 llt.exe 便于脚本集成"
+    ],
+    "caveats": [
+      "仅支持 Lenovo Legion / LOQ 兼容机型",
+      "需配合禁用官方冲突服务以免模式互相覆盖"
+    ],
+    "alternatives": ["Universal x86 Tuning Utility", "Lenovo Vantage"]
+  },
+  {
+    "id": "tool-uxtu",
+    "name": "Universal x86 Tuning Utility (UXTU)",
+    "tagline": "面向 AMD Ryzen 与 Intel 移动/桌面处理器的功耗墙、温控与曲线降压调优工具",
+    "category": "system-ops",
+    "license": "GPL-3.0",
+    "repo": "https://github.com/JamesCJ60/Universal-x86-Tuning-Utility",
+    "starsLabel": "Ryzen 调优标配",
+    "platforms": ["Windows"],
+    "installCommand": "winget install JamesCJ60.Universalx86TuningUtility",
+    "quickStart": "针对 Ryzen 5000HX/7000 系列可先设定温度上限（如 85°C）并小步测试 Curve Optimizer 降压幅度。",
+    "pros": [
+      "无需进 BIOS 解锁即可实时调校 PPT / TDP / 温控墙",
+      "支持自适应温度模式与分应用配置文件"
+    ],
+    "caveats": [
+      "降压过度会引发系统重启或蓝屏，需逐步压测稳定性",
+      "建议调优前建立系统还原点"
+    ],
+    "alternatives": ["Ryzen Master", "ThrottleStop (Intel)"]
+  },
+  {
+    "id": "tool-windirstat",
+    "name": "WinDirStat",
+    "tagline": "经典的开源 Windows 磁盘占用可视化扫描器，一眼定位吃掉 C 盘的大文件",
+    "category": "system-ops",
+    "license": "GPL-2.0",
+    "repo": "https://github.com/windirstat/windirstat",
+    "starsLabel": "20 年长青工具",
+    "platforms": ["Windows"],
+    "installCommand": "winget install WinDirStat.WinDirStat",
+    "quickStart": "以管理员身份扫描 C: 盘，按矩形色块体积由大到小排查 Docker vhdx、休眠文件、缓存目录。",
+    "pros": [
+      "纯本地只读扫描，直观树状图 + 色块映射",
+      "不会像部分“清理大师”那样误删系统关键注册表"
+    ],
+    "caveats": [
+      "超大磁盘扫描速度略慢于基于 NTFS MFT 的闭源工具",
+      "删除系统目录文件前务必确认用途（如 WinSxS 不可直接硬删）"
+    ],
+    "alternatives": ["BleachBit", "ncdu (Linux/WSL)"]
+  },
+  {
+    "id": "tool-system-informer",
+    "name": "System Informer",
+    "tagline": "替代任务管理器的硬核开源系统诊断器（原 Process Hacker），深挖内存/IO/句柄",
+    "category": "system-ops",
+    "license": "GPL-3.0",
+    "repo": "https://github.com/winsiderss/systeminformer",
+    "starsLabel": "开发者必备",
+    "platforms": ["Windows"],
+    "installCommand": "winget install WinsiderSS.SystemInformer",
+    "quickStart": "按 Working Set / Private Bytes 排序找出吃内存的 Electron 与容器进程，或查看磁盘实时读写来源。",
+    "pros": [
+      "支持内核级进程树、文件句柄锁定查询与网络端口归属",
+      "可精准排查是谁占用了高额内存压缩或磁盘 IO"
+    ],
+    "caveats": [
+      "部分内核驱动功能可能触发反作弊软件提示，平时可按需开启"
+    ],
+    "alternatives": ["Process Explorer", "Windows 任务管理器"]
+  },
+  {
+    "id": "tool-vllm",
+    "name": "vLLM",
+    "tagline": "基于 PagedAttention 的高吞吐大模型推理服务引擎，兼容 OpenAI API 协议",
+    "category": "ai-runtime",
+    "license": "Apache-2.0",
+    "repo": "https://github.com/vllm-project/vllm",
+    "starsLabel": "AI 推理核心基建",
+    "platforms": ["Linux", "WSL2", "Docker"],
+    "installCommand": "pip install vllm && vllm serve Qwen/Qwen2.5-7B-Instruct",
+    "quickStart": "开启 --enable-prefix-caching 后可直接作为多智能体与自动化更新脚本的本地/私有大模型后端。",
+    "pros": [
+      "PagedAttention 显著提升显存利用率与并发吞吐",
+      "原生兼容 OpenAI Chat Completions 接口，无缝接入现有 Agent"
+    ],
+    "caveats": [
+      "Windows 宿主机建议通过 WSL2 或 Docker 运行",
+      "需匹配正确的 CUDA 与 PyTorch 版本"
+    ],
+    "alternatives": ["llama.cpp", "SGLang", "Ollama"]
+  },
+  {
+    "id": "tool-uv",
+    "name": "uv (Astral)",
+    "tagline": "Rust 编写的超高速 Python 包管理器与虚拟环境工具，替代 pip / poetry / pyenv",
+    "category": "dev-infra",
+    "license": "MIT / Apache-2.0",
+    "repo": "https://github.com/astral-sh/uv",
+    "starsLabel": "Python 生态新标准",
+    "platforms": ["Windows", "macOS", "Linux"],
+    "installCommand": "powershell -ExecutionPolicy ByPass -c \"irm https://astral.sh/uv/install.ps1 | iex\"",
+    "quickStart": "用 uv sync 锁定跨平台依赖，或用 uv run script.py 自动创建隔离环境运行 AI 采集脚本。",
+    "pros": [
+      "依赖解析与安装速度比传统 pip 快 10–100 倍",
+      "单二进制文件零依赖，内置 Python 版本管理"
+    ],
+    "caveats": [
+      "注意及时清理缓存目录（uv cache clean）以免长期占用 C 盘"
+    ],
+    "alternatives": ["pip + venv", "Poetry", "Conda"]
+  }
+]

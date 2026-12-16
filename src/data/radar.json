@@ -1,0 +1,170 @@
+[
+  {
+    "id": "sig-tailwind-v4-config",
+    "title": "Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme",
+    "summary": "新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。",
+    "severity": "breaking",
+    "domain": "frontend",
+    "project": "tailwindlabs/tailwindcss",
+    "version": "v4.0",
+    "publishedAt": "2026-12-16",
+    "sourceName": "Tailwind CSS Docs",
+    "sourceUrl": "https://tailwindcss.com/docs/upgrade-guide",
+    "tags": ["Tailwind", "Vite", "CSS", "破坏性变更"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "tailwind.config.js + @tailwind base; @tailwind components; @tailwind utilities;",
+      "after": "@import \"tailwindcss\"; + @theme { --color-brand: ...; }",
+      "impactScope": "所有从 v3 升级到 v4 的前端工程与组件库脚手架",
+      "migrationCommand": "npx @tailwindcss/upgrade"
+    },
+    "actionChecklist": [
+      "将 PostCSS 插件替换为 @tailwindcss/vite（Vite 项目）",
+      "把旧版 theme.extend 令牌迁移到 CSS @theme 块",
+      "检查第三方组件库是否仍依赖旧版 config JS 导出"
+    ]
+  },
+  {
+    "id": "sig-mcp-streamable-http",
+    "title": "Model Context Protocol (MCP) 传输规范聚焦 Streamable HTTP，逐步淘汰旧版分体 SSE",
+    "summary": "远程 Agent 工具服务不再强制维持双端点（/sse + /messages），单端点 Streamable HTTP 成为跨云平台（Workers/CloudRun）部署标准。",
+    "severity": "breaking",
+    "domain": "ai-infra",
+    "project": "modelcontextprotocol/specification",
+    "version": "2025-03+",
+    "publishedAt": "2026-12-16",
+    "sourceName": "MCP Specification",
+    "sourceUrl": "https://modelcontextprotocol.io/specification",
+    "tags": ["MCP", "Agent", "HTTP", "协议演进"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "独立长连接 GET /sse + POST /messages 双通道鉴权",
+      "after": "统一 POST/GET /mcp 端点，按需升级 SSE 流并支持无状态会话恢复",
+      "impactScope": "所有提供远程工具接入的 AI 中台、IDE 插件与 SaaS API",
+      "migrationCommand": "cargo check -p mox-mcp-server"
+    },
+    "actionChecklist": [
+      "为现有 MCP Server 增加单端点 /mcp 路由适配",
+      "对无状态请求禁用隐式内存会话依赖，改用 Session-Id Header 校验",
+      "保留本地 stdio 模式供桌面端 CLI 客户端兼容"
+    ]
+  },
+  {
+    "id": "sig-react19-ref-prop",
+    "title": "React 19 正式将 ref 变为普通函数组件 prop，forwardRef 进入废弃倒计时",
+    "summary": "函数组件可直接接收 ref 属性并透传，同时 Form Actions 与 useOptimistic 成为标准表单状态原语。",
+    "severity": "release",
+    "domain": "frontend",
+    "project": "facebook/react",
+    "version": "v19.x",
+    "publishedAt": "2026-12-15",
+    "sourceName": "React Official Blog",
+    "sourceUrl": "https://react.dev/blog/2024/12/05/react-19",
+    "tags": ["React 19", "TypeScript", "UI 架构"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "const Input = forwardRef<HTMLInputElement, Props>((props, ref) => ...)",
+      "after": "function Input({ ref, ...props }: Props & { ref?: Ref<HTMLInputElement> }) { ... }",
+      "impactScope": "自研 UI 组件库、表单封装层与 @types/react 类型声明",
+      "migrationCommand": "npx codemod react/19/migration-recipe"
+    },
+    "actionChecklist": [
+      "新组件不再编写 forwardRef 样板代码",
+      "升级 @types/react 至 ^19.0.0 并检查 ref 回调返回值类型"
+    ]
+  },
+  {
+    "id": "sig-vllm-fp8-kv",
+    "title": "本地/私有化推理显存优化：FP8 KV Cache 与 Prefix Caching 成为高并发默认基线",
+    "summary": "在 16GB–24GB 单卡（如 RTX 3080/4090）或云推理节点上，启用前缀缓存与量化 KV Cache 可显著降低多轮 Agent 对话首字延迟。",
+    "severity": "release",
+    "domain": "ai-infra",
+    "project": "vllm-project/vllm",
+    "version": "v0.6+",
+    "publishedAt": "2026-12-15",
+    "sourceName": "vLLM Documentation",
+    "sourceUrl": "https://docs.vllm.ai/",
+    "tags": ["vLLM", "推理加速", "KV Cache", "本地算力"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "每轮对话重算系统提示词 KV，FP16 显存随并发线性爆炸",
+      "after": "--enable-prefix-caching + PagedAttention 复用共享系统前缀",
+      "impactScope": "自建模型网关、多智能体长上下文并发调用",
+      "migrationCommand": "vllm serve <model> --enable-prefix-caching"
+    },
+    "actionChecklist": [
+      "固定系统提示词顺序以最大化 Prefix Cache 命中率",
+      "监控显存碎片与 TTFT（首字延迟）P95 指标"
+    ]
+  },
+  {
+    "id": "sig-llm-prompt-caching-pricing",
+    "title": "大模型计费结构分化：Prompt Caching 命中与 Batch 异步折扣成成本核心杠杆",
+    "summary": "主流 API 厂商对缓存命中的输入 Token 给予 50%–90% 折扣，未做提示词前缀固化的 Agent 平台成本将高出数倍。",
+    "severity": "pricing",
+    "domain": "llm-api",
+    "project": "Multi-Provider LLM Pricing",
+    "version": "2026-Q4",
+    "publishedAt": "2026-12-14",
+    "sourceName": "Provider Changelogs",
+    "sourceUrl": "https://platform.openai.com/docs/guides/prompt-caching",
+    "tags": ["API 定价", "Prompt Caching", "成本优化"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "把动态时间戳/用户信息拼在 System Prompt 最前面导致缓存全部失效",
+      "after": "静态指令 + 工具 Schema 置顶，动态上下文放末尾，夜间批处理走 Batch API",
+      "impactScope": "所有高频调用外部大模型 API 的自动化网站与 Agent 服务"
+    },
+    "actionChecklist": [
+      "禁止在 System Prompt 头部拼接 current_time 等动态变量",
+      "将每日定时信息抓取摘要任务切换到异步 Batch 队列"
+    ]
+  },
+  {
+    "id": "sig-supply-chain-lockfile",
+    "title": "开源依赖供应链安全基线：CI 强制 --frozen-lockfile 与最小权限 Token 成为必需项",
+    "summary": "高频自动化站点若允许未锁版本安装或宽权限 CI Token，极易在自动更新流程中被投毒；需配合签名与只读最小权限隔离。",
+    "severity": "security",
+    "domain": "systems",
+    "project": "OpenSSF / pnpm / Cargo",
+    "version": "2026 Baseline",
+    "publishedAt": "2026-12-14",
+    "sourceName": "GitHub Security Best Practices",
+    "sourceUrl": "https://docs.github.com/en/actions/security-for-github-actions",
+    "tags": ["供应链安全", "CI/CD", "Lockfile"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "CI 中直接运行 npm install / curl | bash 且 GITHUB_TOKEN 默认 write-all",
+      "after": "pnpm install --frozen-lockfile + 显式声明 permissions: contents: write",
+      "impactScope": "GitHub Actions 自动每日更新管线与静态站点构建部署",
+      "migrationCommand": "pnpm install --frozen-lockfile"
+    },
+    "actionChecklist": [
+      "在 GitHub Actions 顶层设置最小 permissions",
+      "自动化采集脚本仅写数据 JSON，不动态执行外部下载脚本"
+    ]
+  },
+  {
+    "id": "sig-info-bottleneck-rag",
+    "title": "数理视角看检索增强（RAG）失真：互信息下界与长上下文注意力稀释规律",
+    "summary": "盲目把 100k Token 全塞进上下文会导致“Lost in the Middle”；基于图谱结构化压缩后再检索在信噪比与成本上均占优。",
+    "severity": "paper",
+    "domain": "math-physics",
+    "project": "Information Theory × RAG",
+    "version": "Foundational",
+    "publishedAt": "2026-12-13",
+    "sourceName": "arXiv cs.CL / Information Theory",
+    "sourceUrl": "https://arxiv.org/list/cs.CL/recent",
+    "tags": ["信息论", "知识图谱", "RAG", "数学原理"],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "整篇文档暴力切 chunk 后按余弦相似度 Top-20 堆进 Prompt",
+      "after": "事实三元组 + 原文锚点索引检索，在保持互信息的同时压缩无关熵噪声",
+      "impactScope": "长期知识库架构设计与 AI 问答准确率"
+    },
+    "actionChecklist": [
+      "每条知识单元保留独立唯一 ID 与原文证据指针",
+      "先做权限与主题过滤，再做向量/关键词混合重排"
+    ]
+  }
+]
