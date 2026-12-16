@@ -1,7 +1,23 @@
 # AI科级星 (AIKJX.com) · 所有人的 AI · 科技 · 物理 · 数学情报网
 
-> **定位**：融合 **AI、科技、物理、数学** 的前沿动态与常青原理，汇总 **核心 AI 工具与网站**，以 **每 10 分钟企业级自动采集 + Git 历史归档 + 哈希链审计** 长期稳定运营。  
-> **技术栈**：React 19 + TypeScript + Vite 6 + Tailwind CSS v4 + Lucide Icons + Python 企业级采集引擎 + GitHub Actions。
+> **定位**：融合 **AI、科技、物理、数学** 的前沿动态与常青原理，汇总 **核心 AI 工具与网站**，以 **高性能 Rust 核心引擎 + 每 10 分钟企业级自动采集 + Git 历史归档 + 哈希链审计** 长期稳定运营。  
+> **技术栈**：Rust (`aikjx-core` + `aikjx-cli`: SimHash LSH / Okapi BM25 / Aho-Corasick / SQLite WAL / Axum) + React 19 + TypeScript + Vite 6 + Tailwind CSS v4。
+
+## Rust 高性能核心引擎 (`crates/`)
+
+- **64-bit SimHash + 7×9-bit 抽屉原理 LSH 索引**（[simhash.rs](crates/aikjx-core/src/algo/simhash.rs)）：汉明距离 `<= 6` 零漏检近重过滤，免疫标点与虚词差异。
+- **Okapi BM25 混合检索引擎**（[bm25.rs](crates/aikjx-core/src/algo/bm25.rs)）：中英文双元组分词倒排索引 + 热度融合排序。
+- **纯 Rust Aho-Corasick 自动机合规扫描**（[ac_compliance.rs](crates/aikjx-core/src/algo/ac_compliance.rs)）：单遍 O(N) 线性扫描 PII/密钥前缀、HTTPS 公开源与依赖许可证。
+- **SQLite WAL 事务存储 + Rayon 并发采集**（[store/mod.rs](crates/aikjx-core/src/store/mod.rs)、[feed/mod.rs](crates/aikjx-core/src/feed/mod.rs)）：并发抓取、连续失败 3 次熔断、原子快照导出、SHA-256 哈希链审计账本。
+
+```bash
+cargo test --workspace
+cargo clippy --workspace --all-targets -- -D warnings
+cargo run --release -p aikjx-cli -- bench --docs 10000
+cargo run --release -p aikjx-cli -- sync
+cargo run --release -p aikjx-cli -- search "Lean 4"
+cargo run --release -p aikjx-cli -- serve --port 8788
+```
 
 ## 核心板块
 

@@ -1,334 +1,85 @@
 [
   {
-    "id": "auto-cce1e890bd26b596",
-    "title": "[vllm-project/vllm] proto-v0.7.0: vllm-proto 0.7.0",
-    "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
-    "severity": "release",
-    "domain": "ai-infra",
-    "project": "vllm-project/vllm",
-    "version": "proto-v0.7.0:",
-    "publishedAt": "2026-12-16",
-    "sourceName": "vLLM Releases",
-    "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
-    "tags": [
-      "vllm-project/vllm",
-      "AI",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
-      "impactScope": "关注 vllm-project/vllm 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-d0f86fa27d87fb57",
-    "title": "[vllm-project/vllm] v0.36.0rc0",
-    "summary": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
-    "severity": "release",
-    "domain": "ai-infra",
-    "project": "vllm-project/vllm",
-    "version": "v0.36.0rc0",
-    "publishedAt": "2026-12-15",
-    "sourceName": "vLLM Releases",
-    "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
-    "tags": [
-      "vllm-project/vllm",
-      "AI",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
-      "impactScope": "关注 vllm-project/vllm 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-861ab0f7e4f87583",
-    "title": "[leanprover/lean4] v4.37.0",
-    "summary": "This is the v4.37.0 release of Lean. View the release notes for more information.",
-    "severity": "release",
-    "domain": "math-physics",
-    "project": "leanprover/lean4",
-    "version": "v4.37.0",
-    "publishedAt": "2026-12-15",
-    "sourceName": "Lean 4 Releases",
-    "sourceUrl": "https://github.com/leanprover/lean4/releases/tag/v4.37.0",
-    "tags": [
-      "leanprover/lean4",
-      "数学",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "This is the v4.37.0 release of Lean. View the release notes for more information.",
-      "impactScope": "关注 leanprover/lean4 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-ab52b8b50f045068",
-    "title": "[leanprover/lean4] v4.37.0-rc2",
-    "summary": "This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.",
-    "severity": "release",
-    "domain": "math-physics",
-    "project": "leanprover/lean4",
-    "version": "v4.37.0-rc2",
-    "publishedAt": "2026-12-02",
-    "sourceName": "Lean 4 Releases",
-    "sourceUrl": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
-    "tags": [
-      "leanprover/lean4",
-      "数学",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.",
-      "impactScope": "关注 leanprover/lean4 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-5206eb3b87def4d2",
-    "title": "[astral-sh/uv] 0.13.16",
-    "summary": "Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints",
-    "severity": "release",
-    "domain": "open-source",
-    "project": "astral-sh/uv",
-    "version": "0.13.16",
-    "publishedAt": "2026-12-16",
-    "sourceName": "uv Releases",
-    "sourceUrl": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
-    "tags": [
-      "astral-sh/uv",
-      "科技",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints",
-      "impactScope": "关注 astral-sh/uv 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-0c6e783c7e360d06",
-    "title": "[astral-sh/uv] 0.13.15",
-    "summary": "Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 ( astral-sh/uv#23535 ) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ( astral",
-    "severity": "release",
-    "domain": "open-source",
-    "project": "astral-sh/uv",
-    "version": "0.13.15",
-    "publishedAt": "2026-12-12",
-    "sourceName": "uv Releases",
-    "sourceUrl": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
-    "tags": [
-      "astral-sh/uv",
-      "科技",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 ( astral-sh/uv#23535 ) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ( astral",
-      "impactScope": "关注 astral-sh/uv 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-2d809ce11beac136",
-    "title": "[tailwindlabs/tailwindcss] v4.3.5",
-    "summary": "Fixed Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plugin with thousands of values) ( #20663 ) Don't crash or create a fallback with the wrong color for a color-mix(…) without a ",
-    "severity": "release",
+    "id": "sig-tailwind-v4-config",
+    "title": "Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme",
+    "summary": "新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。",
+    "severity": "breaking",
     "domain": "frontend",
     "project": "tailwindlabs/tailwindcss",
-    "version": "v4.3.5",
-    "publishedAt": "2026-11-06",
-    "sourceName": "Tailwind CSS Releases",
-    "sourceUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5",
-    "tags": [
-      "tailwindlabs/tailwindcss",
-      "科技",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "Fixed Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plugin with thousands of values) ( #20663 ) Don't crash or create a fallback with the wrong color for a color-mix(…) without a ",
-      "impactScope": "关注 tailwindlabs/tailwindcss 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-d5debc6286f3a1b6",
-    "title": "[tailwindlabs/tailwindcss] v4.3.4",
-    "summary": "Added Add @tailwindcss/turbopack , a Turbopack loader for using Tailwind CSS with Next.js ( #20367 ) Fixed Ensure watch mode detects changes to symlinked @source files whose real paths aren't otherwise scanned ( #20356 ) Ensure variants usi",
-    "severity": "security",
-    "domain": "frontend",
-    "project": "tailwindlabs/tailwindcss",
-    "version": "v4.3.4",
-    "publishedAt": "2026-11-09",
-    "sourceName": "Tailwind CSS Releases",
-    "sourceUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.4",
-    "tags": [
-      "tailwindlabs/tailwindcss",
-      "科技",
-      "github-releases"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "Added Add @tailwindcss/turbopack , a Turbopack loader for using Tailwind CSS with Next.js ( #20367 ) Fixed Ensure watch mode detects changes to symlinked @source files whose real paths aren't otherwise scanned ( #20356 ) Ensure variants usi",
-      "impactScope": "关注 tailwindlabs/tailwindcss 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-65c7f33f5231526b",
-    "title": "[arXiv cs.AI] An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
-    "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp",
-    "severity": "security",
-    "domain": "ai-infra",
-    "project": "arXiv cs.AI",
-    "version": "Latest",
+    "version": "v4.0",
     "publishedAt": "2026-12-16",
-    "sourceName": "arXiv cs.AI",
-    "sourceUrl": "https://arxiv.org/abs/2612.22966",
+    "sourceName": "Tailwind CSS Docs",
+    "sourceUrl": "https://tailwindcss.com/docs/upgrade-guide",
     "tags": [
-      "arXiv cs.AI",
-      "AI",
-      "arxiv-rss"
+      "Tailwind",
+      "Vite",
+      "CSS",
+      "破坏性变更"
     ],
     "confidence": "verified-primary",
-    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
     "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp",
-      "impactScope": "关注 arXiv cs.AI 的技术与科研用户"
+      "before": "tailwind.config.js + @tailwind base; @tailwind components; @tailwind utilities;",
+      "after": "@import \"tailwindcss\"; + @theme { --color-brand: ...; }",
+      "impactScope": "所有从 v3 升级到 v4 的前端工程与组件库脚手架",
+      "migrationCommand": "npx @tailwindcss/upgrade"
     },
     "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
+      "将 PostCSS 插件替换为 @tailwindcss/vite（Vite 项目）",
+      "把旧版 theme.extend 令牌迁移到 CSS @theme 块"
     ]
   },
   {
-    "id": "auto-85bc21fbd94c140a",
-    "title": "[arXiv cs.AI] SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-    "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which ",
-    "severity": "paper",
+    "id": "sig-2026-12-durable-microvm-agents",
+    "title": "[2026-12 工程架构] Durable Execution + MicroVM 沙盒成为生产级 AI Agent 刚性标准",
+    "summary": "企业界在 12 月普遍淘汰脆弱的裸脚本式 Agent，转向带持久化状态检查点、严格 Schema 校验与隔离容器执行的企业级流水线。",
+    "severity": "breaking",
     "domain": "ai-infra",
-    "project": "arXiv cs.AI",
-    "version": "Latest",
+    "project": "Enterprise Agent Architecture",
+    "version": "2026-12 Baseline",
     "publishedAt": "2026-12-16",
-    "sourceName": "arXiv cs.AI",
-    "sourceUrl": "https://arxiv.org/abs/2612.22969",
+    "sourceName": "AIKJX Enterprise Architecture",
+    "sourceUrl": "https://modelcontextprotocol.io/specification",
     "tags": [
-      "arXiv cs.AI",
-      "AI",
-      "arxiv-rss"
+      "企业级架构",
+      "Durable Execution",
+      "沙盒隔离",
+      "MCP"
     ],
     "confidence": "verified-primary",
-    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
+    "fusionNote": "数学上的状态机不变性与分布式 Outbox 事务落地到 AI 工程，正是『AI 科级星』每 10 分钟稳定自动更新的底层范式。",
     "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which ",
-      "impactScope": "关注 arXiv cs.AI 的技术与科研用户"
+      "before": "单脚本直连大模型 + 失败静默跳过或直接覆盖线上文件",
+      "after": "锁文件防并发 + SHA-256 内容去重 + 熔断隔离 + 原子写入 + 哈希链审计日志",
+      "impactScope": "所有 7×24 小时无人值守自动采集、内容生成与自动化部署站点",
+      "migrationCommand": "python updater/daily_sync.py --dry-run --offline"
     },
     "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
+      "为自动任务增加幂等去重键与局部熔断器，避免单个 RSS 故障拖垮全站",
+      "保留 Git 历史快照与 NDJSON 审计链，确保每次自动变更可追溯、可回滚"
     ]
   },
   {
-    "id": "auto-1754a4da51f088c5",
-    "title": "[arXiv Math] The Ayer-Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets",
-    "summary": "arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o",
+    "id": "auto-cd245c59e00ed4c6",
+    "title": "[Physics World] Closing the gap in cosmic magnetogenesis",
+    "summary": "Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys",
     "severity": "paper",
     "domain": "math-physics",
-    "project": "arXiv Math",
+    "project": "Physics World",
     "version": "Latest",
     "publishedAt": "2026-12-16",
-    "sourceName": "arXiv math.GM",
-    "sourceUrl": "https://arxiv.org/abs/2612.24311",
+    "sourceName": "Physics World",
+    "sourceUrl": "https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/",
     "tags": [
-      "arXiv Math",
-      "数学",
-      "arxiv-rss"
+      "Physics World",
+      "物理",
+      "physics-rss"
     ],
     "confidence": "verified-primary",
-    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
+    "fusionNote": "自动归档至『物理』频道并通过 SHA-256 指纹去重。",
     "diff": {
       "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o",
-      "impactScope": "关注 arXiv Math 的技术与科研用户"
-    },
-    "actionChecklist": [
-      "点击一手信源核对完整原文、数学推导或变更日志",
-      "在测试环境验证后再同步到生产依赖"
-    ]
-  },
-  {
-    "id": "auto-c584b2446d797f04",
-    "title": "[arXiv Math] Mixed Hodge Modules and Canonical Perverse Extensions for Multi-Node Conifold Degenerations",
-    "summary": "arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod",
-    "severity": "paper",
-    "domain": "math-physics",
-    "project": "arXiv Math",
-    "version": "Latest",
-    "publishedAt": "2026-12-16",
-    "sourceName": "arXiv math.GM",
-    "sourceUrl": "https://arxiv.org/abs/2604.05367",
-    "tags": [
-      "arXiv Math",
-      "数学",
-      "arxiv-rss"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
-    "diff": {
-      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod",
-      "impactScope": "关注 arXiv Math 的技术与科研用户"
+      "after": "Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys",
+      "impactScope": "关注 Physics World 的技术与科研用户"
     },
     "actionChecklist": [
       "点击一手信源核对完整原文、数学推导或变更日志",
@@ -364,27 +115,367 @@
     ]
   },
   {
-    "id": "auto-cd245c59e00ed4c6",
-    "title": "[Physics World] Closing the gap in cosmic magnetogenesis",
-    "summary": "Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys",
+    "id": "auto-c584b2446d797f04",
+    "title": "[arXiv Math] Mixed Hodge Modules and Canonical Perverse Extensions for Multi-Node Conifold Degenerations",
+    "summary": "arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod",
     "severity": "paper",
     "domain": "math-physics",
-    "project": "Physics World",
+    "project": "arXiv Math",
     "version": "Latest",
     "publishedAt": "2026-12-16",
-    "sourceName": "Physics World",
-    "sourceUrl": "https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/",
+    "sourceName": "arXiv math.GM",
+    "sourceUrl": "https://arxiv.org/abs/2604.05367",
     "tags": [
-      "Physics World",
-      "物理",
-      "physics-rss"
+      "arXiv Math",
+      "数学",
+      "arxiv-rss"
     ],
     "confidence": "verified-primary",
-    "fusionNote": "自动归档至『物理』频道并通过 SHA-256 指纹去重。",
+    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
     "diff": {
       "before": "上一轮已归档基线（见历史时间线或上游 Release）",
-      "after": "Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys",
-      "impactScope": "关注 Physics World 的技术与科研用户"
+      "after": "arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod",
+      "impactScope": "关注 arXiv Math 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "auto-1754a4da51f088c5",
+    "title": "[arXiv Math] The Ayer-Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets",
+    "summary": "arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o",
+    "severity": "paper",
+    "domain": "math-physics",
+    "project": "arXiv Math",
+    "version": "Latest",
+    "publishedAt": "2026-12-16",
+    "sourceName": "arXiv math.GM",
+    "sourceUrl": "https://arxiv.org/abs/2612.24311",
+    "tags": [
+      "arXiv Math",
+      "数学",
+      "arxiv-rss"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o",
+      "impactScope": "关注 arXiv Math 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "auto-85bc21fbd94c140a",
+    "title": "[arXiv cs.AI] SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "summary": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which ",
+    "severity": "paper",
+    "domain": "ai-infra",
+    "project": "arXiv cs.AI",
+    "version": "Latest",
+    "publishedAt": "2026-12-16",
+    "sourceName": "arXiv cs.AI",
+    "sourceUrl": "https://arxiv.org/abs/2612.22969",
+    "tags": [
+      "arXiv cs.AI",
+      "AI",
+      "arxiv-rss"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which ",
+      "impactScope": "关注 arXiv cs.AI 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "auto-65c7f33f5231526b",
+    "title": "[arXiv cs.AI] An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification",
+    "summary": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp",
+    "severity": "security",
+    "domain": "ai-infra",
+    "project": "arXiv cs.AI",
+    "version": "Latest",
+    "publishedAt": "2026-12-16",
+    "sourceName": "arXiv cs.AI",
+    "sourceUrl": "https://arxiv.org/abs/2612.22966",
+    "tags": [
+      "arXiv cs.AI",
+      "AI",
+      "arxiv-rss"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp",
+      "impactScope": "关注 arXiv cs.AI 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "auto-5206eb3b87def4d2",
+    "title": "[astral-sh/uv] 0.13.16",
+    "summary": "Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints",
+    "severity": "release",
+    "domain": "open-source",
+    "project": "astral-sh/uv",
+    "version": "0.13.16",
+    "publishedAt": "2026-12-16",
+    "sourceName": "uv Releases",
+    "sourceUrl": "https://github.com/astral-sh/uv/releases/tag/0.13.16",
+    "tags": [
+      "astral-sh/uv",
+      "科技",
+      "github-releases"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints",
+      "impactScope": "关注 astral-sh/uv 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "auto-cce1e890bd26b596",
+    "title": "[vllm-project/vllm] proto-v0.7.0: vllm-proto 0.7.0",
+    "summary": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+    "severity": "release",
+    "domain": "ai-infra",
+    "project": "vllm-project/vllm",
+    "version": "proto-v0.7.0:",
+    "publishedAt": "2026-12-16",
+    "sourceName": "vLLM Releases",
+    "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0",
+    "tags": [
+      "vllm-project/vllm",
+      "AI",
+      "github-releases"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).",
+      "impactScope": "关注 vllm-project/vllm 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "sig-2026-12-physics-nbp-sonic",
+    "title": "[2026-12 物理 × 芯片] 磷化铌突破铜互连极限、反向音爆首次实验验证与 Physics World 十大候选",
+    "summary": "12 月物理学集中涌现重磅进展：斯坦福发现磷化铌（Niobium Phosphide）在纳米尺度下越薄导电性反而越好；TU Delft 等团队在 370°C 硅油蒸汽中首次实现『反向音爆』；FQXi 探讨时空微观涨落对理想时钟精度的极限。",
+    "severity": "paper",
+    "domain": "math-physics",
+    "project": "Stanford / TU Delft / Physics World",
+    "version": "2026-12",
+    "publishedAt": "2026-12-15",
+    "sourceName": "Physics World / ScienceDaily",
+    "sourceUrl": "https://physicsworld.com/",
+    "tags": [
+      "物理",
+      "磷化铌",
+      "反向音爆",
+      "量子与引力"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "铜线微缩电阻飙升曾是算力芯片互连瓶颈，磷化铌等拓扑半金属材料为未来 AI 芯片互连提供了新物理路径。",
+    "diff": {
+      "before": "传统铜互连随线宽缩小电阻率急剧恶化，限制先进制程算力能效",
+      "after": "磷化铌薄膜随厚度降低反而提升导电率，有望突破纳米互连瓶颈",
+      "impactScope": "下一代 AI 芯片互连材料、超快流体热力学与精密量子计量"
+    },
+    "actionChecklist": [
+      "跟踪 12 月 17 日 Physics World 2026 年度十大物理突破最终榜单",
+      "关注拓扑材料在低温/先进封装互连中的工程化进展"
+    ]
+  },
+  {
+    "id": "sig-2026-12-qwen4-deepseek41-minimax4",
+    "title": "[2026-12 开源与网关] Qwen4-35B-A3B 开源、DeepSeek-V4.1-Flash 与 MiniMax M4 落地",
+    "summary": "12 月开源与推理侧密集升级：Qwen4-35B-A3B 推动本地/私有化 MoE 微调热潮；DeepSeek-V4.1-Flash 主打极速高性价比推理；MiniMax M4 提供 1M 上下文企业级接入。",
+    "severity": "pricing",
+    "domain": "ai-infra",
+    "project": "Qwen4 / DeepSeek-V4.1 / MiniMax M4",
+    "version": "2026-12",
+    "publishedAt": "2026-12-15",
+    "sourceName": "AI Release Tracker",
+    "sourceUrl": "https://huggingface.co/",
+    "tags": [
+      "Qwen4",
+      "DeepSeek",
+      "MiniMax",
+      "开源权重"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "开源稀疏 MoE 架构 + 百万上下文网关让中小团队能在单卡/轻量节点跑通企业级自动化情报管线。",
+    "diff": {
+      "before": "闭源重模型高延迟高单价，中小团队难以高频跑 10 分钟级任务",
+      "after": "轻量 Flash 模型 + 本地 Qwen4-35B-A3B 混合路由，大幅压低常规采集摘要成本",
+      "impactScope": "模型网关路由策略、本地推理节点与企业知识库成本结构"
+    },
+    "actionChecklist": [
+      "按任务难度分层路由：高频信息清洗走 Flash/本地权重，复杂决策走旗舰推理",
+      "检查第三方推理网关端点弃用时间表（如 Argon 向 Carbon 迁移）"
+    ]
+  },
+  {
+    "id": "auto-861ab0f7e4f87583",
+    "title": "[leanprover/lean4] v4.37.0",
+    "summary": "This is the v4.37.0 release of Lean. View the release notes for more information.",
+    "severity": "release",
+    "domain": "math-physics",
+    "project": "leanprover/lean4",
+    "version": "v4.37.0",
+    "publishedAt": "2026-12-15",
+    "sourceName": "Lean 4 Releases",
+    "sourceUrl": "https://github.com/leanprover/lean4/releases/tag/v4.37.0",
+    "tags": [
+      "leanprover/lean4",
+      "数学",
+      "github-releases"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "This is the v4.37.0 release of Lean. View the release notes for more information.",
+      "impactScope": "关注 leanprover/lean4 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "auto-d0f86fa27d87fb57",
+    "title": "[vllm-project/vllm] v0.36.0rc0",
+    "summary": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
+    "severity": "release",
+    "domain": "ai-infra",
+    "project": "vllm-project/vllm",
+    "version": "v0.36.0rc0",
+    "publishedAt": "2026-12-15",
+    "sourceName": "vLLM Releases",
+    "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0",
+    "tags": [
+      "vllm-project/vllm",
+      "AI",
+      "github-releases"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『AI』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…",
+      "impactScope": "关注 vllm-project/vllm 的技术与科研用户"
+    },
+    "actionChecklist": [
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
+    ]
+  },
+  {
+    "id": "sig-supply-chain-lockfile",
+    "title": "开源依赖供应链与后量子安全基线：--frozen-lockfile、最小 CI 权限与抗量子密码迁移",
+    "summary": "12 月多项行业安全警示指出 AI 自动化攻击加速漏洞挖掘，高频自动更新站点须强制锁版本安装、最小化 CI Token 权限并规划后量子密码兼容。",
+    "severity": "security",
+    "domain": "systems",
+    "project": "OpenSSF / NIST PQC / CI",
+    "version": "2026-12 Baseline",
+    "publishedAt": "2026-12-14",
+    "sourceName": "GitHub Security / Microsoft",
+    "sourceUrl": "https://docs.github.com/en/actions/security-for-github-actions",
+    "tags": [
+      "供应链安全",
+      "后量子密码",
+      "CI/CD"
+    ],
+    "confidence": "verified-primary",
+    "diff": {
+      "before": "CI 中宽权限 GITHUB_TOKEN + 动态拉取未校验脚本",
+      "after": "pnpm install --frozen-lockfile + 显式最小 permissions + 数据与执行隔离",
+      "impactScope": "GitHub Actions 高频自动调度仓库与生产构建流水线",
+      "migrationCommand": "pnpm install --frozen-lockfile"
+    },
+    "actionChecklist": [
+      "在 GitHub Actions 顶层仅声明 contents: write 等最小权限",
+      "自动采集管线只写结构化 JSON/RSS，禁止 eval 外部内容"
+    ]
+  },
+  {
+    "id": "sig-2026-12-lean-math-surge",
+    "title": "[2026-12 数学 × AI] Lean 形式化证明爆发：AI 辅助攻击高维离散几何、奇点消解与四维光滑庞加莱猜想",
+    "summary": "12 月数学界最受瞩目的趋势是前沿推理模型与 Lean 4 自动定理证明器深度融合（含高维几何推导、450 万行 Lean 奇点消解代码及四维光滑庞加莱预印本），但学界强调仍需严格独立审计。",
+    "severity": "paper",
+    "domain": "math-physics",
+    "project": "arXiv Math × Lean 4",
+    "version": "2026-12 Auditing",
+    "publishedAt": "2026-12-14",
+    "sourceName": "arXiv / Math Community",
+    "sourceUrl": "https://leanprover-community.github.io/",
+    "tags": [
+      "数学",
+      "Lean 4",
+      "形式化验证",
+      "AI辅助证明"
+    ],
+    "confidence": "community-auditing",
+    "fusionNote": "AI 生成证明速度远超传统人工同行评审，『形式化内核校验 + 独立数学家复核』正成为数学研究新基础设施。",
+    "diff": {
+      "before": "纯自然语言论文依赖数月乃至数年的逐行人工审稿",
+      "after": "AI 生成推导 + Lean 4 类型检查器即时验证逻辑闭环（重大猜想声明仍待学界独立复核）",
+      "impactScope": "形式化数学、程序正确性验证（Rust/关键基础设施）与高可靠 AI 推理",
+      "migrationCommand": "elan toolchain install leanprover/lean4:stable"
+    },
+    "actionChecklist": [
+      "对任何宣称解决千禧年/重大猜想的 AI 预印本，先查是否通过独立 Lean 内核校验而非只看摘要",
+      "学习 Lean 4 与 Mathlib 基础语法，将可验证逻辑引入关键算法研发"
+    ]
+  },
+  {
+    "id": "auto-0c6e783c7e360d06",
+    "title": "[astral-sh/uv] 0.13.15",
+    "summary": "Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 ( astral-sh/uv#23535 ) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ( astral",
+    "severity": "release",
+    "domain": "open-source",
+    "project": "astral-sh/uv",
+    "version": "0.13.15",
+    "publishedAt": "2026-12-12",
+    "sourceName": "uv Releases",
+    "sourceUrl": "https://github.com/astral-sh/uv/releases/tag/0.13.15",
+    "tags": [
+      "astral-sh/uv",
+      "科技",
+      "github-releases"
+    ],
+    "confidence": "verified-primary",
+    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
+    "diff": {
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 ( astral-sh/uv#23535 ) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ( astral",
+      "impactScope": "关注 astral-sh/uv 的技术与科研用户"
     },
     "actionChecklist": [
       "点击一手信源核对完整原文、数学推导或变更日志",
@@ -421,178 +512,87 @@
     ]
   },
   {
-    "id": "sig-2026-12-qwen4-deepseek41-minimax4",
-    "title": "[2026-12 开源与网关] Qwen4-35B-A3B 开源、DeepSeek-V4.1-Flash 与 MiniMax M4 落地",
-    "summary": "12 月开源与推理侧密集升级：Qwen4-35B-A3B 推动本地/私有化 MoE 微调热潮；DeepSeek-V4.1-Flash 主打极速高性价比推理；MiniMax M4 提供 1M 上下文企业级接入。",
-    "severity": "pricing",
-    "domain": "ai-infra",
-    "project": "Qwen4 / DeepSeek-V4.1 / MiniMax M4",
-    "version": "2026-12",
-    "publishedAt": "2026-12-15",
-    "sourceName": "AI Release Tracker",
-    "sourceUrl": "https://huggingface.co/",
-    "tags": [
-      "Qwen4",
-      "DeepSeek",
-      "MiniMax",
-      "开源权重"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "开源稀疏 MoE 架构 + 百万上下文网关让中小团队能在单卡/轻量节点跑通企业级自动化情报管线。",
-    "diff": {
-      "before": "闭源重模型高延迟高单价，中小团队难以高频跑 10 分钟级任务",
-      "after": "轻量 Flash 模型 + 本地 Qwen4-35B-A3B 混合路由，大幅压低常规采集摘要成本",
-      "impactScope": "模型网关路由策略、本地推理节点与企业知识库成本结构"
-    },
-    "actionChecklist": [
-      "按任务难度分层路由：高频信息清洗走 Flash/本地权重，复杂决策走旗舰推理",
-      "检查第三方推理网关端点弃用时间表（如 Argon 向 Carbon 迁移）"
-    ]
-  },
-  {
-    "id": "sig-2026-12-lean-math-surge",
-    "title": "[2026-12 数学 × AI] Lean 形式化证明爆发：AI 辅助攻击高维离散几何、奇点消解与四维光滑庞加莱猜想",
-    "summary": "12 月数学界最受瞩目的趋势是前沿推理模型与 Lean 4 自动定理证明器深度融合（含高维几何推导、450 万行 Lean 奇点消解代码及四维光滑庞加莱预印本），但学界强调仍需严格独立审计。",
-    "severity": "paper",
+    "id": "auto-ab52b8b50f045068",
+    "title": "[leanprover/lean4] v4.37.0-rc2",
+    "summary": "This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.",
+    "severity": "release",
     "domain": "math-physics",
-    "project": "arXiv Math × Lean 4",
-    "version": "2026-12 Auditing",
-    "publishedAt": "2026-12-14",
-    "sourceName": "arXiv / Math Community",
-    "sourceUrl": "https://leanprover-community.github.io/",
+    "project": "leanprover/lean4",
+    "version": "v4.37.0-rc2",
+    "publishedAt": "2026-12-02",
+    "sourceName": "Lean 4 Releases",
+    "sourceUrl": "https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2",
     "tags": [
+      "leanprover/lean4",
       "数学",
-      "Lean 4",
-      "形式化验证",
-      "AI辅助证明"
-    ],
-    "confidence": "community-auditing",
-    "fusionNote": "AI 生成证明速度远超传统人工同行评审，『形式化内核校验 + 独立数学家复核』正成为数学研究新基础设施。",
-    "diff": {
-      "before": "纯自然语言论文依赖数月乃至数年的逐行人工审稿",
-      "after": "AI 生成推导 + Lean 4 类型检查器即时验证逻辑闭环（重大猜想声明仍待学界独立复核）",
-      "impactScope": "形式化数学、程序正确性验证（Rust/关键基础设施）与高可靠 AI 推理",
-      "migrationCommand": "elan toolchain install leanprover/lean4:stable"
-    },
-    "actionChecklist": [
-      "对任何宣称解决千禧年/重大猜想的 AI 预印本，先查是否通过独立 Lean 内核校验而非只看摘要",
-      "学习 Lean 4 与 Mathlib 基础语法，将可验证逻辑引入关键算法研发"
-    ]
-  },
-  {
-    "id": "sig-2026-12-physics-nbp-sonic",
-    "title": "[2026-12 物理 × 芯片] 磷化铌突破铜互连极限、反向音爆首次实验验证与 Physics World 十大候选",
-    "summary": "12 月物理学集中涌现重磅进展：斯坦福发现磷化铌（Niobium Phosphide）在纳米尺度下越薄导电性反而越好；TU Delft 等团队在 370°C 硅油蒸汽中首次实现『反向音爆』；FQXi 探讨时空微观涨落对理想时钟精度的极限。",
-    "severity": "paper",
-    "domain": "math-physics",
-    "project": "Stanford / TU Delft / Physics World",
-    "version": "2026-12",
-    "publishedAt": "2026-12-15",
-    "sourceName": "Physics World / ScienceDaily",
-    "sourceUrl": "https://physicsworld.com/",
-    "tags": [
-      "物理",
-      "磷化铌",
-      "反向音爆",
-      "量子与引力"
+      "github-releases"
     ],
     "confidence": "verified-primary",
-    "fusionNote": "铜线微缩电阻飙升曾是算力芯片互连瓶颈，磷化铌等拓扑半金属材料为未来 AI 芯片互连提供了新物理路径。",
+    "fusionNote": "自动归档至『数学』频道并通过 SHA-256 指纹去重。",
     "diff": {
-      "before": "传统铜互连随线宽缩小电阻率急剧恶化，限制先进制程算力能效",
-      "after": "磷化铌薄膜随厚度降低反而提升导电率，有望突破纳米互连瓶颈",
-      "impactScope": "下一代 AI 芯片互连材料、超快流体热力学与精密量子计量"
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.",
+      "impactScope": "关注 leanprover/lean4 的技术与科研用户"
     },
     "actionChecklist": [
-      "跟踪 12 月 17 日 Physics World 2026 年度十大物理突破最终榜单",
-      "关注拓扑材料在低温/先进封装互连中的工程化进展"
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
     ]
   },
   {
-    "id": "sig-2026-12-durable-microvm-agents",
-    "title": "[2026-12 工程架构] Durable Execution + MicroVM 沙盒成为生产级 AI Agent 刚性标准",
-    "summary": "企业界在 12 月普遍淘汰脆弱的裸脚本式 Agent，转向带持久化状态检查点、严格 Schema 校验与隔离容器执行的企业级流水线。",
-    "severity": "breaking",
-    "domain": "ai-infra",
-    "project": "Enterprise Agent Architecture",
-    "version": "2026-12 Baseline",
-    "publishedAt": "2026-12-16",
-    "sourceName": "AIKJX Enterprise Architecture",
-    "sourceUrl": "https://modelcontextprotocol.io/specification",
-    "tags": [
-      "企业级架构",
-      "Durable Execution",
-      "沙盒隔离",
-      "MCP"
-    ],
-    "confidence": "verified-primary",
-    "fusionNote": "数学上的状态机不变性与分布式 Outbox 事务落地到 AI 工程，正是『AI 科级星』每 10 分钟稳定自动更新的底层范式。",
-    "diff": {
-      "before": "单脚本直连大模型 + 失败静默跳过或直接覆盖线上文件",
-      "after": "锁文件防并发 + SHA-256 内容去重 + 熔断隔离 + 原子写入 + 哈希链审计日志",
-      "impactScope": "所有 7×24 小时无人值守自动采集、内容生成与自动化部署站点",
-      "migrationCommand": "python updater/daily_sync.py --dry-run --offline"
-    },
-    "actionChecklist": [
-      "为自动任务增加幂等去重键与局部熔断器，避免单个 RSS 故障拖垮全站",
-      "保留 Git 历史快照与 NDJSON 审计链，确保每次自动变更可追溯、可回滚"
-    ]
-  },
-  {
-    "id": "sig-tailwind-v4-config",
-    "title": "Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme",
-    "summary": "新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。",
-    "severity": "breaking",
+    "id": "auto-d5debc6286f3a1b6",
+    "title": "[tailwindlabs/tailwindcss] v4.3.4",
+    "summary": "Added Add @tailwindcss/turbopack , a Turbopack loader for using Tailwind CSS with Next.js ( #20367 ) Fixed Ensure watch mode detects changes to symlinked @source files whose real paths aren't otherwise scanned ( #20356 ) Ensure variants usi",
+    "severity": "security",
     "domain": "frontend",
     "project": "tailwindlabs/tailwindcss",
-    "version": "v4.0",
-    "publishedAt": "2026-12-16",
-    "sourceName": "Tailwind CSS Docs",
-    "sourceUrl": "https://tailwindcss.com/docs/upgrade-guide",
+    "version": "v4.3.4",
+    "publishedAt": "2026-11-09",
+    "sourceName": "Tailwind CSS Releases",
+    "sourceUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.4",
     "tags": [
-      "Tailwind",
-      "Vite",
-      "CSS",
-      "破坏性变更"
+      "tailwindlabs/tailwindcss",
+      "科技",
+      "github-releases"
     ],
     "confidence": "verified-primary",
+    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
     "diff": {
-      "before": "tailwind.config.js + @tailwind base; @tailwind components; @tailwind utilities;",
-      "after": "@import \"tailwindcss\"; + @theme { --color-brand: ...; }",
-      "impactScope": "所有从 v3 升级到 v4 的前端工程与组件库脚手架",
-      "migrationCommand": "npx @tailwindcss/upgrade"
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "Added Add @tailwindcss/turbopack , a Turbopack loader for using Tailwind CSS with Next.js ( #20367 ) Fixed Ensure watch mode detects changes to symlinked @source files whose real paths aren't otherwise scanned ( #20356 ) Ensure variants usi",
+      "impactScope": "关注 tailwindlabs/tailwindcss 的技术与科研用户"
     },
     "actionChecklist": [
-      "将 PostCSS 插件替换为 @tailwindcss/vite（Vite 项目）",
-      "把旧版 theme.extend 令牌迁移到 CSS @theme 块"
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
     ]
   },
   {
-    "id": "sig-supply-chain-lockfile",
-    "title": "开源依赖供应链与后量子安全基线：--frozen-lockfile、最小 CI 权限与抗量子密码迁移",
-    "summary": "12 月多项行业安全警示指出 AI 自动化攻击加速漏洞挖掘，高频自动更新站点须强制锁版本安装、最小化 CI Token 权限并规划后量子密码兼容。",
-    "severity": "security",
-    "domain": "systems",
-    "project": "OpenSSF / NIST PQC / CI",
-    "version": "2026-12 Baseline",
-    "publishedAt": "2026-12-14",
-    "sourceName": "GitHub Security / Microsoft",
-    "sourceUrl": "https://docs.github.com/en/actions/security-for-github-actions",
+    "id": "auto-2d809ce11beac136",
+    "title": "[tailwindlabs/tailwindcss] v4.3.5",
+    "summary": "Fixed Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plugin with thousands of values) ( #20663 ) Don't crash or create a fallback with the wrong color for a color-mix(…) without a ",
+    "severity": "release",
+    "domain": "frontend",
+    "project": "tailwindlabs/tailwindcss",
+    "version": "v4.3.5",
+    "publishedAt": "2026-11-06",
+    "sourceName": "Tailwind CSS Releases",
+    "sourceUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5",
     "tags": [
-      "供应链安全",
-      "后量子密码",
-      "CI/CD"
+      "tailwindlabs/tailwindcss",
+      "科技",
+      "github-releases"
     ],
     "confidence": "verified-primary",
+    "fusionNote": "自动归档至『科技』频道并通过 SHA-256 指纹去重。",
     "diff": {
-      "before": "CI 中宽权限 GITHUB_TOKEN + 动态拉取未校验脚本",
-      "after": "pnpm install --frozen-lockfile + 显式最小 permissions + 数据与执行隔离",
-      "impactScope": "GitHub Actions 高频自动调度仓库与生产构建流水线",
-      "migrationCommand": "pnpm install --frozen-lockfile"
+      "before": "上一轮已归档基线（见历史时间线或上游 Release）",
+      "after": "Fixed Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plugin with thousands of values) ( #20663 ) Don't crash or create a fallback with the wrong color for a color-mix(…) without a ",
+      "impactScope": "关注 tailwindlabs/tailwindcss 的技术与科研用户"
     },
     "actionChecklist": [
-      "在 GitHub Actions 顶层仅声明 contents: write 等最小权限",
-      "自动采集管线只写结构化 JSON/RSS，禁止 eval 外部内容"
+      "点击一手信源核对完整原文、数学推导或变更日志",
+      "在测试环境验证后再同步到生产依赖"
     ]
   }
 ]

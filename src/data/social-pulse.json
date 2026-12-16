@@ -1,26 +1,26 @@
 {
-  "runId": "social-20261216T105431Z",
-  "generatedAt": "2026-12-16T10:54:31+00:00",
+  "runId": "social-20261216T111423Z",
+  "generatedAt": "2026-12-16T11:14:23Z",
   "mode": "auto-social",
-  "overallTakeaway": "本轮从公开社交与科研社区抓取 28 条实时讨论：最高关注聚焦在『科技与效率泛谈』（占比 43%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
+  "overallTakeaway": "Rust 并发引擎本轮完成 27 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 48%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
     {
       "topic": "科技与效率泛谈",
-      "count": 12,
-      "sharePct": 43,
+      "count": 13,
+      "sharePct": 48,
       "takeaway": "围绕日常开发效率、工具体验与职场/行业观察的自由讨论。",
       "keywords": [
         "Rtings",
         "discovers",
         "firmware",
-        "MNT",
-        "Research"
+        "figured",
+        "out"
       ]
     },
     {
       "topic": "大模型与本地开源算力",
-      "count": 9,
-      "sharePct": 32,
+      "count": 8,
+      "sharePct": 30,
       "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧/具身落地。",
       "keywords": [
         "OpenPilot",
@@ -40,20 +40,19 @@
         "releases",
         "iOS",
         "Privacy",
-        "and"
+        "Security"
       ]
     },
     {
       "topic": "AI Agent 与编程自治",
-      "count": 3,
-      "sharePct": 11,
+      "count": 2,
+      "sharePct": 7,
       "takeaway": "开发者正在激烈讨论 AI 辅助编程（Vibe Coding）的团队代码可维护性、AI PR 治理与自治 Agent 沙盒。",
       "keywords": [
-        "Ask",
-        "Are",
-        "you",
         "Matrix",
-        "Fish"
+        "Fish",
+        "Audio",
+        "Automatic"
       ]
     },
     {
@@ -73,130 +72,120 @@
       "id": "hn-50906571",
       "platform": "Hacker News",
       "title": "Researcher releases iOS zero-day after no response from Apple",
-      "summary": "HN 首页热议（2220 赞 / 1101 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（2230 赞 / 1106 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://github.com/lostfnm/hotd0g",
       "topic": "隐私、安全与合规治理",
-      "engagementScore": 4422,
+      "engagementScore": 4442,
       "publishedAt": "2026-12-15"
     },
     {
       "id": "hn-50909348",
       "platform": "Hacker News",
       "title": "OpenPilot 1.0",
-      "summary": "HN 首页热议（889 赞 / 315 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（900 赞 / 316 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://blog.comma.ai/openpilot1.0/",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1519,
+      "engagementScore": 1532,
       "publishedAt": "2026-12-15"
     },
     {
       "id": "hn-50913048",
       "platform": "Hacker News",
       "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "summary": "HN 首页热议（828 赞 / 279 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（836 赞 / 286 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://openintelligence.foundation/protect-open-models/",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1386,
+      "engagementScore": 1408,
       "publishedAt": "2026-12-16"
     },
     {
       "id": "hn-50912948",
       "platform": "Hacker News",
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "summary": "HN 首页热议（709 赞 / 182 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（718 赞 / 188 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1073,
+      "engagementScore": 1094,
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "hn-50908326",
+      "id": "hn-50915069",
       "platform": "Hacker News",
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "summary": "HN 首页热议（358 赞 / 289 条评论），聚焦全球一线工程与 AI 实战讨论。",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "topic": "AI Agent 与编程自治",
-      "engagementScore": 936,
-      "publishedAt": "2026-12-15"
+      "title": "I figured out how to handle cell phones in my classroom",
+      "summary": "HN 首页热议（367 赞 / 287 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 941,
+      "publishedAt": "2026-12-16"
     },
     {
       "id": "hn-50905666",
       "platform": "Hacker News",
       "title": "Go Contributions in the LLM Era",
-      "summary": "HN 首页热议（443 赞 / 160 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（446 赞 / 160 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://go.dev/blog/llm-era",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 763,
+      "engagementScore": 766,
       "publishedAt": "2026-12-15"
     },
     {
       "id": "hn-50911482",
       "platform": "Hacker News",
       "title": "Gemini Decision 2",
-      "summary": "HN 首页热议（440 赞 / 129 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（447 赞 / 131 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 698,
+      "engagementScore": 709,
       "publishedAt": "2026-12-15"
     },
     {
       "id": "hn-50910525",
       "platform": "Hacker News",
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "summary": "HN 首页热议（372 赞 / 106 条评论），聚焦全球一线工程与 AI 实战讨论。",
+      "summary": "HN 首页热议（373 赞 / 106 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.health100.com/phr_privacy_policy",
       "topic": "隐私、安全与合规治理",
-      "engagementScore": 584,
+      "engagementScore": 585,
       "publishedAt": "2026-12-15"
     },
     {
       "id": "lob-jtfdpl",
       "platform": "Lobsters",
       "title": "MNT Research: AI Policy",
-      "summary": "Lobsters 硬核系统社区讨论（标签: practices，131 分 / 54 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: practices，134 分 / 54 评论）。",
       "url": "https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 501,
+      "engagementScore": 510,
       "publishedAt": "2026-12-15"
     },
     {
       "id": "lob-wmzyo6",
       "platform": "Lobsters",
       "title": "The Apparent End Of The Road For Oracle VirtualBox",
-      "summary": "Lobsters 硬核系统社区讨论（标签: virtualization，118 分 / 49 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: virtualization，119 分 / 50 评论）。",
       "url": "https://www.phoronix.com/news/Oracle-VirtualBox-Apparent-End",
       "topic": "科技与效率泛谈",
-      "engagementScore": 452,
+      "engagementScore": 457,
       "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "lob-3dxee8",
-      "platform": "Lobsters",
-      "title": "Go Contributions in the LLM Era",
-      "summary": "Lobsters 硬核系统社区讨论（标签: go，127 分 / 34 评论）。",
-      "url": "https://go.dev/blog/llm-era",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 449,
-      "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "masto-117794686657124043",
-      "platform": "Mastodon",
-      "title": "🚨Microsoft kills free email for schools🚨 Another example of how Big Tech is starting the...",
-      "summary": "🚨Microsoft kills free email for schools🚨 Another example of how Big Tech is starting the squeeze out: 😊 Free offer 😲 Deepen lock-in 😩 Start cashing in Time to make your school switch to alternatives b",
-      "url": "https://mastodon.social/@Tutanota/117794686657124043",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 355,
-      "publishedAt": "2026-12-16"
     },
     {
       "id": "masto-117795050274953251",
       "platform": "Mastodon",
-      "title": "Your phone works perfectly. So why won't your bank app open? We're Own Your Phone, a Eur...",
+      "title": "Your phone works perfectly. So why won't your bank app open? We're Own Your Phone, a Eur",
       "summary": "Your phone works perfectly. So why won't your bank app open? We're Own Your Phone, a European Citizens' Initiative drafted in the open by citizens. If you buy a phone, it should be yours. We're asking",
       "url": "https://mastodon.social/@ownyourphone/117795050274953251",
       "topic": "科技与效率泛谈",
-      "engagementScore": 328,
+      "engagementScore": 372,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "masto-117794686657124043",
+      "platform": "Mastodon",
+      "title": "🚨Microsoft kills free email for schools🚨 Another example of how Big Tech is starting the",
+      "summary": "🚨Microsoft kills free email for schools🚨 Another example of how Big Tech is starting the squeeze out: 😊 Free offer 😲 Deepen lock-in 😩 Start cashing in Time to make your school switch to alternatives b",
+      "url": "https://mastodon.social/@Tutanota/117794686657124043",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 361,
       "publishedAt": "2026-12-16"
     },
     {
@@ -206,7 +195,17 @@
       "summary": "楼主今年大学毕业，毕业以后就一直在玩。家里条件还不错，没什么经济压力，本来想着先玩两个月，一不留神都快过年了。 想想总这样也不是个事，就跟家里商量了下，想自己搞点项目。给家里要了 20 万，让我先试试水。 经常在站里看到托管和一些代开 AI 的业务，自己也在高强度用 AI，所以想做一下这方面的尝试，",
       "url": "https://www.v2ex.com/t/1265201",
       "topic": "科技与效率泛谈",
-      "engagementScore": 250,
+      "engagementScore": 254,
+      "publishedAt": "2026-12-16"
+    },
+    {
+      "id": "v2-1265043",
+      "platform": "V2EX",
+      "title": "Muse 免费额度领取｜新人直接领 6B",
+      "summary": "新人直接领 6B https://t.me/KeyCraftShopBot?start=REF-C343392F",
+      "url": "https://www.v2ex.com/t/1265043",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 202,
       "publishedAt": "2026-12-16"
     },
     {
@@ -220,13 +219,13 @@
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "v2-1265043",
-      "platform": "V2EX",
-      "title": "Muse 免费额度领取｜新人直接领 6B",
-      "summary": "新人直接领 6B https://t.me/KeyCraftShopBot?start=REF-C343392F",
-      "url": "https://www.v2ex.com/t/1265043",
+      "id": "masto-117795305706466858",
+      "platform": "Mastodon",
+      "title": "This is an existential threat to the living world. Talk about it with everyone you know,",
+      "summary": "This is an existential threat to the living world. Talk about it with everyone you know, and rise against the corporate greed, big polluters and complicit politicians putting profits before lives. The",
+      "url": "https://mastodon.social/@greenpeace/117795305706466858",
       "topic": "科技与效率泛谈",
-      "engagementScore": 196,
+      "engagementScore": 180,
       "publishedAt": "2026-12-16"
     },
     {
@@ -260,23 +259,13 @@
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "masto-117795305706466858",
-      "platform": "Mastodon",
-      "title": "This is an existential threat to the living world. Talk about it with everyone you know,...",
-      "summary": "This is an existential threat to the living world. Talk about it with everyone you know, and rise against the corporate greed, big polluters and complicit politicians putting profits before lives. The",
-      "url": "https://mastodon.social/@greenpeace/117795305706466858",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 143,
-      "publishedAt": "2026-12-16"
-    },
-    {
       "id": "lob-palqwk",
       "platform": "Lobsters",
       "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
-      "summary": "Lobsters 硬核系统社区讨论（标签: retrocomputing, unix，21 分 / 11 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: retrocomputing, unix，22 分 / 12 评论）。",
       "url": "https://luke8086.dev/neonterm/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 85,
+      "engagementScore": 90,
       "publishedAt": "2026-12-15"
     },
     {
@@ -355,43 +344,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 1827,
-      "note": "合规公开接口抓取成功（1827ms）"
+      "latencyMs": 1418,
+      "note": "Rust 合规公开接口并发抓取成功（1418ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 2547,
-      "note": "合规公开接口抓取成功（2547ms）"
+      "latencyMs": 2930,
+      "note": "Rust 合规公开接口并发抓取成功（2930ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 1077,
-      "note": "合规公开接口抓取成功（1077ms）"
+      "latencyMs": 1772,
+      "note": "Rust 合规公开接口并发抓取成功（1772ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 625,
-      "note": "合规公开接口抓取成功（625ms）"
+      "latencyMs": 958,
+      "note": "Rust 合规公开接口并发抓取成功（958ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 3,
-      "latencyMs": 1000,
-      "note": "合规公开接口抓取成功（1000ms）"
-    },
-    {
-      "platform": "AI Search (ddgs)",
-      "status": "error",
-      "fetchedCount": 0,
-      "latencyMs": 3483,
-      "note": "抓取异常已隔离: https://lite.duckduckgo.com/lite/ 202 Ratelimit"
+      "latencyMs": 2317,
+      "note": "Rust 合规公开接口并发抓取成功（2317ms）"
     }
   ]
 }

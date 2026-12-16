@@ -1,22 +1,22 @@
 {
-  "checkedAt": "2026-12-16T10:55:41+00:00",
+  "checkedAt": "2026-12-16T11:14:26Z",
   "passed": true,
-  "datasetSha256": "429d838bd5e9f5f411d4fc1d99f5e605c0150ec64839519819cc0ce282b99b3a",
+  "datasetSha256": "eadecc1a5877b73ddb4a917e66971689081c818ada7d7956ce894ead6c7774cf",
   "checks": [
     {
-      "name": "公开信源与 HTTPS 合规校验",
+      "name": "公开信源与 HTTPS 合规校验 (Rust)",
       "passed": true,
-      "detail": "已核验 85 个公开来源链接，全部符合 HTTPS 公开可访问策略"
+      "detail": "已核验 84 个公开来源链接，全部符合 HTTPS 公开可访问策略"
     },
     {
-      "name": "PII 隐私与密钥防泄漏扫描",
+      "name": "Aho-Corasick PII 与密钥防泄漏扫描 (Rust)",
       "passed": true,
-      "detail": "扫描 9 个数据与审计文件，未发现个人隐私或密钥凭据"
+      "detail": "单遍线性扫描 8 个数据与审计文件，未发现个人隐私或密钥凭据"
     },
     {
-      "name": "开源许可证与依赖合规校验",
+      "name": "开源许可证与依赖合规校验 (Rust)",
       "passed": true,
-      "detail": "前端依赖 11 项 + Python 采集依赖（MIT/BSD）均无 GPL 传染冲突"
+      "detail": "根 LICENSE 已就绪；前端依赖 11 项 + Rust/Python 依赖均无未授权 GPL 冲突"
     }
   ]
 }

@@ -24,12 +24,9 @@ if ($Proxy -and -not $env:AIKJX_HTTP_PROXY) {
 
 function Invoke-SyncCycle {
   $ts = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
-  Write-Host "[$ts] 启动 AI科级星 企业级采集周期..."
-  $pyExe = if (Test-Path ".venv\Scripts\python.exe") { ".\.venv\Scripts\python.exe" } else { "python" }
-  & $pyExe -m unittest discover -s tests -p "test_*.py"
-  & $pyExe updater/daily_sync.py
-  & $pyExe updater/social_pulse.py
-  & $pyExe updater/compliance_gate.py
+  Write-Host "[$ts] 启动 AI科级星 Rust 企业级采集周期..."
+  cargo test --workspace --offline
+  cargo run --release --offline -p aikjx-cli -- sync
   pnpm run test
 
   git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json public/rss.xml

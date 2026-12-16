@@ -19,26 +19,22 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - name: Setup Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo artifacts
+        uses: actions/cache@v4
         with:
-          python-version: '3.11'
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('**/Cargo.lock') }}
 
-      - name: Install Python open-source collectors
-        run: pip install -r requirements.txt
-
-      - name: Run Python updater unit tests
-        run: python -m unittest discover -s tests -p "test_*.py"
-
-      - name: Run enterprise 10-minute collector, social pulse & compliance gate
-        env:
-          AIKJX_LLM_API_KEY: ${{ secrets.AIKJX_LLM_API_KEY }}
-          AIKJX_LLM_BASE_URL: ${{ secrets.AIKJX_LLM_BASE_URL }}
-          AIKJX_LLM_MODEL: ${{ secrets.AIKJX_LLM_MODEL }}
+      - name: Run Rust core tests & enterprise 10-minute sync + compliance gate
         run: |
-          python updater/daily_sync.py
-          python updater/social_pulse.py
-          python updater/compliance_gate.py
+          cargo test --workspace --locked
+          cargo run --release --locked -p aikjx-cli -- sync
 
       - name: Setup pnpm & Node
         uses: pnpm/action-setup@v4

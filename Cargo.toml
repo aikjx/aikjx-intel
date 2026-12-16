@@ -1,0 +1,29 @@
+[workspace]
+members = [
+    "crates/aikjx-core",
+    "crates/aikjx-cli",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.2.0"
+edition = "2021"
+license = "MIT"
+authors = ["AIKJX"]
+description = "AI科级星 (AIKJX.com) 高性能 Rust 核心引擎：SimHash 近重过滤、BM25 混合检索、Aho-Corasick 合规扫描与 SQLite WAL 审计存储"
+
+[workspace.dependencies]
+anyhow = "1.0"
+thiserror = "1.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+chrono = { version = "0.4", features = ["serde", "clock"] }
+rayon = "1.8"
+sha2 = "0.10"
+hex = "0.4"
+rusqlite = { version = "0.31", features = ["bundled"] }
+reqwest = { version = "0.12", features = ["json", "rustls-tls", "blocking"], default-features = false }
+tokio = { version = "1.0", features = ["full"] }
+axum = "0.7"
+tower-http = { version = "0.5", features = ["cors", "fs"] }
+clap = { version = "4", features = ["derive"] }

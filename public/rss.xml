@@ -1,117 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
   <channel>
-    <title>AI科级星 (AIKJX.com) · 全域 AI 科技物理数学情报网</title>
+    <title>AI科级星 (AIKJX.com) · Rust 高性能全域情报网</title>
     <link>https://aikjx.com</link>
-    <description>每 10 分钟企业级自动搜集、Git 历史归档与可审计情报雷达</description>
-    <lastBuildDate>Wed, 16 Dec 2026 10:43:12 GMT</lastBuildDate>
+    <description>每 10 分钟企业级自动搜集、SimHash 去重与可审计情报雷达</description>
+    <lastBuildDate>Wed, 16 Dec 2026 11:14:26 +0000</lastBuildDate>
     <item>
-      <title>[vllm-project/vllm] proto-v0.7.0: vllm-proto 0.7.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
-      <guid isPermaLink="false">auto-cce1e890bd26b596</guid>
-      <description>Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).</description>
-    </item>
-    <item>
-      <title>[vllm-project/vllm] v0.36.0rc0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</link>
-      <guid isPermaLink="false">auto-d0f86fa27d87fb57</guid>
-      <description>[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…</description>
-    </item>
-    <item>
-      <title>[leanprover/lean4] v4.37.0</title>
-      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.0</link>
-      <guid isPermaLink="false">auto-861ab0f7e4f87583</guid>
-      <description>This is the v4.37.0 release of Lean. View the release notes for more information.</description>
-    </item>
-    <item>
-      <title>[leanprover/lean4] v4.37.0-rc2</title>
-      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2</link>
-      <guid isPermaLink="false">auto-ab52b8b50f045068</guid>
-      <description>This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.</description>
-    </item>
-    <item>
-      <title>[astral-sh/uv] 0.13.16</title>
-      <link>https://github.com/astral-sh/uv/releases/tag/0.13.16</link>
-      <guid isPermaLink="false">auto-5206eb3b87def4d2</guid>
-      <description>Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints</description>
-    </item>
-    <item>
-      <title>[astral-sh/uv] 0.13.15</title>
-      <link>https://github.com/astral-sh/uv/releases/tag/0.13.15</link>
-      <guid isPermaLink="false">auto-0c6e783c7e360d06</guid>
-      <description>Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 ( astral-sh/uv#23535 ) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ( astral</description>
-    </item>
-    <item>
-      <title>[tailwindlabs/tailwindcss] v4.3.5</title>
-      <link>https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5</link>
-      <guid isPermaLink="false">auto-2d809ce11beac136</guid>
-      <description>Fixed Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plugin with thousands of values) ( #20663 ) Don&#x27;t crash or create a fallback with the wrong color for a color-mix(…) without a </description>
-    </item>
-    <item>
-      <title>[tailwindlabs/tailwindcss] v4.3.4</title>
-      <link>https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.4</link>
-      <guid isPermaLink="false">auto-d5debc6286f3a1b6</guid>
-      <description>Added Add @tailwindcss/turbopack , a Turbopack loader for using Tailwind CSS with Next.js ( #20367 ) Fixed Ensure watch mode detects changes to symlinked @source files whose real paths aren&#x27;t otherwise scanned ( #20356 ) Ensure variants usi</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification</title>
-      <link>https://arxiv.org/abs/2612.22966</link>
-      <guid isPermaLink="false">auto-65c7f33f5231526b</guid>
-      <description>arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] SkillRefiner: Offline Skill Refinement from Historical Agent Traces</title>
-      <link>https://arxiv.org/abs/2612.22969</link>
-      <guid isPermaLink="false">auto-85bc21fbd94c140a</guid>
-      <description>arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which </description>
-    </item>
-    <item>
-      <title>[arXiv Math] The Ayer-Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets</title>
-      <link>https://arxiv.org/abs/2612.24311</link>
-      <guid isPermaLink="false">auto-1754a4da51f088c5</guid>
-      <description>arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Mixed Hodge Modules and Canonical Perverse Extensions for Multi-Node Conifold Degenerations</title>
-      <link>https://arxiv.org/abs/2604.05367</link>
-      <guid isPermaLink="false">auto-c584b2446d797f04</guid>
-      <description>arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito&#x27;s category we identify the raw monod</description>
-    </item>
-    <item>
-      <title>[Physics World] Nanolasers get even smaller</title>
-      <link>https://physicsworld.com/a/nanolasers-get-even-smaller/</link>
-      <guid isPermaLink="false">auto-ded74719110cb44d</guid>
-      <description>Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Physics World .</description>
-    </item>
-    <item>
-      <title>[Physics World] Closing the gap in cosmic magnetogenesis</title>
-      <link>https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/</link>
-      <guid isPermaLink="false">auto-cd245c59e00ed4c6</guid>
-      <description>Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys</description>
-    </item>
-    <item>
-      <title>[2026-12 AI] OpenAI 发布 GPT-6.3 Astra：原生音视频多模态与超长自治编程会话</title>
-      <link>https://openai.com/</link>
-      <guid isPermaLink="false">sig-2026-12-gpt63-astra</guid>
-      <description>2026 年 12 月 11 日发布，支持直接向会话与 API 传入原始音频/视频流，并在 Codex / API 中支撑跨小时乃至多日的自治编码任务。</description>
-    </item>
-    <item>
-      <title>[2026-12 开源与网关] Qwen4-35B-A3B 开源、DeepSeek-V4.1-Flash 与 MiniMax M4 落地</title>
-      <link>https://huggingface.co/</link>
-      <guid isPermaLink="false">sig-2026-12-qwen4-deepseek41-minimax4</guid>
-      <description>12 月开源与推理侧密集升级：Qwen4-35B-A3B 推动本地/私有化 MoE 微调热潮；DeepSeek-V4.1-Flash 主打极速高性价比推理；MiniMax M4 提供 1M 上下文企业级接入。</description>
-    </item>
-    <item>
-      <title>[2026-12 数学 × AI] Lean 形式化证明爆发：AI 辅助攻击高维离散几何、奇点消解与四维光滑庞加莱猜想</title>
-      <link>https://leanprover-community.github.io/</link>
-      <guid isPermaLink="false">sig-2026-12-lean-math-surge</guid>
-      <description>12 月数学界最受瞩目的趋势是前沿推理模型与 Lean 4 自动定理证明器深度融合（含高维几何推导、450 万行 Lean 奇点消解代码及四维光滑庞加莱预印本），但学界强调仍需严格独立审计。</description>
-    </item>
-    <item>
-      <title>[2026-12 物理 × 芯片] 磷化铌突破铜互连极限、反向音爆首次实验验证与 Physics World 十大候选</title>
-      <link>https://physicsworld.com/</link>
-      <guid isPermaLink="false">sig-2026-12-physics-nbp-sonic</guid>
-      <description>12 月物理学集中涌现重磅进展：斯坦福发现磷化铌（Niobium Phosphide）在纳米尺度下越薄导电性反而越好；TU Delft 等团队在 370°C 硅油蒸汽中首次实现『反向音爆』；FQXi 探讨时空微观涨落对理想时钟精度的极限。</description>
+      <title>Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme</title>
+      <link>https://tailwindcss.com/docs/upgrade-guide</link>
+      <guid isPermaLink="false">sig-tailwind-v4-config</guid>
+      <description>新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。</description>
     </item>
     <item>
       <title>[2026-12 工程架构] Durable Execution + MicroVM 沙盒成为生产级 AI Agent 刚性标准</title>
@@ -120,16 +18,118 @@
       <description>企业界在 12 月普遍淘汰脆弱的裸脚本式 Agent，转向带持久化状态检查点、严格 Schema 校验与隔离容器执行的企业级流水线。</description>
     </item>
     <item>
-      <title>Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme</title>
-      <link>https://tailwindcss.com/docs/upgrade-guide</link>
-      <guid isPermaLink="false">sig-tailwind-v4-config</guid>
-      <description>新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。</description>
+      <title>[Physics World] Closing the gap in cosmic magnetogenesis</title>
+      <link>https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/</link>
+      <guid isPermaLink="false">auto-cd245c59e00ed4c6</guid>
+      <description>Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys</description>
+    </item>
+    <item>
+      <title>[Physics World] Nanolasers get even smaller</title>
+      <link>https://physicsworld.com/a/nanolasers-get-even-smaller/</link>
+      <guid isPermaLink="false">auto-ded74719110cb44d</guid>
+      <description>Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Physics World .</description>
+    </item>
+    <item>
+      <title>[arXiv Math] Mixed Hodge Modules and Canonical Perverse Extensions for Multi-Node Conifold Degenerations</title>
+      <link>https://arxiv.org/abs/2604.05367</link>
+      <guid isPermaLink="false">auto-c584b2446d797f04</guid>
+      <description>arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod</description>
+    </item>
+    <item>
+      <title>[arXiv Math] The Ayer-Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets</title>
+      <link>https://arxiv.org/abs/2612.24311</link>
+      <guid isPermaLink="false">auto-1754a4da51f088c5</guid>
+      <description>arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] SkillRefiner: Offline Skill Refinement from Historical Agent Traces</title>
+      <link>https://arxiv.org/abs/2612.22969</link>
+      <guid isPermaLink="false">auto-85bc21fbd94c140a</guid>
+      <description>arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which </description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification</title>
+      <link>https://arxiv.org/abs/2612.22966</link>
+      <guid isPermaLink="false">auto-65c7f33f5231526b</guid>
+      <description>arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp</description>
+    </item>
+    <item>
+      <title>[astral-sh/uv] 0.13.16</title>
+      <link>https://github.com/astral-sh/uv/releases/tag/0.13.16</link>
+      <guid isPermaLink="false">auto-5206eb3b87def4d2</guid>
+      <description>Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints</description>
+    </item>
+    <item>
+      <title>[vllm-project/vllm] proto-v0.7.0: vllm-proto 0.7.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
+      <guid isPermaLink="false">auto-cce1e890bd26b596</guid>
+      <description>Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).</description>
+    </item>
+    <item>
+      <title>[2026-12 物理 × 芯片] 磷化铌突破铜互连极限、反向音爆首次实验验证与 Physics World 十大候选</title>
+      <link>https://physicsworld.com/</link>
+      <guid isPermaLink="false">sig-2026-12-physics-nbp-sonic</guid>
+      <description>12 月物理学集中涌现重磅进展：斯坦福发现磷化铌（Niobium Phosphide）在纳米尺度下越薄导电性反而越好；TU Delft 等团队在 370°C 硅油蒸汽中首次实现『反向音爆』；FQXi 探讨时空微观涨落对理想时钟精度的极限。</description>
+    </item>
+    <item>
+      <title>[2026-12 开源与网关] Qwen4-35B-A3B 开源、DeepSeek-V4.1-Flash 与 MiniMax M4 落地</title>
+      <link>https://huggingface.co/</link>
+      <guid isPermaLink="false">sig-2026-12-qwen4-deepseek41-minimax4</guid>
+      <description>12 月开源与推理侧密集升级：Qwen4-35B-A3B 推动本地/私有化 MoE 微调热潮；DeepSeek-V4.1-Flash 主打极速高性价比推理；MiniMax M4 提供 1M 上下文企业级接入。</description>
+    </item>
+    <item>
+      <title>[leanprover/lean4] v4.37.0</title>
+      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.0</link>
+      <guid isPermaLink="false">auto-861ab0f7e4f87583</guid>
+      <description>This is the v4.37.0 release of Lean. View the release notes for more information.</description>
+    </item>
+    <item>
+      <title>[vllm-project/vllm] v0.36.0rc0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</link>
+      <guid isPermaLink="false">auto-d0f86fa27d87fb57</guid>
+      <description>[Bugfix][Rust Frontend] Keep a token-ID prompt that ends mid-characte…</description>
     </item>
     <item>
       <title>开源依赖供应链与后量子安全基线：--frozen-lockfile、最小 CI 权限与抗量子密码迁移</title>
       <link>https://docs.github.com/en/actions/security-for-github-actions</link>
       <guid isPermaLink="false">sig-supply-chain-lockfile</guid>
       <description>12 月多项行业安全警示指出 AI 自动化攻击加速漏洞挖掘，高频自动更新站点须强制锁版本安装、最小化 CI Token 权限并规划后量子密码兼容。</description>
+    </item>
+    <item>
+      <title>[2026-12 数学 × AI] Lean 形式化证明爆发：AI 辅助攻击高维离散几何、奇点消解与四维光滑庞加莱猜想</title>
+      <link>https://leanprover-community.github.io/</link>
+      <guid isPermaLink="false">sig-2026-12-lean-math-surge</guid>
+      <description>12 月数学界最受瞩目的趋势是前沿推理模型与 Lean 4 自动定理证明器深度融合（含高维几何推导、450 万行 Lean 奇点消解代码及四维光滑庞加莱预印本），但学界强调仍需严格独立审计。</description>
+    </item>
+    <item>
+      <title>[astral-sh/uv] 0.13.15</title>
+      <link>https://github.com/astral-sh/uv/releases/tag/0.13.15</link>
+      <guid isPermaLink="false">auto-0c6e783c7e360d06</guid>
+      <description>Release Notes Released on 2026-12-12. Python Add CPython 3.14.11 and 3.15.3 ( astral-sh/uv#23535 ) Update the latest managed CPython 3.11 through 3.16 builds to include pip 26.3.1 and use a single copy of OpenSSL on Linux and macOS ( astral</description>
+    </item>
+    <item>
+      <title>[2026-12 AI] OpenAI 发布 GPT-6.3 Astra：原生音视频多模态与超长自治编程会话</title>
+      <link>https://openai.com/</link>
+      <guid isPermaLink="false">sig-2026-12-gpt63-astra</guid>
+      <description>2026 年 12 月 11 日发布，支持直接向会话与 API 传入原始音频/视频流，并在 Codex / API 中支撑跨小时乃至多日的自治编码任务。</description>
+    </item>
+    <item>
+      <title>[leanprover/lean4] v4.37.0-rc2</title>
+      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.0-rc2</link>
+      <guid isPermaLink="false">auto-ab52b8b50f045068</guid>
+      <description>This is release candidate 2 for the v4.37.0 release of Lean. View the release notes for more information.</description>
+    </item>
+    <item>
+      <title>[tailwindlabs/tailwindcss] v4.3.4</title>
+      <link>https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.4</link>
+      <guid isPermaLink="false">auto-d5debc6286f3a1b6</guid>
+      <description>Added Add @tailwindcss/turbopack , a Turbopack loader for using Tailwind CSS with Next.js ( #20367 ) Fixed Ensure watch mode detects changes to symlinked @source files whose real paths aren't otherwise scanned ( #20356 ) Ensure variants usi</description>
+    </item>
+    <item>
+      <title>[tailwindlabs/tailwindcss] v4.3.5</title>
+      <link>https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5</link>
+      <guid isPermaLink="false">auto-2d809ce11beac136</guid>
+      <description>Fixed Canonicalization: improve performance in projects with many functional variant values (e.g. a matchVariant plugin with thousands of values) ( #20663 ) Don't crash or create a fallback with the wrong color for a color-mix(…) without a </description>
     </item>
   </channel>
 </rss>
