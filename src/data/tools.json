@@ -119,6 +119,23 @@
     "alternatives": ["DeepSeek", "通义千问", "NotebookLM"]
   },
   {
+    "id": "site-muse",
+    "name": "Muse (个人 AI 智能体)",
+    "kind": "website",
+    "tagline": "个人 AI 智能体平台，邀请制注册并以词元（Token）额度作为拉新激励",
+    "category": "llm-hub",
+    "license": "商业服务",
+    "pricing": "邀请注册赠词元额度（宣称 10 亿，未核实）",
+    "repo": "https://muse.ai/join",
+    "starsLabel": "邀请制词元福利",
+    "platforms": ["Web"],
+    "installCommand": "https://muse.ai/join",
+    "quickStart": "访问注册页完成加入，48 小时内进入「设置」填入邀请码 2OTLZF；按邀请文案，双方各得 10 亿 Muse 词元（奖励为推广方宣称，未独立核实）。",
+    "pros": ["个人 AI 智能体入口，网页注册即可试用", "邀请码活动宣称可获得高额词元额度，适合低成本体验"],
+    "caveats": ["10 亿词元与 48 小时时限均为推广文案宣称，尚未独立核实，勿据此付费或提交敏感数据", "邀请码来自第三方推广链接，使用前请自行核对官方条款与隐私政策"],
+    "alternatives": ["ChatGPT", "Claude", "Gemini"]
+  },
+  {
     "id": "site-huggingface",
     "name": "Hugging Face",
     "kind": "website",
