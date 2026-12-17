@@ -1,5 +1,17 @@
 [
   {
+    "id": "hist-feef4c17416ee0d1",
+    "date": "2026-12-16",
+    "month": "2026-12",
+    "category": "科技",
+    "title": "[astral-sh/uv] 0.13.17",
+    "summary": "<h2>Release Notes</h2> <p>Released on 2026-12-16.</p> <h3>Enhancements</h3> <ul> <li>Allow selection of bundled TLS roots, system TLS roots, or both with <code>--tls-ca-store</code> (<a href=\"https://github.com/astral-sh/uv/pull/23895\" data",
+    "verification": "verified-primary",
+    "sourceName": "uv Releases",
+    "sourceUrl": "https://github.com/astral-sh/uv/releases/tag/0.13.17",
+    "contentHash": "feef4c17416ee0d1"
+  },
+  {
     "id": "hist-122b98dae01ce499",
     "date": "2026-12-16",
     "month": "2026-12",
