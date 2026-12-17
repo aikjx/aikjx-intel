@@ -1,38 +1,37 @@
 <svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="bg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B1120"/>
-      <stop offset="55%" stop-color="#131B38"/>
-      <stop offset="100%" stop-color="#1E1445"/>
+    <linearGradient id="bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="60%" stop-color="#10182F"/>
+      <stop offset="100%" stop-color="#1A133B"/>
     </linearGradient>
-    <radialGradient id="planet" cx="36%" cy="32%" r="68%">
+    <linearGradient id="border" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="28%" cy="24%" r="76%">
       <stop offset="0%" stop-color="#67E8F9"/>
-      <stop offset="32%" stop-color="#4F46E5"/>
-      <stop offset="76%" stop-color="#312E81"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+      <stop offset="30%" stop-color="#3B82F6"/>
+      <stop offset="68%" stop-color="#312E81"/>
+      <stop offset="100%" stop-color="#0B1024"/>
     </radialGradient>
-    <linearGradient id="ring" x1="8" y1="48" x2="56" y2="16" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#22D3EE"/>
-      <stop offset="48%" stop-color="#818CF8"/>
+    <linearGradient id="arc" x1="10" y1="50" x2="54" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.1"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#E879F9"/>
     </linearGradient>
-    <linearGradient id="star" x1="32" y1="18" x2="32" y2="46" gradientUnits="userSpaceOnUse">
+    <linearGradient id="prism" x1="34" y1="12" x2="52" y2="34" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="65%" stop-color="#E0F2FE"/>
-      <stop offset="100%" stop-color="#A5F3FC"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
     </linearGradient>
   </defs>
   <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
-  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#ring)" stroke-opacity="0.4" stroke-width="1.5"/>
-  <g transform="rotate(-24 32 32)">
-    <path d="M 8 32 A 24 8.2 0 0 1 56 32" stroke="url(#ring)" stroke-width="2.4" stroke-opacity="0.55" stroke-linecap="round"/>
-  </g>
-  <circle cx="32" cy="32" r="14.5" fill="url(#planet)"/>
-  <circle cx="32" cy="32" r="14.2" stroke="#A5F3FC" stroke-opacity="0.4" stroke-width="0.7"/>
-  <g transform="rotate(-24 32 32)">
-    <path d="M 56 32 A 24 8.2 0 0 1 8 32" stroke="url(#ring)" stroke-width="2.8" stroke-linecap="round"/>
-    <circle cx="51.2" cy="35.6" r="2.7" fill="#FFFFFF"/>
-  </g>
-  <path d="M 32 20.5 L 34.5 29.5 L 43.5 32 L 34.5 34.5 L 32 43.5 L 29.5 34.5 L 20.5 32 L 29.5 29.5 Z" fill="url(#star)"/>
-  <circle cx="32" cy="32" r="2" fill="#38BDF8"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="url(#border)" stroke-width="1.5"/>
+  <circle cx="27" cy="37" r="16.5" fill="url(#planet)"/>
+  <path d="M 9 46 C 17 51, 37 44, 51 17" stroke="url(#arc)" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M 42.5 12.5 L 53.5 31.5 L 47.6 31.5 L 42.5 22.2 L 37.4 31.5 L 31.5 31.5 Z" fill="url(#prism)"/>
+  <path d="M 38.8 27.8 L 46.2 27.8 L 47.7 30.6 L 37.3 30.6 Z" fill="#38BDF8"/>
+  <circle cx="15" cy="15.5" r="1.8" fill="#67E8F9" fill-opacity="0.9"/>
 </svg>

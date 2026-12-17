@@ -8,7 +8,8 @@ interface BrandLogoProps {
 
 /**
  * AI科级星 (AIKJX.com) 品牌徽标：
- * 星球球体 + 3D 前后遮挡倾斜轨道环 + 四芒星智核 + 轨道脉冲卫星。
+ * 明暗立体科技星球 + 单向跃升轨迹弧 + 几何「A / Δ」AI 棱镜星标。
+ * 完全避免十字形与对称眼形结构，兼顾 16px favicon 与大尺寸展示清晰度。
  */
 export function BrandLogo({
   size = 40,
@@ -17,10 +18,11 @@ export function BrandLogo({
 }: BrandLogoProps) {
   const uid = useId().replace(/:/g, '')
   const bgId = `aikjx-bg-${uid}`
+  const borderId = `aikjx-border-${uid}`
   const planetId = `aikjx-planet-${uid}`
-  const ringId = `aikjx-ring-${uid}`
-  const starId = `aikjx-star-${uid}`
-  const glowId = `aikjx-glow-${uid}`
+  const rimId = `aikjx-rim-${uid}`
+  const arcId = `aikjx-arc-${uid}`
+  const prismId = `aikjx-prism-${uid}`
 
   return (
     <svg
@@ -34,35 +36,46 @@ export function BrandLogo({
       aria-label="AI科级星 AIKJX Logo"
     >
       <defs>
-        <linearGradient id={bgId} x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#0B1120" />
-          <stop offset="55%" stopColor="#131B38" />
-          <stop offset="100%" stopColor="#1E1445" />
+        <linearGradient id={bgId} x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#070B14" />
+          <stop offset="60%" stopColor="#10182F" />
+          <stop offset="100%" stopColor="#1A133B" />
         </linearGradient>
 
-        <radialGradient id={planetId} cx="36%" cy="32%" r="68%">
+        <linearGradient id={borderId} x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.55" />
+          <stop offset="50%" stopColor="#818CF8" stopOpacity="0.3" />
+          <stop offset="100%" stopColor="#C084FC" stopOpacity="0.45" />
+        </linearGradient>
+
+        {/* 左上受光、右下入影的立体星球渐变 */}
+        <radialGradient id={planetId} cx="28%" cy="24%" r="76%">
           <stop offset="0%" stopColor="#67E8F9" />
-          <stop offset="32%" stopColor="#4F46E5" />
-          <stop offset="76%" stopColor="#312E81" />
-          <stop offset="100%" stopColor="#0F172A" />
+          <stop offset="30%" stopColor="#3B82F6" />
+          <stop offset="68%" stopColor="#312E81" />
+          <stop offset="100%" stopColor="#0B1024" />
         </radialGradient>
 
-        <linearGradient id={ringId} x1="8" y1="48" x2="56" y2="16" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stopColor="#22D3EE" />
-          <stop offset="48%" stopColor="#818CF8" />
+        {/* 星球左上月牙亮边 */}
+        <linearGradient id={rimId} x1="12" y1="16" x2="36" y2="48" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#E0F2FE" />
+          <stop offset="45%" stopColor="#38BDF8" stopOpacity="0.7" />
+          <stop offset="100%" stopColor="#6366F1" stopOpacity="0" />
+        </linearGradient>
+
+        {/* 单向跃升轨迹弧 */}
+        <linearGradient id={arcId} x1="10" y1="50" x2="54" y2="12" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#22D3EE" stopOpacity="0.1" />
+          <stop offset="45%" stopColor="#38BDF8" />
           <stop offset="100%" stopColor="#E879F9" />
         </linearGradient>
 
-        <linearGradient id={starId} x1="32" y1="18" x2="32" y2="46" gradientUnits="userSpaceOnUse">
+        {/* 右上 AI 几何棱镜 A 字徽章 */}
+        <linearGradient id={prismId} x1="34" y1="12" x2="52" y2="34" gradientUnits="userSpaceOnUse">
           <stop offset="0%" stopColor="#FFFFFF" />
-          <stop offset="65%" stopColor="#E0F2FE" />
-          <stop offset="100%" stopColor="#A5F3FC" />
+          <stop offset="65%" stopColor="#BAE6FD" />
+          <stop offset="100%" stopColor="#C4B5FD" />
         </linearGradient>
-
-        <radialGradient id={glowId} cx="50%" cy="50%" r="50%">
-          <stop offset="0%" stopColor="#38BDF8" stopOpacity="0.45" />
-          <stop offset="100%" stopColor="#6366F1" stopOpacity="0" />
-        </radialGradient>
       </defs>
 
       {showBackdrop && (
@@ -74,75 +87,46 @@ export function BrandLogo({
             width="58.5"
             height="58.5"
             rx="15.25"
-            stroke={`url(#${ringId})`}
-            strokeOpacity="0.38"
+            stroke={`url(#${borderId})`}
             strokeWidth="1.5"
           />
-          <circle cx="32" cy="32" r="24" fill={`url(#${glowId})`} />
         </>
       )}
 
-      {/* 轨道后半弧（被星球遮挡） */}
-      <g transform="rotate(-24 32 32)">
-        <path
-          d="M 8 32 A 24 8.2 0 0 1 56 32"
-          stroke={`url(#${ringId})`}
-          strokeWidth="2.4"
-          strokeOpacity="0.55"
-          strokeLinecap="round"
-        />
-      </g>
-
-      {/* 核心科技星球 */}
-      <circle cx="32" cy="32" r="14.5" fill={`url(#${planetId})`} />
-      {/* 星球边缘高光 */}
-      <circle
-        cx="32"
-        cy="32"
-        r="14.2"
-        stroke="#A5F3FC"
-        strokeOpacity="0.4"
-        strokeWidth="0.7"
-      />
-      {/* 星球内部微纬线（科技感） */}
+      {/* 左下-中心主体科技星球（无中心圆点、无眼形线） */}
+      <circle cx="27" cy="37" r="16.5" fill={`url(#${planetId})`} />
+      {/* 星球左上角边缘辉光 */}
       <path
-        d="M 20.5 27.5 Q 32 23 43.5 27.5"
-        stroke="#BAE6FD"
-        strokeOpacity="0.22"
-        strokeWidth="0.8"
-        fill="none"
-      />
-      <path
-        d="M 20.5 36.5 Q 32 41 43.5 36.5"
-        stroke="#C4B5FD"
-        strokeOpacity="0.2"
-        strokeWidth="0.8"
+        d="M 13.5 27.5 A 16.5 16.5 0 0 1 39.5 26"
+        stroke={`url(#${rimId})`}
+        strokeWidth="2"
+        strokeLinecap="round"
         fill="none"
       />
 
-      {/* 轨道前半弧（凌驾星球之上） */}
-      <g transform="rotate(-24 32 32)">
-        <path
-          d="M 56 32 A 24 8.2 0 0 1 8 32"
-          stroke={`url(#${ringId})`}
-          strokeWidth="2.8"
-          strokeLinecap="round"
-        />
-        {/* 轨道前沿巡检卫星节点 */}
-        <circle cx="51.2" cy="35.6" r="2.7" fill="#FFFFFF" />
-        <circle cx="51.2" cy="35.6" r="4.6" fill="#38BDF8" fillOpacity="0.35" />
-      </g>
-
-      {/* 中央精密四芒星（科级星智核） */}
+      {/* 左下向右上飞跃的单向开放轨道弧 */}
       <path
-        d="M 32 20.5 L 34.5 29.5 L 43.5 32 L 34.5 34.5 L 32 43.5 L 29.5 34.5 L 20.5 32 L 29.5 29.5 Z"
-        fill={`url(#${starId})`}
+        d="M 9 46 C 17 51, 37 44, 51 17"
+        stroke={`url(#${arcId})`}
+        strokeWidth="2.8"
+        strokeLinecap="round"
+        fill="none"
       />
-      <circle cx="32" cy="32" r="2" fill="#38BDF8" />
 
-      {/* 右上角微星点 */}
-      <circle cx="50" cy="14" r="1.3" fill="#E0F2FE" fillOpacity="0.9" />
-      <circle cx="15" cy="49" r="1" fill="#A5B4FC" fillOpacity="0.7" />
+      {/* 右上角 AI 锐角三角棱镜（「A」字跃升造型） */}
+      <path
+        d="M 42.5 12.5 L 53.5 31.5 L 47.6 31.5 L 42.5 22.2 L 37.4 31.5 L 31.5 31.5 Z"
+        fill={`url(#${prismId})`}
+      />
+      {/* 棱镜底部斜切能量条 */}
+      <path
+        d="M 38.8 27.8 L 46.2 27.8 L 47.7 30.6 L 37.3 30.6 Z"
+        fill="#38BDF8"
+      />
+
+      {/* 极简两颗不对称星点 */}
+      <circle cx="15" cy="15.5" r="1.8" fill="#67E8F9" fillOpacity="0.9" />
+      <circle cx="52.5" cy="45.5" r="1.4" fill="#C084FC" fillOpacity="0.85" />
     </svg>
   )
 }
