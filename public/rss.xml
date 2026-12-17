@@ -4,78 +4,12 @@
     <title>AI科级星 (AIKJX.com) · Rust 高性能全域情报网</title>
     <link>https://aikjx.com</link>
     <description>每 10 分钟企业级自动搜集、SimHash 去重与可审计情报雷达</description>
-    <lastBuildDate>Thu, 17 Dec 2026 19:15:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 22:49:56 +0000</lastBuildDate>
     <item>
-      <title>[Physics World] Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year</title>
-      <link>https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/</link>
-      <guid isPermaLink="false">auto-be88099130c2cfe0</guid>
-      <description>New timekeepers have already probed the Standard Model The post Builders of the first nuclear clocks share the &lt;em&gt;Physics World&lt;/em&gt; 2026 Breakthrough of the Year appeared first on Physics World .</description>
-    </item>
-    <item>
-      <title>[Physics World] Nuclear clockmakers: meet the winners of the Physics World Breakthrough of the Year</title>
-      <link>https://physicsworld.com/a/nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year/</link>
-      <guid isPermaLink="false">auto-eb211557943d905d</guid>
-      <description>Ekkehard Peik, Thorsten Schumm and Shiqian Ding are our podcast guests The post Nuclear clockmakers: meet the winners of the &lt;em&gt;Physics World&lt;/em&gt; Breakthrough of the Year appeared first on Physics World .</description>
-    </item>
-    <item>
-      <title>[arXiv Hardware] Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores</title>
-      <link>https://arxiv.org/abs/2612.25480</link>
-      <guid isPermaLink="false">auto-ed1432690d5853e2</guid>
-      <description>arXiv:2612.25480v1 Announce Type: new Abstract: Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but </description>
-    </item>
-    <item>
-      <title>[arXiv Hardware] Exploring Hardware Support for Ternary LLMs in CPUs</title>
-      <link>https://arxiv.org/abs/2612.25365</link>
-      <guid isPermaLink="false">auto-b578fa9f654f377c</guid>
-      <description>arXiv:2612.25365v1 Announce Type: new Abstract: Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the </description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework</title>
-      <link>https://arxiv.org/abs/2612.25164</link>
-      <guid isPermaLink="false">auto-61a24409d64bf767</guid>
-      <description>arXiv:2612.25164v1 Announce Type: new Abstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge on</description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] Geometry and collective bubble response govern force generation in bubble-driven acoustic robots</title>
-      <link>https://arxiv.org/abs/2612.25162</link>
-      <guid isPermaLink="false">auto-573bd242a84d4a29</guid>
-      <description>arXiv:2612.25162v1 Announce Type: new Abstract: Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase the total force. Here, w</description>
-    </item>
-    <item>
-      <title>[arXiv Physics] Stationary non-ideal cylindrical flux ropes: orthogonal decomposition, Maxwell locking and magnetic helicity</title>
-      <link>https://arxiv.org/abs/2612.25683</link>
-      <guid isPermaLink="false">auto-82c244b3ddd0c460</guid>
-      <description>arXiv:2612.25683v1 Announce Type: new Abstract: We investigate stationary cylindrical magnetic flux ropes with a field-aligned electric field and their implications for helical structure and magnetic helicity. Since $\boldsymbol E\cdot\bold</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Associativity of discretized triangular norms</title>
-      <link>https://arxiv.org/abs/2610.14072</link>
-      <guid isPermaLink="false">auto-b882deb3e937a9fa</guid>
-      <description>arXiv:2610.14072v2 Announce Type: replace Abstract: In this article, we mainly investigate when the binary operation $T^{[n]}:[0, 1]^2\rightarrow [0, 1]$ satisfies the associative law and thus becomes a triangular norm where \begin{equation</description>
-    </item>
-    <item>
-      <title>[arXiv Math] An elementary definition of surface area</title>
-      <link>https://arxiv.org/abs/0909.3662</link>
-      <guid isPermaLink="false">auto-c84e9c1e8fe568f1</guid>
-      <description>arXiv:0909.3662v3 Announce Type: replace Abstract: In this paper, we introduce a definition of the area of a continuous surface in the same spirit of the classical definition of the length of a continuous curve and show that it coincides wi</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] Calibrating Agentic LLMs for Clinical Prediction</title>
-      <link>https://arxiv.org/abs/2612.25160</link>
-      <guid isPermaLink="false">auto-75e4b68cd4ae92e0</guid>
-      <description>arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, th</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</title>
-      <link>https://arxiv.org/abs/2612.25152</link>
-      <guid isPermaLink="false">auto-4df238452788b798</guid>
-      <description>arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complex</description>
-    </item>
-    <item>
-      <title>[leanprover/lean4] v4.37.1</title>
-      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.1</link>
-      <guid isPermaLink="false">auto-9c67081bf1117177</guid>
-      <description>No content.</description>
+      <title>[Physics World] Word wave puzzle no.11</title>
+      <link>https://physicsworld.com/a/word-wave-puzzle-no-11/</link>
+      <guid isPermaLink="false">auto-1a18455e1a1f91f0</guid>
+      <description>Can you work out the word in this puzzle, which relates to a recent Physics World article? The post Word wave puzzle no.11 appeared first on Physics World .</description>
     </item>
     <item>
       <title>[Physics World] Quantum firms urge rapid adoption of quantum communication protocols amid AI advances</title>
@@ -84,94 +18,100 @@
       <description>The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum communication protocols amid AI advances appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[Physics World] Word wave puzzle no.11</title>
-      <link>https://physicsworld.com/a/word-wave-puzzle-no-11/</link>
-      <guid isPermaLink="false">auto-1a18455e1a1f91f0</guid>
-      <description>Can you work out the word in this puzzle, which relates to a recent Physics World article? The post Word wave puzzle no.11 appeared first on Physics World .</description>
+      <title>[leanprover/lean4] v4.37.1</title>
+      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.1</link>
+      <guid isPermaLink="false">auto-9c67081bf1117177</guid>
+      <description>No content.</description>
     </item>
     <item>
-      <title>[Physics World] New microscope uses light and electrons to overcome the diffraction limit at high speed</title>
-      <link>https://physicsworld.com/a/new-microscope-uses-light-and-electrons-to-overcome-the-diffraction-limit-at-high-speed/</link>
-      <guid isPermaLink="false">auto-761d6a8abffbcdab</guid>
-      <description>Near-field instrument achieves rapid imaging The post New microscope uses light and electrons to overcome the diffraction limit at high speed appeared first on Physics World .</description>
+      <title>[arXiv cs.AI] RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</title>
+      <link>https://arxiv.org/abs/2612.25152</link>
+      <guid isPermaLink="false">auto-4df238452788b798</guid>
+      <description>arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complex</description>
     </item>
     <item>
-      <title>[leanprover/lean4] v4.38.0-rc1</title>
-      <link>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc1</link>
-      <guid isPermaLink="false">auto-122b98dae01ce499</guid>
-      <description>&lt;p&gt;chore: prepare release&lt;/p&gt;</description>
+      <title>[arXiv cs.AI] Calibrating Agentic LLMs for Clinical Prediction</title>
+      <link>https://arxiv.org/abs/2612.25160</link>
+      <guid isPermaLink="false">auto-75e4b68cd4ae92e0</guid>
+      <description>arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, th</description>
     </item>
     <item>
-      <title>[vllm-project/vllm] proto-v0.7.0: vllm-proto 0.7.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
-      <guid isPermaLink="false">auto-cce1e890bd26b596</guid>
-      <description>Tested against vLLM main at 1735c38 ( #74864 ): cargo publish --locked --dry-run, and cargo test -p vllm-server --lib grpc:: (122 passed).</description>
+      <title>[arXiv Math] An elementary definition of surface area</title>
+      <link>https://arxiv.org/abs/0909.3662</link>
+      <guid isPermaLink="false">auto-c84e9c1e8fe568f1</guid>
+      <description>arXiv:0909.3662v3 Announce Type: replace Abstract: In this paper, we introduce a definition of the area of a continuous surface in the same spirit of the classical definition of the length of a continuous curve and show that it coincides wi</description>
     </item>
     <item>
-      <title>[astral-sh/uv] 0.13.16</title>
-      <link>https://github.com/astral-sh/uv/releases/tag/0.13.16</link>
-      <guid isPermaLink="false">auto-5206eb3b87def4d2</guid>
-      <description>Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints</description>
+      <title>[arXiv Math] Associativity of discretized triangular norms</title>
+      <link>https://arxiv.org/abs/2610.14072</link>
+      <guid isPermaLink="false">auto-b882deb3e937a9fa</guid>
+      <description>arXiv:2610.14072v2 Announce Type: replace Abstract: In this article, we mainly investigate when the binary operation $T^{[n]}:[0, 1]^2\rightarrow [0, 1]$ satisfies the associative law and thus becomes a triangular norm where \begin{equation</description>
     </item>
     <item>
-      <title>[arXiv cs.AI] An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification</title>
-      <link>https://arxiv.org/abs/2612.22966</link>
-      <guid isPermaLink="false">auto-65c7f33f5231526b</guid>
-      <description>arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp</description>
+      <title>[arXiv Physics] Stationary non-ideal cylindrical flux ropes: orthogonal decomposition, Maxwell locking and magnetic helicity</title>
+      <link>https://arxiv.org/abs/2612.25683</link>
+      <guid isPermaLink="false">auto-82c244b3ddd0c460</guid>
+      <description>arXiv:2612.25683v1 Announce Type: new Abstract: We investigate stationary cylindrical magnetic flux ropes with a field-aligned electric field and their implications for helical structure and magnetic helicity. Since $\boldsymbol E\cdot\bold</description>
     </item>
     <item>
-      <title>[arXiv cs.AI] SkillRefiner: Offline Skill Refinement from Historical Agent Traces</title>
-      <link>https://arxiv.org/abs/2612.22969</link>
-      <guid isPermaLink="false">auto-85bc21fbd94c140a</guid>
-      <description>arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which </description>
+      <title>[arXiv Robotics] Geometry and collective bubble response govern force generation in bubble-driven acoustic robots</title>
+      <link>https://arxiv.org/abs/2612.25162</link>
+      <guid isPermaLink="false">auto-573bd242a84d4a29</guid>
+      <description>arXiv:2612.25162v1 Announce Type: new Abstract: Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase the total force. Here, w</description>
     </item>
     <item>
-      <title>[arXiv Math] The Ayer-Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets</title>
-      <link>https://arxiv.org/abs/2612.24311</link>
-      <guid isPermaLink="false">auto-1754a4da51f088c5</guid>
-      <description>arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o</description>
+      <title>[arXiv Robotics] Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework</title>
+      <link>https://arxiv.org/abs/2612.25164</link>
+      <guid isPermaLink="false">auto-61a24409d64bf767</guid>
+      <description>arXiv:2612.25164v1 Announce Type: new Abstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge on</description>
     </item>
     <item>
-      <title>[arXiv Math] Mixed Hodge Modules and Canonical Perverse Extensions for Multi-Node Conifold Degenerations</title>
-      <link>https://arxiv.org/abs/2604.05367</link>
-      <guid isPermaLink="false">auto-c584b2446d797f04</guid>
-      <description>arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod</description>
+      <title>[arXiv Hardware] Exploring Hardware Support for Ternary LLMs in CPUs</title>
+      <link>https://arxiv.org/abs/2612.25365</link>
+      <guid isPermaLink="false">auto-b578fa9f654f377c</guid>
+      <description>arXiv:2612.25365v1 Announce Type: new Abstract: Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the </description>
     </item>
     <item>
-      <title>[Physics World] Nanolasers get even smaller</title>
-      <link>https://physicsworld.com/a/nanolasers-get-even-smaller/</link>
-      <guid isPermaLink="false">auto-ded74719110cb44d</guid>
-      <description>Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Physics World .</description>
+      <title>[arXiv Hardware] Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores</title>
+      <link>https://arxiv.org/abs/2612.25480</link>
+      <guid isPermaLink="false">auto-ed1432690d5853e2</guid>
+      <description>arXiv:2612.25480v1 Announce Type: new Abstract: Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but </description>
     </item>
     <item>
-      <title>[Physics World] Closing the gap in cosmic magnetogenesis</title>
-      <link>https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/</link>
-      <guid isPermaLink="false">auto-cd245c59e00ed4c6</guid>
-      <description>Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys</description>
+      <title>[Physics World] Nuclear clockmakers: meet the winners of the Physics World Breakthrough of the Year</title>
+      <link>https://physicsworld.com/a/nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year/</link>
+      <guid isPermaLink="false">auto-eb211557943d905d</guid>
+      <description>Ekkehard Peik, Thorsten Schumm and Shiqian Ding are our podcast guests The post Nuclear clockmakers: meet the winners of the &lt;em&gt;Physics World&lt;/em&gt; Breakthrough of the Year appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[2026-12 工程架构] Durable Execution + MicroVM 沙盒成为生产级 AI Agent 刚性标准</title>
-      <link>https://modelcontextprotocol.io/specification</link>
-      <guid isPermaLink="false">sig-2026-12-durable-microvm-agents</guid>
-      <description>企业界在 12 月普遍淘汰脆弱的裸脚本式 Agent，转向带持久化状态检查点、严格 Schema 校验与隔离容器执行的企业级流水线。</description>
+      <title>[Physics World] Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year</title>
+      <link>https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/</link>
+      <guid isPermaLink="false">auto-be88099130c2cfe0</guid>
+      <description>New timekeepers have already probed the Standard Model The post Builders of the first nuclear clocks share the &lt;em&gt;Physics World&lt;/em&gt; 2026 Breakthrough of the Year appeared first on Physics World .</description>
     </item>
     <item>
-      <title>Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme</title>
-      <link>https://tailwindcss.com/docs/upgrade-guide</link>
-      <guid isPermaLink="false">sig-tailwind-v4-config</guid>
-      <description>新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。</description>
+      <title>[astral-sh/uv] 0.13.17</title>
+      <link>https://github.com/astral-sh/uv/releases/tag/0.13.17</link>
+      <guid isPermaLink="false">auto-feef4c17416ee0d1</guid>
+      <description>&lt;h2&gt;Release Notes&lt;/h2&gt; &lt;p&gt;Released on 2026-12-16.&lt;/p&gt; &lt;h3&gt;Enhancements&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Allow selection of bundled TLS roots, system TLS roots, or both with &lt;code&gt;--tls-ca-store&lt;/code&gt; (&lt;a href=&quot;https://github.com/astral-sh/uv/pull/23895&quot; data</description>
     </item>
     <item>
-      <title>[2026-12 世界模型] 生成式物理仿真（Genie / Cosmos 范式）与 JEPA 联合嵌入预测驱动 Sim-to-Real 具身智能</title>
-      <link>https://huggingface.co/papers/2612.15111</link>
-      <guid isPermaLink="false">sig-2026-12-world-models-jepa</guid>
-      <description>世界模型正成为具身智能与机器人核心基座：一方面通过动作条件视频仿真在虚拟沙盒安全训练策略，另一方面以 JEPA 在抽象表征空间预测物理动力学，大幅降低像素级生成算力消耗。</description>
+      <title>[arXiv Hardware] LogiClose: Timing-Guided Logic Restructuring for Post-Route Timing Closure in 3D ICs</title>
+      <link>https://arxiv.org/abs/2612.23075</link>
+      <guid isPermaLink="false">auto-371cbf73eac3da04</guid>
+      <description>arXiv:2612.23075v1 Announce Type: new Abstract: Conventional post-route timing repair primarily relies on gate sizing and buffering, leaving structural timing bottlenecks beyond the reach of electrical optimization. In face-to-face 3D ICs, </description>
     </item>
     <item>
-      <title>[2026-12 AI 硬件与供应链] Nvidia 暂停 L20 / RTX Pro 5000 / 6000D 对华出货，自研 ASIC 与 HBM/CoWoS 成核心焦点</title>
-      <link>https://www.siliconrepublic.com/</link>
-      <guid isPermaLink="false">sig-2026-12-ai-hardware-supply</guid>
-      <description>12 月 Nvidia 突然暂停 L20、RTX Pro 5000、RTX Pro 6000D 对华交付并取消 RTX Pro 5500 年底放量计划；同时云厂商加速规模化自研 ASIC（TPU/Trainium），HBM 高带宽内存与 CoWoS 先进封装成为全行业产能闸门。</description>
+      <title>[arXiv Hardware] Sub-Millisecond Causal Transformer Reranking for Mobile Pinyin Input</title>
+      <link>https://arxiv.org/abs/2612.23074</link>
+      <guid isPermaLink="false">auto-819b794dccbdd1e8</guid>
+      <description>arXiv:2612.23074v1 Announce Type: new Abstract: Causal character language models resolve homophone ambiguity in Pinyin and 9-key T9 input much better than $n$-gram backoff tables, but they are difficult to deploy inside a mobile keyboard ex</description>
+    </item>
+    <item>
+      <title>[arXiv Robotics] Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound</title>
+      <link>https://arxiv.org/abs/2612.23042</link>
+      <guid isPermaLink="false">auto-4a5ed4cfc579590c</guid>
+      <description>arXiv:2612.23042v1 Announce Type: new Abstract: Intracardiac echocardiography (ICE) guides many cardiac interventions, yet acquiring and re-acquiring diagnostic views remains technically demanding and operator dependent because the imaging </description>
     </item>
     <item>
       <title>[arXiv Robotics] Adaptation by design in piezoelectric architected materials</title>
@@ -180,10 +120,70 @@
       <description>arXiv:2612.23027v1 Announce Type: new Abstract: Living systems adapt to mechanical disturbances by adjusting muscle forces to maintain balance or secure a grip. Such adaptation couples sensing to physical response to maintain function as th</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Autonomous Intracardiac Echocardiography View Acquisition by Closed-loop Robotic Control from Catheter-tip Ultrasound</title>
-      <link>https://arxiv.org/abs/2612.23042</link>
-      <guid isPermaLink="false">auto-4a5ed4cfc579590c</guid>
-      <description>arXiv:2612.23042v1 Announce Type: new Abstract: Intracardiac echocardiography (ICE) guides many cardiac interventions, yet acquiring and re-acquiring diagnostic views remains technically demanding and operator dependent because the imaging </description>
+      <title>[2026-12 AI 硬件与供应链] Nvidia 暂停 L20 / RTX Pro 5000 / 6000D 对华出货，自研 ASIC 与 HBM/CoWoS 成核心焦点</title>
+      <link>https://www.siliconrepublic.com/</link>
+      <guid isPermaLink="false">sig-2026-12-ai-hardware-supply</guid>
+      <description>12 月 Nvidia 突然暂停 L20、RTX Pro 5000、RTX Pro 6000D 对华交付并取消 RTX Pro 5500 年底放量计划；同时云厂商加速规模化自研 ASIC（TPU/Trainium），HBM 高带宽内存与 CoWoS 先进封装成为全行业产能闸门。</description>
+    </item>
+    <item>
+      <title>[2026-12 世界模型] 生成式物理仿真（Genie / Cosmos 范式）与 JEPA 联合嵌入预测驱动 Sim-to-Real 具身智能</title>
+      <link>https://huggingface.co/papers/2612.15111</link>
+      <guid isPermaLink="false">sig-2026-12-world-models-jepa</guid>
+      <description>世界模型正成为具身智能与机器人核心基座：一方面通过动作条件视频仿真在虚拟沙盒安全训练策略，另一方面以 JEPA 在抽象表征空间预测物理动力学，大幅降低像素级生成算力消耗。</description>
+    </item>
+    <item>
+      <title>Tailwind CSS v4 废除 tailwind.config.js 默认入口，全面转向 CSS-first @theme</title>
+      <link>https://tailwindcss.com/docs/upgrade-guide</link>
+      <guid isPermaLink="false">sig-tailwind-v4-config</guid>
+      <description>新建前端项目引入 Tailwind v4 后，旧插件和 PostCSS 默认写法会失效；构建链路改为 @tailwindcss/vite 或 @tailwindcss/postcss。</description>
+    </item>
+    <item>
+      <title>[2026-12 工程架构] Durable Execution + MicroVM 沙盒成为生产级 AI Agent 刚性标准</title>
+      <link>https://modelcontextprotocol.io/specification</link>
+      <guid isPermaLink="false">sig-2026-12-durable-microvm-agents</guid>
+      <description>企业界在 12 月普遍淘汰脆弱的裸脚本式 Agent，转向带持久化状态检查点、严格 Schema 校验与隔离容器执行的企业级流水线。</description>
+    </item>
+    <item>
+      <title>[Physics World] Closing the gap in cosmic magnetogenesis</title>
+      <link>https://physicsworld.com/a/closing-the-gap-in-cosmic-magnetogenesis/</link>
+      <guid isPermaLink="false">auto-cd245c59e00ed4c6</guid>
+      <description>Simulations show how electrons and ions work in sequence to create magnetic fields in an initially unmagnetised plasma, before turbulence amplifies them to large scale The post Closing the gap in cosmic magnetogenesis appeared first on Phys</description>
+    </item>
+    <item>
+      <title>[Physics World] Nanolasers get even smaller</title>
+      <link>https://physicsworld.com/a/nanolasers-get-even-smaller/</link>
+      <guid isPermaLink="false">auto-ded74719110cb44d</guid>
+      <description>Latest device approaches the fundamental limit of how small a laser cavity can be The post Nanolasers get even smaller appeared first on Physics World .</description>
+    </item>
+    <item>
+      <title>[arXiv Math] Mixed Hodge Modules and Canonical Perverse Extensions for Multi-Node Conifold Degenerations</title>
+      <link>https://arxiv.org/abs/2604.05367</link>
+      <guid isPermaLink="false">auto-c584b2446d797f04</guid>
+      <description>arXiv:2604.05367v4 Announce Type: replace Abstract: We study one-parameter conifold degenerations with smooth total space and finitely many ordinary double points on the central threefold $X_0$. In Saito's category we identify the raw monod</description>
+    </item>
+    <item>
+      <title>[arXiv Math] The Ayer-Strichartz Conjecture and Maximal Left Interval Densities of Linear Cantor Sets</title>
+      <link>https://arxiv.org/abs/2612.24311</link>
+      <guid isPermaLink="false">auto-1754a4da51f088c5</guid>
+      <description>arXiv:2612.24311v1 Announce Type: new Abstract: In this paper, we study the maximal left interval density of the natural self-similar measure on a linear Cantor set of Hausdorff dimension strictly less than one, generated by finitely many o</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] SkillRefiner: Offline Skill Refinement from Historical Agent Traces</title>
+      <link>https://arxiv.org/abs/2612.22969</link>
+      <guid isPermaLink="false">auto-85bc21fbd94c140a</guid>
+      <description>arXiv:2612.22969v1 Announce Type: new Abstract: Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which </description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] An Evidence-Constrained Multi-Agent Framework Driven by LLM for Auditable Mechanical Design with Closed-Loop Design-Analysis Verification</title>
+      <link>https://arxiv.org/abs/2612.22966</link>
+      <guid isPermaLink="false">auto-65c7f33f5231526b</guid>
+      <description>arXiv:2612.22966v1 Announce Type: new Abstract: To address issues in applying large language model (LLM) agents to long-cycle mechanical design, such as knowledge retrieved via retrieval-augmented generation (RAG) not being enforced as comp</description>
+    </item>
+    <item>
+      <title>[astral-sh/uv] 0.13.16</title>
+      <link>https://github.com/astral-sh/uv/releases/tag/0.13.16</link>
+      <guid isPermaLink="false">auto-5206eb3b87def4d2</guid>
+      <description>Release Notes Released on 2026-12-16. Enhancements Write the PEP 838 python-version field to pyvenv.cfg ( astral-sh/uv#20569 ) Install wheels without a RECORD file by generating one from the extracted files ( astral-sh/uv#23634 ) Nest hints</description>
     </item>
   </channel>
 </rss>
