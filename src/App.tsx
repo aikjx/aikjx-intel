@@ -14,8 +14,8 @@ import {
   Sparkles,
   Sun,
   Wrench,
-  Zap,
 } from 'lucide-react'
+import { BrandLogo } from './components/BrandLogo'
 import radarData from './data/radar.json'
 import toolsData from './data/tools.json'
 import learnData from './data/learn.json'
@@ -228,9 +228,7 @@ export function App() {
       <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-white/80 backdrop-blur-md dark:border-slate-800/80 dark:bg-[#090b10]/85">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-3">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-500 to-violet-600 text-white shadow-md shadow-indigo-500/20">
-              <Zap className="h-4 w-4" />
-            </div>
+            <BrandLogo size={40} className="drop-shadow-[0_4px_12px_rgba(79,70,229,0.28)] transition-transform duration-300 hover:scale-105" />
             <div className="min-w-0">
               <div className="flex items-center gap-2">
                 <span className="whitespace-nowrap font-mono text-sm font-bold tracking-tight">
@@ -317,17 +315,23 @@ export function App() {
         {/* Site & Repository Positioning Banner */}
         <section className="mb-5 rounded-2xl border border-indigo-500/20 bg-gradient-to-r from-indigo-500/10 via-violet-500/5 to-emerald-500/10 p-5 dark:border-indigo-500/30 dark:bg-slate-900/70">
           <div className="flex flex-col justify-between gap-4 lg:flex-row lg:items-center">
-            <div className="max-w-3xl">
-              <div className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-700 dark:text-indigo-300">
-                <Sparkles className="h-3 w-3" />
-                {t.positioningBadge}
+            <div className="flex max-w-3xl items-start gap-4">
+              <BrandLogo
+                size={52}
+                className="mt-0.5 hidden sm:block drop-shadow-[0_6px_18px_rgba(56,189,248,0.22)]"
+              />
+              <div>
+                <div className="inline-flex items-center gap-1.5 rounded-full border border-indigo-500/30 bg-indigo-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-indigo-700 dark:text-indigo-300">
+                  <Sparkles className="h-3 w-3" />
+                  {t.positioningBadge}
+                </div>
+                <h1 className="mt-2 text-lg font-bold text-slate-900 sm:text-xl dark:text-white">
+                  {t.positioningTitle}
+                </h1>
+                <p className="mt-1.5 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-300">
+                  {t.positioningDesc}
+                </p>
               </div>
-              <h1 className="mt-2 text-lg font-bold text-slate-900 sm:text-xl dark:text-white">
-                {t.positioningTitle}
-              </h1>
-              <p className="mt-1.5 text-xs leading-relaxed text-slate-600 sm:text-sm dark:text-slate-300">
-                {t.positioningDesc}
-              </p>
             </div>
             <div className="grid shrink-0 grid-cols-2 gap-2 sm:grid-cols-4 lg:grid-cols-2">
               {t.pillars.map((pillar) => (
@@ -463,7 +467,10 @@ export function App() {
       {/* Footer */}
       <footer className="mt-12 border-t border-slate-200/80 py-6 text-xs text-slate-500 dark:border-slate-800">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-4 sm:flex-row sm:px-6">
-          <div>{t.footerText}</div>
+          <div className="flex items-center gap-2.5">
+            <BrandLogo size={24} />
+            <span>{t.footerText}</span>
+          </div>
           <div className="flex items-center gap-4">
             <a
               href="/rss.xml"
