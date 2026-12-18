@@ -1,5 +1,17 @@
 [
   {
+    "id": "hist-df20c374e65f3469",
+    "date": "2026-12-17",
+    "month": "2026-12",
+    "category": "科技",
+    "title": "[astral-sh/uv] 0.14.0",
+    "summary": "<h2>Release Notes</h2> <p>Released on 2026-12-17.</p> <p>As uv matures, we're increasingly focused on making its behavior consistent and predictable. Since we released <a href=\"https://github.com/astral-sh/uv/releases/tag/0.13.0\">uv 0.13.0<",
+    "verification": "verified-primary",
+    "sourceName": "uv Releases",
+    "sourceUrl": "https://github.com/astral-sh/uv/releases/tag/0.14.0",
+    "contentHash": "df20c374e65f3469"
+  },
+  {
     "id": "hist-eb211557943d905d",
     "date": "2026-12-17",
     "month": "2026-12",
