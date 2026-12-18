@@ -1,13 +1,13 @@
 {
-  "runId": "social-20261218T071857Z",
-  "generatedAt": "2026-12-18T07:18:57Z",
+  "runId": "social-20261218T135833Z",
+  "generatedAt": "2026-12-18T13:58:33Z",
   "mode": "auto-social",
-  "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 61%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
+  "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 64%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
     {
       "topic": "科技与效率泛谈",
-      "count": 17,
-      "sharePct": 61,
+      "count": 18,
+      "sharePct": 64,
       "takeaway": "围绕日常开发效率、工具体验与职场/行业观察的自由讨论。",
       "keywords": [
         "Internet",
@@ -18,29 +18,42 @@
       ]
     },
     {
+      "topic": "大模型与本地开源算力",
+      "count": 3,
+      "sharePct": 11,
+      "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
+      "keywords": [
+        "Joint",
+        "Discrete",
+        "Diffusion",
+        "ULoC",
+        "Sparse"
+      ]
+    },
+    {
       "topic": "AI Agent 与编程自治",
-      "count": 6,
-      "sharePct": 21,
+      "count": 2,
+      "sharePct": 7,
       "takeaway": "开发者正在激烈讨论 AI 辅助编程（Vibe Coding）的团队代码可维护性、AI PR 治理与自治 Agent 沙盒。",
       "keywords": [
         "Claude",
         "Conjectures",
-        "1Password",
-        "got",
-        "compromised"
+        "fucking",
+        "tired",
+        "hearing"
       ]
     },
     {
-      "topic": "大模型与本地开源算力",
+      "topic": "世界模型与具身智能",
       "count": 2,
       "sharePct": 7,
-      "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
+      "takeaway": "研究界正从静态图文转向动作条件世界仿真（Genie/Cosmos）与抽象表征预测（JEPA），加速机器人 Sim-to-Real 落地。",
       "keywords": [
-        "Understudy",
-        "Training-Free",
-        "Protection",
-        "PixelPrism",
-        "Efficient"
+        "ARC-AGI-3D",
+        "Benchmarking",
+        "Task",
+        "PhyState",
+        "From"
       ]
     },
     {
@@ -48,7 +61,11 @@
       "count": 1,
       "sharePct": 4,
       "takeaway": "出口管制与 HBM/CoWoS 封装瓶颈倒逼云厂商加码自研 ASIC 与异构推理栈，光子互连与新材料成为突破口。",
-      "keywords": []
+      "keywords": [
+        "https",
+        "floss",
+        "social"
+      ]
     },
     {
       "topic": "数学、物理与硬核科学",
@@ -78,190 +95,120 @@
       "id": "hn-50924121",
       "platform": "Hacker News",
       "title": "Internet Friends",
-      "summary": "HN 首页热议（2511 赞 / 520 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（3060 赞 / 637 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://xkcd.com/3338/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 3551,
+      "engagementScore": 4334,
       "publishedAt": "2026-12-16"
     },
     {
       "id": "hn-50925154",
       "platform": "Hacker News",
       "title": "Own Your Phone",
-      "summary": "HN 首页热议（1793 赞 / 512 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1872 赞 / 531 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.ownyourphone.org/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2817,
+      "engagementScore": 2934,
       "publishedAt": "2026-12-16"
     },
     {
       "id": "hn-50936183",
       "platform": "Hacker News",
       "title": "Bill C-22's passage is a generational mistake",
-      "summary": "HN 首页热议（1437 赞 / 396 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1560 赞 / 431 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2229,
-      "publishedAt": "2026-12-17"
-    },
-    {
-      "id": "hn-50936753",
-      "platform": "Hacker News",
-      "title": "Goodbye Electron: Native desktop and web on Rune",
-      "summary": "HN 首页热议（899 赞 / 520 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://opencode.ai/changelog/v2.6.0",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 1939,
+      "engagementScore": 2422,
       "publishedAt": "2026-12-17"
     },
     {
       "id": "hn-50940325",
       "platform": "Hacker News",
       "title": "Mistral 5 Nano and Flash",
-      "summary": "HN 首页热议（1233 赞 / 328 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1490 赞 / 360 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://mistral.ai/news/mistral-5/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1889,
+      "engagementScore": 2210,
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "hn-50936753",
+      "platform": "Hacker News",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "summary": "HN 首页热议（972 赞 / 561 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 2094,
       "publishedAt": "2026-12-17"
     },
     {
       "id": "hn-50938868",
       "platform": "Hacker News",
       "title": "Claude Conjectures",
-      "summary": "HN 首页热议（563 赞 / 332 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（627 赞 / 376 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.anthropic.com/conjectures",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 1227,
-      "publishedAt": "2026-12-17"
-    },
-    {
-      "id": "hn-50936177",
-      "platform": "Hacker News",
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "summary": "HN 首页热议（687 赞 / 269 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 1225,
+      "engagementScore": 1379,
       "publishedAt": "2026-12-17"
     },
     {
       "id": "hn-50930817",
       "platform": "Hacker News",
       "title": "Unshredding the Epstein Files",
-      "summary": "HN 首页热议（589 赞 / 225 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（774 赞 / 280 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://thijs.net/posts/epstein-files-unshredded",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1039,
+      "engagementScore": 1334,
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "masto-117805003785082973",
+      "id": "hn-50936177",
+      "platform": "Hacker News",
+      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+      "summary": "HN 首页热议（736 赞 / 296 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://news.ycombinator.com/item?id=50936177",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 1328,
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "masto-117806849269809789",
       "platform": "Mastodon",
-      "title": "1Password got compromised through an employee doing a fake interview https:// news.thesu",
-      "summary": "1Password got compromised through an employee doing a fake interview https:// news.thesurface.ai/1password-f ake-interview/ You can’t make this up 🤣 a fake recruiter's coding challenge, run on a devel",
-      "url": "https://mastodon.social/@nixCraft/117805003785082973",
+      "title": "i am so fucking tired of hearing people say various versions of \"while AI is bad in crea",
+      "summary": "i am so fucking tired of hearing people say various versions of \"while AI is bad in creative work it's been transformative in code\" no. go fuck yourself. it's just as bad in code if not worse and the ",
+      "url": "https://mastodon.gamedev.place/@eniko/117806849146993055",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 431,
+      "engagementScore": 860,
       "publishedAt": "2026-12-18"
     },
     {
       "id": "lob-bkiyn5",
       "platform": "Lobsters",
       "title": "Magnolia, a free post-quantum CA operated in Europe",
-      "summary": "Lobsters 硬核系统社区讨论（标签: cryptography, merkle-trees, web，119 分 / 10 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: cryptography, merkle-trees, web，169 分 / 16 评论）。",
       "url": "https://blog.magnolia-ca.eu/hello/",
       "topic": "数学、物理与硬核科学",
-      "engagementScore": 377,
+      "engagementScore": 539,
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "masto-117805359856306112",
+      "id": "masto-117806406592335483",
       "platform": "Mastodon",
-      "title": "All I need is a good night’s sleep and a vastly improved world to live in",
-      "summary": "All I need is a good night’s sleep and a vastly improved world to live in",
-      "url": "https://mastodon.social/@donni/117805359856306112",
+      "title": "My hero this week is US Representative Marcy Kaptur who flips the script on Trump and Pu",
+      "summary": "My hero this week is US Representative Marcy Kaptur who flips the script on Trump and Putin, suggesting that Putin gives up land for peace. This is the way! 🙌🏻",
+      "url": "https://mastodon.social/@randahl/117806406592335483",
       "topic": "科技与效率泛谈",
-      "engagementScore": 374,
+      "engagementScore": 508,
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "lob-epyska",
-      "platform": "Lobsters",
-      "title": "Introducing HTC, The Haskell Typechecker",
-      "summary": "Lobsters 硬核系统社区讨论（标签: haskell，66 分 / 0 评论）。",
-      "url": "https://artingh.com/posts/introducing-htc/index.html",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 198,
-      "publishedAt": "2026-12-17"
-    },
-    {
-      "id": "masto-117805618730620591",
+      "id": "masto-117807053521111631",
       "platform": "Mastodon",
-      "title": "# notesArt # mastoArt # art # illustration # fediArt",
-      "summary": "# notesArt # mastoArt # art # illustration # fediArt",
-      "url": "https://mastodon.social/@csilverman/117805618730620591",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 171,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "v2-1265537",
-      "platform": "V2EX",
-      "title": "个人微信自动收款，终于跑通了！",
-      "summary": "我因为拖欠银行的贷款，征信受损，无法注册公司，可是挣钱还债得先开一家公司，想开公司就得先把银行的钱还了……这就陷了死循环。 AI 时代来临后，开发网站变的非常容易，只要你有一个点子，三天就能让网站上线，我也开发了好几个网站，但这些网站都面临同一个问题：怎么收款？ 没有公司账户，申请不了微信支付接口，",
-      "url": "https://www.v2ex.com/t/1265537",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 170,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "v2-1265609",
-      "platform": "V2EX",
-      "title": "一觉醒来，全公司的账号全部被封.....",
-      "summary": "https://i.imgur.com/t0c82kB.png",
-      "url": "https://www.v2ex.com/t/1265609",
-      "topic": "AI Agent 与编程自治",
-      "engagementScore": 152,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "lob-356p4z",
-      "platform": "Lobsters",
-      "title": "Former VirtualBox Developers Looking At Creating A Fork",
-      "summary": "Lobsters 硬核系统社区讨论（标签: linux, virtualization，40 分 / 8 评论）。",
-      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
-      "topic": "软件工程与基础架构",
-      "engagementScore": 136,
-      "publishedAt": "2026-12-17"
-    },
-    {
-      "id": "v2-1265478",
-      "platform": "V2EX",
-      "title": "下个月提车了，几个问题请教下大家",
-      "summary": "- 车是白色外观，考虑到只能租到露天车位，加上怕被开门杀，准备贴车衣。小红书看了一大圈，大部分是广告，已经不知道怎么挑了。官方的 TPU 7.5mil 卖 5399，能直接上么？还是去外面找找其他品牌，预算大概就 4-5k 这样子 - 窗膜畅越 80+35 够用么，销售给的报价是 2200。或者有其",
-      "url": "https://www.v2ex.com/t/1265478",
+      "title": "RE: https:// floss.social/@be4foss/11780658 3525564055 Join the # OwnYourPhone 📱 initiat",
+      "summary": "RE: https:// floss.social/@be4foss/11780658 3525564055 Join the # OwnYourPhone 📱 initiative and support the effort to present an official EU petition requiring unlocked bootloaders on all hardware. Le",
+      "url": "https://floss.social/@kde/117807052625834891",
       "topic": "AI 硬件、芯片与算力基建",
-      "engagementScore": 136,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "masto-117805783695892719",
-      "platform": "Mastodon",
-      "title": "The lady’s pets. Guillaume de Machaut, Le Dit du Lion, Paris ca. 1390. BnF, Français 22",
-      "summary": "The lady’s pets. Guillaume de Machaut, Le Dit du Lion, Paris ca. 1390. BnF, Français 22545, fol. 66v. # medieval # MedievalArt",
-      "url": "https://mastodon.social/@medieval_illuminations/117805783695892719",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 127,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "v2-1265642",
-      "platform": "V2EX",
-      "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?",
-      "summary": "想知道有多少大佬开云服务了? 还是说自建的 NAS? 上午摸鱼跟同事讨论了云服务有必要吗. 买 1T 的手机东西都存手机里就好了. 不要需要云服务,云服务太贵了. 苹果的云服务 2T 68 1 个月 1 年 816 分给家人 1T 一个人算下来 408 我觉得挺划算的. 也有用夸克,百度网盘 等等其",
-      "url": "https://www.v2ex.com/t/1265642",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 114,
+      "engagementScore": 258,
       "publishedAt": "2026-12-18"
     },
     {
@@ -271,86 +218,156 @@
       "summary": "电动鼻毛修剪器总是修不干净，尤其是单独窜出来的一两根长鼻毛，经常没剪断反而被顶回去了。 想问下是我使用姿势不对，还是产品本身的问题？大家一般都用什么工具处理鼻毛？",
       "url": "https://www.v2ex.com/t/1265630",
       "topic": "科技与效率泛谈",
-      "engagementScore": 102,
+      "engagementScore": 192,
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "v2-1265493",
-      "platform": "V2EX",
-      "title": "大家体验 skydive 了吗，这么逆天但是站里好像没人聊",
-      "summary": "这两天抖音上 skydive 案例五花八门，各个都是八仙过海各显神通 昨晚上升级了 GPT 的套餐自己体验了一下，也是深深被震撼了，在我看来就是加强版 CodeX，最震撼我的两点： - 自动化操作的响应速度 - 跟旁边人说话时穿插给它交代任务，它可以丝滑地开始执行 这个响应速度，跟我用别的 AI 接",
-      "url": "https://www.v2ex.com/t/1265493",
-      "topic": "AI Agent 与编程自治",
-      "engagementScore": 100,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "lob-q7ksw3",
+      "id": "lob-356p4z",
       "platform": "Lobsters",
-      "title": "Offpunk, an offline-first command-line browser",
-      "summary": "Lobsters 硬核系统社区讨论（标签: browsers，25 分 / 3 评论）。",
-      "url": "https://offpunk.net/index.html",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 81,
+      "title": "Former VirtualBox Developers Looking At Creating A Fork",
+      "summary": "Lobsters 硬核系统社区讨论（标签: linux, virtualization，50 分 / 13 评论）。",
+      "url": "https://www.phoronix.com/news/VirtualBox-Fork-Likely",
+      "topic": "软件工程与基础架构",
+      "engagementScore": 176,
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "hf-2612.29132",
-      "platform": "HuggingFace",
-      "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-      "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, how",
-      "url": "https://huggingface.co/papers/2612.29132",
+      "id": "v2-1265743",
+      "platform": "V2EX",
+      "title": "没想到过去一年多老婆一直在和闺蜜蛐蛐我，想离婚了。",
+      "summary": "自认为虽然是个普通人，工作和家务都尽心尽力了。没想到过去一年多老婆一直在和闺蜜蛐蛐我。 以下是我发给她的信息： 我今天看了你和你闺蜜的微信聊天记录。 你说我整天只知道和 A 还有 B 瞎聊天。A，之前我就跟他聊的不多，除了去他家当面聊。B 是因为他在搞 XX 工作，我想着以后可能会一起干活，而且两家",
+      "url": "https://www.v2ex.com/t/1265743",
       "topic": "科技与效率泛谈",
+      "engagementScore": 176,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "v2-1265649",
+      "platform": "V2EX",
+      "title": "又到周五了，大家这周末都准备干什么",
+      "summary": "看了贴，都这个点了， 也没人发这个帖，那就我来发个😊 看天气预报，明天有中雨，小孩上完少年宫的课应该就家里蹲了，周日天晴会带闺女出去锻炼一下身体（跑跑步打打球)。 大佬们呢都说说看",
+      "url": "https://www.v2ex.com/t/1265649",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 168,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "v2-1265626",
+      "platform": "V2EX",
+      "title": "支付宝礼品卡的道路彻底走不通了；没有 VISA 卡的咋办呀？",
+      "summary": "支付宝礼品卡已经严格限制美国居民了，要看所在地区的；礼品卡的道路彻底走不通了； 而且也没有 VISA 卡的咋办呀？",
+      "url": "https://www.v2ex.com/t/1265626",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 162,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "masto-117807385426322234",
+      "platform": "Mastodon",
+      "title": "Pixelfed isn't mine anymore. Best thing that ever happened to it. Contributor powered. F",
+      "summary": "Pixelfed isn't mine anymore. Best thing that ever happened to it. Contributor powered. Fork friendly. 0 shareholders. I collaborate with our forks, back the 3rd party devs, and I'll proudly tell you t",
+      "url": "https://mastodon.social/@dansup/117807385426322234",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 139,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "v2-1265642",
+      "platform": "V2EX",
+      "title": "早上跟同事讨论了手机上的云服务的问题. 大伙都开云服务了吗?",
+      "summary": "想知道有多少大佬开云服务了? 还是说自建的 NAS? 上午摸鱼跟同事讨论了云服务有必要吗. 买 1T 的手机东西都存手机里就好了. 不要需要云服务,云服务太贵了. 苹果的云服务 2T 68 1 个月 1 年 816 分给家人 1T 一个人算下来 408 我觉得挺划算的. 也有用夸克,百度网盘 等等其",
+      "url": "https://www.v2ex.com/t/1265642",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 136,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "v2-1265622",
+      "platform": "V2EX",
+      "title": "新开的草缸，肯定要炫一下的",
+      "summary": "https://i.imgur.com/WAz77ZC.jpeg https://i.imgur.com/nxzj8kn.jpeg https://i.imgur.com/q03e1SA.mp4",
+      "url": "https://www.v2ex.com/t/1265622",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 132,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "lob-xqvw36",
+      "platform": "Lobsters",
+      "title": "Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information",
+      "summary": "Lobsters 硬核系统社区讨论（标签: systemd，20 分 / 9 评论）。",
+      "url": "https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 78,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "lob-rhejhq",
+      "platform": "Lobsters",
+      "title": "8 years with Gleam",
+      "summary": "Lobsters 硬核系统社区讨论（标签: gleam，25 分 / 0 评论）。",
+      "url": "https://crowdhailer.me/2026-12-17/8-years-with-gleam/",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 75,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "hf-2612.28817",
+      "platform": "HuggingFace",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five dom",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "topic": "世界模型与具身智能",
       "engagementScore": 60,
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "hf-2612.29005",
+      "id": "lob-2epvs0",
+      "platform": "Lobsters",
+      "title": "The ADHD simulator",
+      "summary": "Lobsters 硬核系统社区讨论（标签: cogsci，11 分 / 0 评论）。",
+      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 33,
+      "publishedAt": "2026-12-18"
+    },
+    {
+      "id": "hf-2612.29437",
       "platform": "HuggingFace",
-      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-      "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior p",
-      "url": "https://huggingface.co/papers/2612.29005",
-      "topic": "AI Agent 与编程自治",
-      "engagementScore": 45,
+      "title": "Joint Discrete Diffusion",
+      "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step co",
+      "url": "https://huggingface.co/papers/2612.29437",
+      "topic": "大模型与本地开源算力",
+      "engagementScore": 10,
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "hf-2612.25928",
+      "id": "hf-2612.27545",
       "platform": "HuggingFace",
-      "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-      "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims,",
-      "url": "https://huggingface.co/papers/2612.25928",
-      "topic": "AI Agent 与编程自治",
-      "engagementScore": 20,
+      "title": "ULoC: A Sparse Foundation Model for the Unified Ladder of Causation",
+      "summary": "Practitioners are typically interested in answering three types of questions from tabular data: what will happen given what we have observed (association), what will happen if we i",
+      "url": "https://huggingface.co/papers/2612.27545",
+      "topic": "大模型与本地开源算力",
+      "engagementScore": 10,
       "publishedAt": "2026-12-16"
     },
     {
-      "id": "hf-2612.27258",
+      "id": "hf-2612.28814",
       "platform": "HuggingFace",
-      "title": "Understudy: Training-Free IP Protection for Text-to-Image Generation by Reference-Based Early Audit and Escalating Repair",
-      "summary": "We propose Understudy, a training-free method that prevents text-to-image models from generating a protected IP, such as a copyrighted character, while preserving the rest of the u",
-      "url": "https://huggingface.co/papers/2612.27258",
+      "title": "FaithProfile-Bench: Benchmarking Faithfulness in LLM-Generated Natural-Language User Profiles for Recommendation",
+      "summary": "Natural-language user profiles summarize interaction histories in LLM-based recommender systems, but their quality is typically assessed only indirectly through downstream utility,",
+      "url": "https://huggingface.co/papers/2612.28814",
       "topic": "大模型与本地开源算力",
       "engagementScore": 5,
-      "publishedAt": "2026-12-16"
+      "publishedAt": "2026-12-17"
     },
     {
-      "id": "hf-2612.27478",
+      "id": "hf-2612.28870",
       "platform": "HuggingFace",
-      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-      "summary": "Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed efficient high-resolution generatio",
-      "url": "https://huggingface.co/papers/2612.27478",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 5,
-      "publishedAt": "2026-12-16"
-    },
-    {
-      "id": "hf-2612.28238",
-      "platform": "HuggingFace",
-      "title": "A Fusion of Minds: Multi-Teacher On-Policy Distillation across Dynamic Depth",
-      "summary": "Multi-teacher on-policy distillation (MOPD) consolidates reinforcement learning (RL) specialists into a single student, yet mainstream methods supervise only the final output, over",
-      "url": "https://huggingface.co/papers/2612.28238",
-      "topic": "科技与效率泛谈",
+      "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+      "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they",
+      "url": "https://huggingface.co/papers/2612.28870",
+      "topic": "世界模型与具身智能",
       "engagementScore": 5,
       "publishedAt": "2026-12-17"
     }
@@ -360,36 +377,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 284,
-      "note": "Rust 合规公开接口并发抓取成功（284ms）"
+      "latencyMs": 218,
+      "note": "Rust 合规公开接口并发抓取成功（218ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 171,
-      "note": "Rust 合规公开接口并发抓取成功（171ms）"
+      "latencyMs": 151,
+      "note": "Rust 合规公开接口并发抓取成功（151ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 183,
-      "note": "Rust 合规公开接口并发抓取成功（183ms）"
+      "latencyMs": 189,
+      "note": "Rust 合规公开接口并发抓取成功（189ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 170,
-      "note": "Rust 合规公开接口并发抓取成功（170ms）"
+      "latencyMs": 98,
+      "note": "Rust 合规公开接口并发抓取成功（98ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 700,
-      "note": "Rust 合规公开接口并发抓取成功（700ms）"
+      "latencyMs": 782,
+      "note": "Rust 合规公开接口并发抓取成功（782ms）"
     }
   ]
 }

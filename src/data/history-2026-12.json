@@ -1,5 +1,41 @@
 [
   {
+    "id": "hist-3837b0a4114c7d09",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "category": "AI",
+    "title": "[vllm-project/vllm] v0.36.0rc1",
+    "summary": "<p>[CI/Build] Backport CUDA release runtime locks and torch backend sele…</p>",
+    "verification": "verified-primary",
+    "sourceName": "vLLM Releases",
+    "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+    "contentHash": "3837b0a4114c7d09"
+  },
+  {
+    "id": "hist-6a5e50b18ebb6a72",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "category": "物理",
+    "title": "[Physics World] Transforming QA data into clinical intelligence: introducing the Simon analytics platform",
+    "summary": "New insights and analytics platform from Sun Nuclear unifies radiotherapy QA data across every linac, every site and every point in time The post Transforming QA data into clinical intelligence: introducing the Simon analytics platform appe",
+    "verification": "verified-primary",
+    "sourceName": "Physics World",
+    "sourceUrl": "https://physicsworld.com/a/transforming-qa-data-into-clinical-intelligence-introducing-the-simon-analytics-platform/",
+    "contentHash": "6a5e50b18ebb6a72"
+  },
+  {
+    "id": "hist-1ebb71d383ca735c",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "category": "物理",
+    "title": "[Physics World] New form of radioactive decay may have been hiding in plain sight",
+    "summary": "Proposed alpha-beta decay would combine two familiar mechanisms into a single quantum process The post New form of radioactive decay may have been hiding in plain sight appeared first on Physics World .",
+    "verification": "verified-primary",
+    "sourceName": "Physics World",
+    "sourceUrl": "https://physicsworld.com/a/new-form-of-radioactive-decay-may-have-been-hiding-in-plain-sight/",
+    "contentHash": "1ebb71d383ca735c"
+  },
+  {
     "id": "hist-39ebab7ae226d6cd",
     "date": "2026-12-18",
     "month": "2026-12",
