@@ -1,5 +1,17 @@
 [
   {
+    "id": "hist-3c0167c547af29ff",
+    "date": "2026-12-18",
+    "month": "2026-12",
+    "category": "数学",
+    "title": "[leanprover/lean4] v4.38.0-rc2",
+    "summary": "<p>[Backport releases/v4.38.0] perf: run <code>ControlInfo</code> handlers in the c…</p>",
+    "verification": "verified-primary",
+    "sourceName": "Lean 4 Releases",
+    "sourceUrl": "https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2",
+    "contentHash": "3c0167c547af29ff"
+  },
+  {
     "id": "hist-21e083d8f9ca5e53",
     "date": "2026-12-18",
     "month": "2026-12",
