@@ -1,46 +1,70 @@
 {
-  "runId": "social-20261219T124505Z",
-  "generatedAt": "2026-12-19T12:45:05Z",
+  "runId": "social-20261219T201915Z",
+  "generatedAt": "2026-12-19T20:19:15Z",
   "mode": "auto-social",
-  "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 68%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
+  "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 64%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
     {
       "topic": "科技与效率泛谈",
-      "count": 19,
-      "sharePct": 68,
+      "count": 18,
+      "sharePct": 64,
       "takeaway": "围绕日常开发效率、工具体验与职场/行业观察的自由讨论。",
       "keywords": [
-        "Anna",
-        "Archive",
-        "Torrent",
+        "Anthropic",
+        "becoming",
+        "one",
         "Expanding",
         "our"
       ]
     },
     {
-      "topic": "大模型与本地开源算力",
+      "topic": "AI Agent 与编程自治",
       "count": 4,
       "sharePct": 14,
-      "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
+      "takeaway": "开发者正在激烈讨论 AI 辅助编程（Vibe Coding）的团队代码可维护性、AI PR 治理与自治 Agent 沙盒。",
       "keywords": [
-        "Gemini",
-        "Helium",
-        "GPT",
-        "Live",
-        "full-duplex"
+        "MIT",
+        "CLAUDE",
+        "License",
+        "FEAL",
+        "First"
       ]
     },
     {
-      "topic": "AI Agent 与编程自治",
-      "count": 3,
-      "sharePct": 11,
-      "takeaway": "开发者正在激烈讨论 AI 辅助编程（Vibe Coding）的团队代码可维护性、AI PR 治理与自治 Agent 沙盒。",
+      "topic": "大模型与本地开源算力",
+      "count": 2,
+      "sharePct": 7,
+      "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
       "keywords": [
-        "FEAL",
-        "First",
-        "Exam",
-        "NativeWarden",
-        "Bitwarden"
+        "Scene",
+        "have",
+        "seen",
+        "BSM",
+        "Atlas"
+      ]
+    },
+    {
+      "topic": "软件工程与基础架构",
+      "count": 2,
+      "sharePct": 7,
+      "takeaway": "一线工程师持续关注 Rust 高性能系统、SQLite(WAL) 轻量架构与工具链演进。",
+      "keywords": [
+        "Cyberpunk",
+        "2077",
+        "playable",
+        "Now",
+        "can"
+      ]
+    },
+    {
+      "topic": "AI 硬件、芯片与算力基建",
+      "count": 1,
+      "sharePct": 4,
+      "takeaway": "出口管制与 HBM/CoWoS 封装瓶颈倒逼云厂商加码自研 ASIC 与异构推理栈，光子互连与新材料成为突破口。",
+      "keywords": [
+        "Marilou",
+        "Schultz",
+        "Navajo"
       ]
     },
     {
@@ -53,169 +77,158 @@
         "Embodied",
         "Fluid"
       ]
-    },
-    {
-      "topic": "软件工程与基础架构",
-      "count": 1,
-      "sharePct": 4,
-      "takeaway": "一线工程师持续关注 Rust 高性能系统、SQLite(WAL) 轻量架构与工具链演进。",
-      "keywords": [
-        "GTA",
-        "Now",
-        "Playable"
-      ]
     }
   ],
   "posts": [
     {
-      "id": "hn-50953587",
+      "id": "hn-50965083",
       "platform": "Hacker News",
-      "title": "Gemini Helium",
-      "summary": "HN 首页热议（731 赞 / 601 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 1933,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "hn-50955002",
-      "platform": "Hacker News",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "summary": "HN 首页热议（1246 赞 / 337 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://project-elyx.github.io/ATor/",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "summary": "HN 首页热议（1353 赞 / 520 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1920,
-      "publishedAt": "2026-12-18"
+      "engagementScore": 2393,
+      "publishedAt": "2026-12-19"
     },
     {
       "id": "hn-50960304",
       "platform": "Hacker News",
       "title": "Expanding our safeguards on AI research",
-      "summary": "HN 首页热议（571 赞 / 598 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（686 赞 / 728 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1767,
+      "engagementScore": 2142,
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "hn-50953345",
+      "id": "hn-50966598",
       "platform": "Hacker News",
-      "title": "Anthropic's Rattle Language",
-      "summary": "HN 首页热议（699 赞 / 400 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://github.com/anthropics/rattle",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 1499,
-      "publishedAt": "2026-12-18"
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "summary": "HN 首页热议（1147 赞 / 317 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://github.com/the-shop/mitnc",
+      "topic": "AI Agent 与编程自治",
+      "engagementScore": 1781,
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "hn-50957790",
+      "id": "hn-50962809",
       "platform": "Hacker News",
-      "title": "GTA VI Now Playable at 30 FPS on Linux",
-      "summary": "HN 首页热议（519 赞 / 440 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://portwatch-vi.xyz/",
-      "topic": "软件工程与基础架构",
-      "engagementScore": 1399,
-      "publishedAt": "2026-12-18"
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "summary": "HN 首页热议（927 赞 / 282 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 1491,
+      "publishedAt": "2026-12-19"
     },
     {
       "id": "hn-50957517",
       "platform": "Hacker News",
       "title": "Muse Glimmer 1.5",
-      "summary": "HN 首页热议（596 赞 / 178 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（725 赞 / 214 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://dev.meta.ai/models/muse-glimmer",
       "topic": "科技与效率泛谈",
-      "engagementScore": 952,
+      "engagementScore": 1153,
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "hn-50953208",
+      "id": "hn-50960211",
       "platform": "Hacker News",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "summary": "HN 首页热议（447 赞 / 202 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 851,
-      "publishedAt": "2026-12-18"
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "summary": "HN 首页热议（404 赞 / 244 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "topic": "软件工程与基础架构",
+      "engagementScore": 892,
+      "publishedAt": "2026-12-19"
     },
     {
-      "id": "hn-50958822",
+      "id": "hn-50964784",
       "platform": "Hacker News",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "HN 首页热议（496 赞 / 125 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "title": "The wastefulness of tech",
+      "summary": "HN 首页热议（375 赞 / 245 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 746,
-      "publishedAt": "2026-12-18"
+      "engagementScore": 865,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "masto-117814158285247478",
+      "platform": "Mastodon",
+      "title": "It’s once again the season to hold this cherished, timeless message close to our hearts.",
+      "summary": "It’s once again the season to hold this cherished, timeless message close to our hearts.",
+      "url": "https://mastodon.social/@Meyerweb/117814158285247478",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 660,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "hn-50968353",
+      "platform": "Hacker News",
+      "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "summary": "HN 首页热议（345 赞 / 140 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 625,
+      "publishedAt": "2026-12-19"
     },
     {
       "id": "lob-iqgmqg",
       "platform": "Lobsters",
       "title": "The irony behind Anna's Archive shutdown",
-      "summary": "Lobsters 硬核系统社区讨论（标签: culture，169 分 / 20 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: culture，180 分 / 24 评论）。",
       "url": "https://carette.xyz/posts/money_vs_justice/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 547,
+      "engagementScore": 588,
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "masto-117812186206096998",
+      "id": "masto-117814292980096914",
       "platform": "Mastodon",
-      "title": "I really appreciate this Open Letter by highly esteemed academics across several Europea",
-      "summary": "I really appreciate this Open Letter by highly esteemed academics across several European universities, about the dangers of only offering the EUDI Wallet on Google and Apple smartphones. 👏🇪🇺 The lett",
-      "url": "https://fosstodon.org/@Gina/117812185929099257",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 514,
+      "title": "Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips. ",
+      "summary": "Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips. Her latest is titled \"Brilliant Computer Chip Diné Weaving\". It shows the first voltage regulator chip as it app",
+      "url": "https://oldbytes.space/@kenshirriff/117814289680949627",
+      "topic": "AI 硬件、芯片与算力基建",
+      "engagementScore": 494,
       "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "masto-117812212651050883",
-      "platform": "Mastodon",
-      "title": "\"Am I a joke to you, Karen?\" # Caturday # CatsOfMastodon # MastoCats # CatsOfFediverse #",
-      "summary": "\"Am I a joke to you, Karen?\" # Caturday # CatsOfMastodon # MastoCats # CatsOfFediverse # comedy",
-      "url": "https://icelandphotos.co.uk/@mo/117812212400107936",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 471,
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "masto-117812623710966623",
-      "platform": "Mastodon",
-      "title": "POV: You're collecting lava in a bucket. Credit: USGS",
-      "summary": "POV: You're collecting lava in a bucket. Credit: USGS",
-      "url": "https://mastodon.social/@wonderofscience/117812623710966623",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 277,
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "lob-2epvs0",
-      "platform": "Lobsters",
-      "title": "The ADHD simulator",
-      "summary": "Lobsters 硬核系统社区讨论（标签: cogsci，68 分 / 24 评论）。",
-      "url": "https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 252,
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "lob-tqjdmp",
       "platform": "Lobsters",
       "title": "What code looks like when you're blind",
-      "summary": "Lobsters 硬核系统社区讨论（标签: a11y，72 分 / 13 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: a11y，132 分 / 33 评论）。",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 242,
+      "engagementScore": 462,
       "publishedAt": "2026-12-18"
     },
     {
-      "id": "masto-117812735136587542",
+      "id": "masto-117813864352540986",
       "platform": "Mastodon",
-      "title": "Freddie Mercury Summer Vibe — by Herr Nilsson in Stockholm, Sweden 🇸🇪 https:// streetart",
-      "summary": "Freddie Mercury Summer Vibe — by Herr Nilsson in Stockholm, Sweden 🇸🇪 https:// streetartutopia.com/2026/09/15 /12-times-street-art-made-you-smile/ # StreetArt # PublicArt # Mural",
-      "url": "https://mastodon.online/@streetartutopia/117812734491279277",
+      "title": "Good morning.",
+      "summary": "Good morning.",
+      "url": "https://mastodon.social/@flexghost/117813864352540986",
       "topic": "科技与效率泛谈",
-      "engagementScore": 212,
+      "engagementScore": 361,
       "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "masto-117814458606250557",
+      "platform": "Mastodon",
+      "title": "Scene I have seen play out *many times* at this point: Project: Has explicit no-LLM cont",
+      "summary": "Scene I have seen play out *many times* at this point: Project: Has explicit no-LLM contributions policy PR submitter: Hi, I made a PR, but I used an LLM. It has a bunch of commits, take it or leave i",
+      "url": "https://social.coop/@cwebber/117814458129144978",
+      "topic": "大模型与本地开源算力",
+      "engagementScore": 321,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "lob-22yiyc",
+      "platform": "Lobsters",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "summary": "Lobsters 硬核系统社区讨论（标签: compilers, formalmethods，74 分 / 36 评论）。",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 294,
+      "publishedAt": "2026-12-18"
     },
     {
       "id": "hf-2612.25628",
@@ -224,18 +237,8 @@
       "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment a",
       "url": "https://huggingface.co/papers/2612.25628",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 210,
+      "engagementScore": 255,
       "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "lob-irw4qu",
-      "platform": "Lobsters",
-      "title": "Git prepares for its 3.0 release",
-      "summary": "Lobsters 硬核系统社区讨论（标签: vcs，38 分 / 16 评论）。",
-      "url": "https://lwn.net/SubscriberLink/1113183/274435b7696666a2/",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 146,
-      "publishedAt": "2026-12-18"
     },
     {
       "id": "v2-1265894",
@@ -244,27 +247,7 @@
       "summary": "被裁三个多月了，最近拿到一个 Offer，反复纠结了好几天，想听听大家的意见~ **个人情况：** - 30 岁不到，硕士，4 年不到的开发经验。 - 有国内互联网和外企工作经历，上一份年包 35 万左右。 - 经济上暂时没有太大压力，还能支撑几个月。 **目前的 Offer：** - 上海某上市公",
       "url": "https://www.v2ex.com/t/1265894",
       "topic": "科技与效率泛谈",
-      "engagementScore": 86,
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "v2-1265869",
-      "platform": "V2EX",
-      "title": "工作困境，该何去何从(二)",
-      "summary": "坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。 原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，总是很担心会遭到领导和老板的批评和肆意骂人(真的是肆意骂人，国骂那种)。原因当然是某些方面和工作没有做到位",
-      "url": "https://www.v2ex.com/t/1265869",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 72,
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "v2-1265825",
-      "platform": "V2EX",
-      "title": "喜欢刷 X 的兄弟有福了：TweeTok 安卓也正式上架，送 40 个 Pro 买断兑换码，iOS 再给 V 友打折",
-      "summary": "TweeTok 是我做的第三方 X（Twitter）客户端，专门用来刷图片和视频：一屏一条全屏看，或者排成双列瀑布流。 [上一帖](https://www.v2ex.com/t/1254275) 发的时候 iOS 刚上架、安卓还在封闭测试，谢谢进组帮忙凑满 14 天测试的各位。现在两端都在商店正式上",
-      "url": "https://www.v2ex.com/t/1265825",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 62,
+      "engagementScore": 108,
       "publishedAt": "2026-12-19"
     },
     {
@@ -274,7 +257,17 @@
       "summary": "NativeWarden 是一个开源的跨平台 Bitwarden 原生桌面客户端，兼容 Bitwarden 官方服务与自建 Vaultwarden，支持 Passkey 和 SSH Agent。 那么我们是怎么做到既要跨平台，又要真原生的呢？ 答案当然是用每个平台的原生技术栈分别写一遍啦（笑）。 m",
       "url": "https://www.v2ex.com/t/1265858",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 62,
+      "engagementScore": 80,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "v2-1265869",
+      "platform": "V2EX",
+      "title": "工作困境，该何去何从(二)",
+      "summary": "坐标南方十八线小城市，软件行业，有房贷。在完全没有准备很仓促的情况下，我决定还是想走人。 原因很复杂，也很简单：受不了这个环境了。每天上班/下班的休息时间，总是很担心会被群里的领导和老板 at，总是很担心会遭到领导和老板的批评和肆意骂人(真的是肆意骂人，国骂那种)。原因当然是某些方面和工作没有做到位",
+      "url": "https://www.v2ex.com/t/1265869",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 74,
       "publishedAt": "2026-12-19"
     },
     {
@@ -284,7 +277,17 @@
       "summary": "自 2027 年 1 月 18 日 24:00 起，88 完美邮箱产品与服务将正式停止运营。 在 2027 年 1 月 18 日 24:00 前，用户可登录您的邮件或网盘，自行留存邮件、附件、通讯录、网盘文件等数据 官方公告：https://www.88.com/notice/index.html",
       "url": "https://www.v2ex.com/t/1265888",
       "topic": "科技与效率泛谈",
-      "engagementScore": 58,
+      "engagementScore": 70,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "lob-ix3r0y",
+      "platform": "Lobsters",
+      "title": "Now you can change GNOME default terminal",
+      "summary": "Lobsters 硬核系统社区讨论（标签: linux，18 分 / 7 评论）。",
+      "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+      "topic": "软件工程与基础架构",
+      "engagementScore": 68,
       "publishedAt": "2026-12-19"
     },
     {
@@ -294,8 +297,18 @@
       "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge ",
       "url": "https://huggingface.co/papers/2612.28290",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 50,
+      "engagementScore": 60,
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "v2-1265929",
+      "platform": "V2EX",
+      "title": "尊界 V800 S800 等召回",
+      "summary": "今天周末都没人关注尊界 V800 S800 等车全部召回吗 我记得事情刚出的时候还找了检测机构检测说符合国标高于国标",
+      "url": "https://www.v2ex.com/t/1265929",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 60,
+      "publishedAt": "2026-12-19"
     },
     {
       "id": "v2-1265867",
@@ -304,7 +317,7 @@
       "summary": "快去尝鲜,有修改意见也可以留言 https://v2-theme.yuy1n.io/t/liquid-glass",
       "url": "https://www.v2ex.com/t/1265867",
       "topic": "科技与效率泛谈",
-      "engagementScore": 48,
+      "engagementScore": 58,
       "publishedAt": "2026-12-19"
     },
     {
@@ -316,6 +329,16 @@
       "topic": "世界模型与具身智能",
       "engagementScore": 40,
       "publishedAt": "2026-12-17"
+    },
+    {
+      "id": "lob-rzpbu5",
+      "platform": "Lobsters",
+      "title": "Semantic Versioning is Dead",
+      "summary": "Lobsters 硬核系统社区讨论（标签: programming, vcs，7 分 / 8 评论）。",
+      "url": "https://mike.daless.io/posts/2026/12/semantic-versioning-is-dead.html",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 37,
+      "publishedAt": "2026-12-19"
     },
     {
       "id": "hf-2612.22924",
@@ -336,16 +359,6 @@
       "topic": "大模型与本地开源算力",
       "engagementScore": 5,
       "publishedAt": "2026-12-16"
-    },
-    {
-      "id": "hf-2612.23707",
-      "platform": "HuggingFace",
-      "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
-      "summary": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to th",
-      "url": "https://huggingface.co/papers/2612.23707",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 0,
-      "publishedAt": "2026-12-14"
     }
   ],
   "sources": [
@@ -353,36 +366,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 2697,
-      "note": "Rust 合规公开接口并发抓取成功（2697ms）"
+      "latencyMs": 287,
+      "note": "Rust 合规公开接口并发抓取成功（287ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 204,
-      "note": "Rust 合规公开接口并发抓取成功（204ms）"
+      "latencyMs": 301,
+      "note": "Rust 合规公开接口并发抓取成功（301ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 281,
-      "note": "Rust 合规公开接口并发抓取成功（281ms）"
+      "latencyMs": 359,
+      "note": "Rust 合规公开接口并发抓取成功（359ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 147,
-      "note": "Rust 合规公开接口并发抓取成功（147ms）"
+      "latencyMs": 84,
+      "note": "Rust 合规公开接口并发抓取成功（84ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 1701,
-      "note": "Rust 合规公开接口并发抓取成功（1701ms）"
+      "latencyMs": 381,
+      "note": "Rust 合规公开接口并发抓取成功（381ms）"
     }
   ]
 }
