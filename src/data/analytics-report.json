@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:50:15Z",
+  "generatedAt": "2026-12-20T23:57:49Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 14.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 378.3
+    "avgSourceLatencyMs": 316.5
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1153,
-      "reliabilityScore": 98
+      "latencyMs": 238,
+      "reliabilityScore": 100
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 241,
+      "latencyMs": 205,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 910,
+      "latencyMs": 861,
       "reliabilityScore": 98
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 748,
+      "latencyMs": 720,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 17,
+      "latencyMs": 15,
       "reliabilityScore": 95
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 110,
+      "latencyMs": 113,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 18,
+      "latencyMs": 15,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 549,
-      "reliabilityScore": 99
+      "latencyMs": 856,
+      "reliabilityScore": 98
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 18,
+      "latencyMs": 127,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 19,
+      "latencyMs": 15,
       "reliabilityScore": 95
     }
   ],
@@ -171,35 +171,35 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1158.25,
-      "topScore": 2819,
+      "avgEngagement": 1375.25,
+      "topScore": 2899,
       "topTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 469.5,
-      "topScore": 555,
+      "avgEngagement": 738.25,
+      "topScore": 968,
       "topTitle": "today i saw someone say that it's not a settled opinion, among the tech savvy left, whet"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 110.8,
-      "topScore": 266,
+      "avgEngagement": 132.6,
+      "topScore": 327,
       "topTitle": "Adobe Must Die"
     },
     {
       "platform": "HuggingFace",
       "postCount": 5,
-      "avgEngagement": 83.0,
-      "topScore": 265,
+      "avgEngagement": 85.0,
+      "topScore": 270,
       "topTitle": "FEAL: The First Exam for Agentic Laboratories"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 63.67,
+      "avgEngagement": 64.0,
       "topScore": 124,
       "topTitle": "Anthropic 一出事，站里都静悄悄？"
     }

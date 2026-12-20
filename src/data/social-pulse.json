@@ -1,6 +1,6 @@
 {
-  "runId": "social-20261220T205014Z",
-  "generatedAt": "2026-12-20T20:50:14Z",
+  "runId": "social-20261220T235748Z",
+  "generatedAt": "2026-12-20T23:57:48Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -36,9 +36,9 @@
       "sharePct": 7,
       "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
       "keywords": [
-        "Gemini",
-        "Ultra",
-        "Google",
+        "got",
+        "live",
+        "feed",
         "Playing",
         "Long"
       ]
@@ -71,60 +71,40 @@
       "id": "hn-50968353",
       "platform": "Hacker News",
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "summary": "HN 首页热议（1769 赞 / 525 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1817 赞 / 541 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2819,
+      "engagementScore": 2899,
       "publishedAt": "2026-12-19"
     },
     {
       "id": "hn-50976255",
       "platform": "Hacker News",
       "title": "Block Anthropic traffic from your websites",
-      "summary": "HN 首页热议（1253 赞 / 531 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1354 赞 / 575 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://github.com/LEXUGE/robotic",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2315,
+      "engagementScore": 2504,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "hn-50977627",
+      "platform": "Hacker News",
+      "title": "Ask HN: What are your predictions for 2027?",
+      "summary": "HN 首页热议（328 赞 / 775 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 1878,
       "publishedAt": "2026-12-20"
     },
     {
       "id": "hn-50975635",
       "platform": "Hacker News",
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
-      "summary": "HN 首页热议（550 赞 / 289 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（641 赞 / 325 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1128,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "hn-50972208",
-      "platform": "Hacker News",
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "summary": "HN 首页热议（366 赞 / 274 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 914,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "hn-50974454",
-      "platform": "Hacker News",
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "summary": "HN 首页热议（479 赞 / 117 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 713,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "hn-50975131",
-      "platform": "Hacker News",
-      "title": "Show HN: A web browser for going down rabbit holes",
-      "summary": "HN 首页热议（366 赞 / 164 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://news.ycombinator.com/item?id=50975131",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 694,
+      "engagementScore": 1291,
       "publishedAt": "2026-12-20"
     },
     {
@@ -134,7 +114,17 @@
       "summary": "today i saw someone say that it's not a settled opinion, among the tech savvy left, whether AI is a net negative. in my opinion if you're unable to reject the social DDOS machine that is corroding the",
       "url": "https://mastodon.gamedev.place/@eniko/117820201799180698",
       "topic": "科技与效率泛谈",
-      "engagementScore": 555,
+      "engagementScore": 968,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "masto-117820732298700994",
+      "platform": "Mastodon",
+      "title": "This is a super long shot, but if anyone can help, it's Mastodon In 1966, something call",
+      "summary": "This is a super long shot, but if anyone can help, it's Mastodon In 1966, something called the Aqueduct Totalisator was installed at Aqueduct Racetrack to replace the older electro-mechanical machines",
+      "url": "https://mas.to/@kims/117820732199624922",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 884,
       "publishedAt": "2026-12-20"
     },
     {
@@ -144,47 +134,57 @@
       "summary": "Ahoyyy",
       "url": "https://mastodon.social/@warandpeas/117820218849899662",
       "topic": "科技与效率泛谈",
-      "engagementScore": 515,
+      "engagementScore": 856,
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "masto-117819833438350005",
-      "platform": "Mastodon",
-      "title": "RE: https:// mastodon.social/@elementary/11 7378639166773251",
-      "summary": "RE: https:// mastodon.social/@elementary/11 7378639166773251",
-      "url": "https://mastodon.social/@elementary/117819833438350005",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 466,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "hn-50945257",
+      "id": "hn-50974454",
       "platform": "Hacker News",
-      "title": "We Still Need to Memorise",
-      "summary": "HN 首页热议（259 赞 / 97 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": "HN 首页热议（529 赞 / 136 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
       "topic": "科技与效率泛谈",
-      "engagementScore": 453,
-      "publishedAt": "2026-12-18"
+      "engagementScore": 801,
+      "publishedAt": "2026-12-20"
     },
     {
-      "id": "masto-117819989096695856",
-      "platform": "Mastodon",
-      "title": "Latest comic: The AI Art Student # cartoon # comic # technology # internet # economy # a",
-      "summary": "Latest comic: The AI Art Student # cartoon # comic # technology # internet # economy # artists",
-      "url": "https://mastodon.social/@jensorensen/117819989096695856",
+      "id": "hn-50975131",
+      "platform": "Hacker News",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "summary": "HN 首页热议（394 赞 / 177 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://news.ycombinator.com/item?id=50975131",
       "topic": "科技与效率泛谈",
-      "engagementScore": 342,
+      "engagementScore": 748,
       "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "hn-50980867",
+      "platform": "Hacker News",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "summary": "HN 首页热议（312 赞 / 95 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "topic": "大模型与本地开源算力",
+      "engagementScore": 502,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "hn-50952276",
+      "platform": "Hacker News",
+      "title": "Mistral 5 Architecture Notes",
+      "summary": "HN 首页热议（299 赞 / 40 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 379,
+      "publishedAt": "2026-12-18"
     },
     {
       "id": "lob-r0swnt",
       "platform": "Lobsters",
       "title": "Adobe Must Die",
-      "summary": "Lobsters 硬核系统社区讨论（标签: finance, law, video，78 分 / 16 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: finance, law, video，93 分 / 24 评论）。",
       "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
       "topic": "科技与效率泛谈",
-      "engagementScore": 266,
+      "engagementScore": 327,
       "publishedAt": "2026-12-19"
     },
     {
@@ -194,27 +194,27 @@
       "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment a",
       "url": "https://huggingface.co/papers/2612.25628",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 265,
+      "engagementScore": 270,
       "publishedAt": "2026-12-14"
     },
     {
-      "id": "hn-50952276",
-      "platform": "Hacker News",
-      "title": "Mistral 5 Architecture Notes",
-      "summary": "HN 首页热议（198 赞 / 16 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "id": "masto-117820922599624180",
+      "platform": "Mastodon",
+      "title": "# meme # humour",
+      "summary": "# meme # humour",
+      "url": "https://mastodon.social/@cmconseils/117820922599624180",
       "topic": "科技与效率泛谈",
-      "engagementScore": 230,
-      "publishedAt": "2026-12-18"
+      "engagementScore": 245,
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "lob-ehd2d8",
       "platform": "Lobsters",
       "title": "The idea was so cool, I just had to try it",
-      "summary": "Lobsters 硬核系统社区讨论（标签: design, historical，40 分 / 2 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: design, historical，51 分 / 4 评论）。",
       "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 124,
+      "engagementScore": 161,
       "publishedAt": "2026-12-20"
     },
     {
@@ -228,6 +228,16 @@
       "publishedAt": "2026-12-20"
     },
     {
+      "id": "lob-bqr7fk",
+      "platform": "Lobsters",
+      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "summary": "Lobsters 硬核系统社区讨论（标签: security，33 分 / 2 评论）。",
+      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
+      "topic": "隐私、安全与合规治理",
+      "engagementScore": 103,
+      "publishedAt": "2026-12-20"
+    },
+    {
       "id": "v2-1266006",
       "platform": "V2EX",
       "title": "现在还有人使用 vim 吗？",
@@ -238,33 +248,13 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "lob-bqr7fk",
-      "platform": "Lobsters",
-      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
-      "summary": "Lobsters 硬核系统社区讨论（标签: security，24 分 / 2 评论）。",
-      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
-      "topic": "隐私、安全与合规治理",
-      "engagementScore": 76,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "lob-scp6wz",
-      "platform": "Lobsters",
-      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
-      "summary": "Lobsters 硬核系统社区讨论（标签: ruby，19 分 / 7 评论）。",
-      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 71,
-      "publishedAt": "2026-12-19"
-    },
-    {
       "id": "hf-2612.28290",
       "platform": "HuggingFace",
       "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
       "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge ",
       "url": "https://huggingface.co/papers/2612.28290",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 65,
+      "engagementScore": 70,
       "publishedAt": "2026-12-17"
     },
     {
@@ -288,6 +278,16 @@
       "publishedAt": "2026-12-17"
     },
     {
+      "id": "lob-ahbqfs",
+      "platform": "Lobsters",
+      "title": "We have protobuf at home",
+      "summary": "Lobsters 硬核系统社区讨论（标签: c, programming，13 分 / 2 评论）。",
+      "url": "https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 43,
+      "publishedAt": "2026-12-20"
+    },
+    {
       "id": "v2-1266051",
       "platform": "V2EX",
       "title": "招商业务换私人号码一直骚扰",
@@ -308,23 +308,23 @@
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "v2-1266032",
+      "id": "v2-1266033",
       "platform": "V2EX",
-      "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
-      "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。 仓库地址：https://github.com/wspl/hollow 协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。 ### 背景 手上持有的 ",
-      "url": "https://www.v2ex.com/t/1266032",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 36,
+      "title": "自己做了个浏览器里能联机的搜打撤，想请 V 友帮忙试两局",
+      "summary": "最近做了个叫《奇袭阿克》的小游戏，俯视角，进地图翻箱子、打机甲，捡到好东西得坐电梯撤出来才算带回家。 画面用 Three.js 做的，联机走 WebSocket。电脑上用键鼠，手机上全靠两根大拇指。之前基本都是群里的朋友在玩，想找几位没接触过这游戏的 V 友试试。 https://111.231.2",
+      "url": "https://www.v2ex.com/t/1266033",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 38,
       "publishedAt": "2026-12-20"
     },
     {
       "id": "lob-prxzq7",
       "platform": "Lobsters",
       "title": "A 17 year old macOS bug",
-      "summary": "Lobsters 硬核系统社区讨论（标签: c, osdev，5 分 / 1 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: c, osdev，9 分 / 1 评论）。",
       "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
       "topic": "科技与效率泛谈",
-      "engagementScore": 17,
+      "engagementScore": 29,
       "publishedAt": "2026-12-20"
     },
     {
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 464,
-      "note": "Rust 合规公开接口并发抓取成功（464ms）"
+      "latencyMs": 329,
+      "note": "Rust 合规公开接口并发抓取成功（329ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 200,
-      "note": "Rust 合规公开接口并发抓取成功（200ms）"
+      "latencyMs": 151,
+      "note": "Rust 合规公开接口并发抓取成功（151ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 219,
-      "note": "Rust 合规公开接口并发抓取成功（219ms）"
+      "latencyMs": 329,
+      "note": "Rust 合规公开接口并发抓取成功（329ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 169,
-      "note": "Rust 合规公开接口并发抓取成功（169ms）"
+      "latencyMs": 190,
+      "note": "Rust 合规公开接口并发抓取成功（190ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 544,
-      "note": "Rust 合规公开接口并发抓取成功（544ms）"
+      "latencyMs": 881,
+      "note": "Rust 合规公开接口并发抓取成功（881ms）"
     }
   ]
 }
