@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:52:23Z",
+  "generatedAt": "2026-12-20T20:50:15Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 14.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 228.7
+    "avgSourceLatencyMs": 378.3
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 212,
-      "reliabilityScore": 100
+      "latencyMs": 1153,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 219,
+      "latencyMs": 241,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 186,
-      "reliabilityScore": 100
+      "latencyMs": 910,
+      "reliabilityScore": 98
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 645,
+      "latencyMs": 748,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 8,
+      "latencyMs": 17,
       "reliabilityScore": 95
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 107,
+      "latencyMs": 110,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 9,
+      "latencyMs": 18,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 882,
-      "reliabilityScore": 98
+      "latencyMs": 549,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 10,
+      "latencyMs": 18,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 9,
+      "latencyMs": 19,
       "reliabilityScore": 95
     }
   ],
@@ -171,36 +171,36 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1745.75,
-      "topScore": 4589,
-      "topTitle": "Anthropic is becoming one of the greatest threats to scientific freedom"
+      "avgEngagement": 1158.25,
+      "topScore": 2819,
+      "topTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 940.75,
-      "topScore": 2426,
-      "topTitle": "\"AI could do that in 2 mins\" by Welsh illustrator Fiona Mary # DigitalArt # AI # WomensA"
-    },
-    {
-      "platform": "HuggingFace",
-      "postCount": 5,
-      "avgEngagement": 78.0,
-      "topScore": 260,
-      "topTitle": "FEAL: The First Exam for Agentic Laboratories"
+      "avgEngagement": 469.5,
+      "topScore": 555,
+      "topTitle": "today i saw someone say that it's not a settled opinion, among the tech savvy left, whet"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 120.8,
-      "topScore": 216,
+      "avgEngagement": 110.8,
+      "topScore": 266,
       "topTitle": "Adobe Must Die"
+    },
+    {
+      "platform": "HuggingFace",
+      "postCount": 5,
+      "avgEngagement": 83.0,
+      "topScore": 265,
+      "topTitle": "FEAL: The First Exam for Agentic Laboratories"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 62.67,
-      "topScore": 120,
+      "avgEngagement": 63.67,
+      "topScore": 124,
       "topTitle": "Anthropic 一出事，站里都静悄悄？"
     }
   ],
