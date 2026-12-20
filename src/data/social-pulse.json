@@ -1,13 +1,13 @@
 {
-  "runId": "social-20261220T132025Z",
-  "generatedAt": "2026-12-20T13:20:25Z",
+  "runId": "social-20261220T175222Z",
+  "generatedAt": "2026-12-20T17:52:22Z",
   "mode": "auto-social",
-  "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 61%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
+  "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 68%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
     {
       "topic": "科技与效率泛谈",
-      "count": 17,
-      "sharePct": 61,
+      "count": 19,
+      "sharePct": 68,
       "takeaway": "围绕日常开发效率、工具体验与职场/行业观察的自由讨论。",
       "keywords": [
         "Anthropic",
@@ -19,15 +19,15 @@
     },
     {
       "topic": "AI Agent 与编程自治",
-      "count": 6,
-      "sharePct": 21,
+      "count": 5,
+      "sharePct": 18,
       "takeaway": "开发者正在激烈讨论 AI 辅助编程（Vibe Coding）的团队代码可维护性、AI PR 治理与自治 Agent 沙盒。",
       "keywords": [
-        "MIT",
-        "CLAUDE",
-        "License",
         "Don",
-        "pay"
+        "pay",
+        "Claude",
+        "FEAL",
+        "First"
       ]
     },
     {
@@ -36,11 +36,11 @@
       "sharePct": 7,
       "takeaway": "社区集中讨论开放权重保护法案、PyTorch 免引擎适配加速推理、长上下文与端侧落地。",
       "keywords": [
+        "Gemini",
+        "Ultra",
+        "Google",
         "Playing",
-        "Long",
-        "Game",
-        "BSM",
-        "Atlas"
+        "Long"
       ]
     },
     {
@@ -55,25 +55,14 @@
       ]
     },
     {
-      "topic": "软件工程与基础架构",
-      "count": 1,
-      "sharePct": 4,
-      "takeaway": "一线工程师持续关注 Rust 高性能系统、SQLite(WAL) 轻量架构与工具链演进。",
-      "keywords": [
-        "1Password",
-        "stop",
-        "using"
-      ]
-    },
-    {
       "topic": "隐私、安全与合规治理",
       "count": 1,
       "sharePct": 4,
       "takeaway": "零日漏洞披露机制、后量子/基础密码学性能、供应链锁版本与开源许可证审计持续成为高热焦点。",
       "keywords": [
-        "IMHO",
-        "there",
-        "HUGE"
+        "Analog",
+        "new",
+        "cybersecurity"
       ]
     }
   ],
@@ -82,120 +71,110 @@
       "id": "hn-50965083",
       "platform": "Hacker News",
       "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "summary": "HN 首页热议（2570 赞 / 869 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（2779 赞 / 905 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://twitter.com/mark_k/status/2134189805395120497",
       "topic": "科技与效率泛谈",
-      "engagementScore": 4308,
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "hn-50966598",
-      "platform": "Hacker News",
-      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
-      "summary": "HN 首页热议（1979 赞 / 460 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://github.com/the-shop/mitnc",
-      "topic": "AI Agent 与编程自治",
-      "engagementScore": 2899,
+      "engagementScore": 4589,
       "publishedAt": "2026-12-19"
     },
     {
       "id": "hn-50968353",
       "platform": "Hacker News",
       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "summary": "HN 首页热议（1574 赞 / 480 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1727 赞 / 513 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=50968353",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2534,
+      "engagementScore": 2753,
       "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "masto-117818747861654583",
+      "platform": "Mastodon",
+      "title": "\"AI could do that in 2 mins\" by Welsh illustrator Fiona Mary # DigitalArt # AI # WomensA",
+      "summary": "\"AI could do that in 2 mins\" by Welsh illustrator Fiona Mary # DigitalArt # AI # WomensArt # art",
+      "url": "https://tech.lgbt/@Natasha_Jay/117818746923734615",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 2426,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "hn-50976255",
+      "platform": "Hacker News",
+      "title": "Block Anthropic traffic from your websites",
+      "summary": "HN 首页热议（1029 赞 / 425 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://github.com/LEXUGE/robotic",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 1879,
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "hn-50971112",
       "platform": "Hacker News",
       "title": "Don't pay Claude API rates",
-      "summary": "HN 首页热议（833 赞 / 387 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（932 赞 / 416 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 1607,
+      "engagementScore": 1764,
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "hn-50965782",
+      "id": "hn-50975635",
       "platform": "Hacker News",
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "summary": "HN 首页热议（398 赞 / 366 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "topic": "软件工程与基础架构",
-      "engagementScore": 1130,
-      "publishedAt": "2026-12-19"
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "summary": "HN 首页热议（421 赞 / 236 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 893,
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "hn-50961166",
       "platform": "Hacker News",
       "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
-      "summary": "HN 首页热议（369 赞 / 197 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（411 赞 / 221 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
       "topic": "科技与效率泛谈",
-      "engagementScore": 763,
+      "engagementScore": 853,
       "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "hn-50974454",
+      "platform": "Hacker News",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "summary": "HN 首页热议（418 赞 / 110 条评论），聚焦一线工程与 AI 实战。",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 638,
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "hn-50965110",
       "platform": "Hacker News",
       "title": "What code looks like when you're blind",
-      "summary": "HN 首页热议（412 赞 / 48 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（475 赞 / 61 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://quin.fyi/posts/what-code-looks-like.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 508,
+      "engagementScore": 597,
       "publishedAt": "2026-12-19"
     },
     {
-      "id": "hn-50972693",
-      "platform": "Hacker News",
-      "title": "Claudnt: A chatbot that refuses every request",
-      "summary": "HN 首页热议（349 赞 / 64 条评论），聚焦一线工程与 AI 实战。",
-      "url": "https://www.daniellitt.com/research-preview/",
+      "id": "masto-117819086259419975",
+      "platform": "Mastodon",
+      "title": "Silly writing mistake: I've been saying \"middle Earth orbit\" instead of \"medium Earth or",
+      "summary": "Silly writing mistake: I've been saying \"middle Earth orbit\" instead of \"medium Earth orbit\" as it's properly named. Oops. Sorry, Hobbits. No satellites for you.",
+      "url": "https://mastodon.social/@sundogplanets/117819086259419975",
       "topic": "科技与效率泛谈",
-      "engagementScore": 477,
+      "engagementScore": 584,
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "masto-117818320334002854",
+      "id": "masto-117819114701390012",
       "platform": "Mastodon",
-      "title": "IMHO there's a HUGE unaddressed issue when discussing the problematic aspects of AI syst",
-      "summary": "IMHO there's a HUGE unaddressed issue when discussing the problematic aspects of AI systems. What I find disturbing is the lack of consent & mass scale violations of # privacy . You could be anti-AI f",
-      "url": "https://mastodon.social/@_elena/117818320334002854",
+      "title": "Analog is the new cybersecurity. Let this sink in. # itsecurity # cybersecurity # kodak ",
+      "summary": "Analog is the new cybersecurity. Let this sink in. # itsecurity # cybersecurity # kodak # microfilm",
+      "url": "https://infosec.exchange/@littlealex/117819114563835943",
       "topic": "隐私、安全与合规治理",
-      "engagementScore": 469,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "masto-117818068280653858",
-      "platform": "Mastodon",
-      "title": "🚨ONLY 13 DAYS LEFT → GOOGLE IS KILLING ANDROID FREEDOM 🚨 Take action & sign the petition",
-      "summary": "🚨ONLY 13 DAYS LEFT → GOOGLE IS KILLING ANDROID FREEDOM 🚨 Take action & sign the petition: https://www. change.org/p/keep-android-open -stop-google-from-limiting-apk-file-usage # Google MUST NOT decide",
-      "url": "https://mastodon.social/@Tutanota/117818068280653858",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 409,
-      "publishedAt": "2026-12-20"
-    },
-    {
-      "id": "lob-22yiyc",
-      "platform": "Lobsters",
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "summary": "Lobsters 硬核系统社区讨论（标签: compilers, formalmethods，99 分 / 39 评论）。",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 375,
-      "publishedAt": "2026-12-18"
-    },
-    {
-      "id": "masto-117818302720470500",
-      "platform": "Mastodon",
-      "title": "The old world is dying, and the new world struggles to be born: now is the time of deepl",
-      "summary": "The old world is dying, and the new world struggles to be born: now is the time of deeply weird freaks forcing terrible, broken technology down everybody's throats",
-      "url": "https://mastodon.me.uk/@pikesley/117818302161042341",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 265,
+      "engagementScore": 509,
       "publishedAt": "2026-12-20"
     },
     {
@@ -209,23 +188,33 @@
       "publishedAt": "2026-12-14"
     },
     {
-      "id": "lob-pxroda",
-      "platform": "Lobsters",
-      "title": "Are we over Electron yet?",
-      "summary": "Lobsters 硬核系统社区讨论（标签: javascript, web，39 分 / 36 评论）。",
-      "url": "https://areweoverelectronyet.com",
+      "id": "masto-117819387221900049",
+      "platform": "Mastodon",
+      "title": "A friendly reminder that books won't get your data breached.",
+      "summary": "A friendly reminder that books won't get your data breached.",
+      "url": "https://mastodon.social/@r_alb/117819387221900049",
       "topic": "科技与效率泛谈",
-      "engagementScore": 189,
-      "publishedAt": "2026-12-19"
+      "engagementScore": 244,
+      "publishedAt": "2026-12-20"
     },
     {
       "id": "lob-r0swnt",
       "platform": "Lobsters",
       "title": "Adobe Must Die",
-      "summary": "Lobsters 硬核系统社区讨论（标签: finance, law, video，42 分 / 8 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: finance, law, video，64 分 / 12 评论）。",
       "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
       "topic": "科技与效率泛谈",
-      "engagementScore": 142,
+      "engagementScore": 216,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "lob-pxroda",
+      "platform": "Lobsters",
+      "title": "Are we over Electron yet?",
+      "summary": "Lobsters 硬核系统社区讨论（标签: javascript, web，42 分 / 40 评论）。",
+      "url": "https://areweoverelectronyet.com",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 206,
       "publishedAt": "2026-12-19"
     },
     {
@@ -235,17 +224,17 @@
       "summary": "## 起因： https://x.com/Sam_McCandlish/status/2134118897267728668 https://www.anthropic.com/news/expanding-safeguards-ai-research Anthropic 联合创始人兼首席架构师 S",
       "url": "https://www.v2ex.com/t/1266041",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 114,
+      "engagementScore": 120,
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "masto-117818617906125858",
-      "platform": "Mastodon",
-      "title": "Advent Calendar - Door 20 & Silent Sunday. 🧶 Speedpainting 20122026 🧶 - cats supermoon -",
-      "summary": "Advent Calendar - Door 20 & Silent Sunday. 🧶 Speedpainting 20122026 🧶 - cats supermoon - Supermoon worldwide Dec. 22–24, 2026 :blobcatcoffee: # art # mastoart # noai # fediart # fantasy # cats # yarn ",
-      "url": "https://mastodon.social/@sylvia_ritter/117818617906125858",
+      "id": "lob-ehd2d8",
+      "platform": "Lobsters",
+      "title": "The idea was so cool, I just had to try it",
+      "summary": "Lobsters 硬核系统社区讨论（标签: design, historical，28 分 / 2 评论）。",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 77,
+      "engagementScore": 88,
       "publishedAt": "2026-12-20"
     },
     {
@@ -255,7 +244,27 @@
       "summary": "我是一般的编辑器基本不用了，vim 还在用，但用的也不多了。 不过现在用的插件基本都是 ai 写的，实现了插件自由😂",
       "url": "https://www.v2ex.com/t/1266006",
       "topic": "科技与效率泛谈",
-      "engagementScore": 64,
+      "engagementScore": 78,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "lob-scp6wz",
+      "platform": "Lobsters",
+      "title": "Ruby 4.1 Is the Most Memory Efficient Version of Ruby",
+      "summary": "Lobsters 硬核系统社区讨论（标签: ruby，17 分 / 7 评论）。",
+      "url": "https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 65,
+      "publishedAt": "2026-12-19"
+    },
+    {
+      "id": "v2-1265999",
+      "platform": "V2EX",
+      "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
+      "summary": "V2EX「职场话题」节点热门讨论（31 条回复）。",
+      "url": "https://www.v2ex.com/t/1265999",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 62,
       "publishedAt": "2026-12-20"
     },
     {
@@ -269,43 +278,23 @@
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "v2-1265999",
-      "platform": "V2EX",
-      "title": "各位作为一名 90 年程序员，在当前经济下行情况，应当如何自处和怎么找备选求财之路？",
-      "summary": "V2EX「职场话题」节点热门讨论（30 条回复）。",
-      "url": "https://www.v2ex.com/t/1265999",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 60,
-      "publishedAt": "2026-12-20"
-    },
-    {
       "id": "hf-2612.29393",
       "platform": "HuggingFace",
       "title": "Benchmarking Embodied Fluid Intelligence",
       "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive",
       "url": "https://huggingface.co/papers/2612.29393",
       "topic": "世界模型与具身智能",
-      "engagementScore": 45,
+      "engagementScore": 50,
       "publishedAt": "2026-12-17"
     },
     {
-      "id": "lob-4ipnyn",
-      "platform": "Lobsters",
-      "title": "Is this a pigeon? (×300)",
-      "summary": "Lobsters 硬核系统社区讨论（标签: ai, mobile，14 分 / 1 评论）。",
-      "url": "https://johnlian.net/posts/wingdex/",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 44,
-      "publishedAt": "2026-12-19"
-    },
-    {
-      "id": "v2-1265981",
+      "id": "v2-1266051",
       "platform": "V2EX",
-      "title": "大陆的网络能流畅的看 Apple TV 影片吗？",
-      "summary": "之前一直听说 Apple TV 的流媒体影片可以直连不用挂梯子就能看，今天开通了港区的服务，发现用直连看影片非常卡，而且清晰度也是非常低，基本上就是看不了，加上梯子后就很清晰流畅了。请问下国内网络直连有可能流畅观看吗？需要哪些设置",
-      "url": "https://www.v2ex.com/t/1265981",
+      "title": "招商业务换私人号码一直骚扰",
+      "summary": "去年还是前面，招商银行有个男业务用 95 开头号码打过来推销理财，我没耐心听，直接跟他说我不需要，不要再打过来了，他好像听不懂，一直介绍，我直接挂断。这个业务好像有报复心理，隔了 1 个多钟，用私人号码打来，还叫我姐，很轻浮，好像我跟他很熟，我警告他不要用私人号码打来骚扰我，我知道他是刚刚那个业务，",
+      "url": "https://www.v2ex.com/t/1266051",
       "topic": "科技与效率泛谈",
-      "engagementScore": 44,
+      "engagementScore": 40,
       "publishedAt": "2026-12-20"
     },
     {
@@ -315,17 +304,27 @@
       "summary": "知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂 ![codex 截图](https://pbs.twimg.com/media/HZ-FEE_bAAA7dmd?format=jpg&name=large)",
       "url": "https://www.v2ex.com/t/1266069",
       "topic": "AI Agent 与编程自治",
+      "engagementScore": 40,
+      "publishedAt": "2026-12-20"
+    },
+    {
+      "id": "v2-1266032",
+      "platform": "V2EX",
+      "title": "为了充分利用 Gemini Ultra 订阅，做了个工具利用 Google Drive 给电脑扩容 30T 的磁盘空间，性能极其强悍",
+      "summary": "分享一下最近用 Go 写的一个开源工具 **Hollow**。 仓库地址：https://github.com/wspl/hollow 协议采用 MIT + NO CLAUDE License (MITNC-1.0)，支持 macOS / Linux / Windows。 ### 背景 手上持有的 ",
+      "url": "https://www.v2ex.com/t/1266032",
+      "topic": "大模型与本地开源算力",
       "engagementScore": 36,
       "publishedAt": "2026-12-20"
     },
     {
-      "id": "v2-1265974",
-      "platform": "V2EX",
-      "title": "Mac book 硬盘盒有啥推荐买的吗？",
-      "summary": "mac mini 24 + 256，系统装在外置硬盘了。 之前买了绿联的硬盘盒，用了两年出现异常，老师系统 IO 卡死，触发 watchdog 重启。返厂修了一次用了段时间还是出现了同样的问题。特来求推荐或者有没有啥解决办法。硬盘坏道检测没问题 想问下佬们有啥推荐的硬盘盒吗？",
-      "url": "https://www.v2ex.com/t/1265974",
+      "id": "lob-bqr7fk",
+      "platform": "Lobsters",
+      "title": "Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19",
+      "summary": "Lobsters 硬核系统社区讨论（标签: compilers，9 分 / 1 评论）。",
+      "url": "https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593",
       "topic": "科技与效率泛谈",
-      "engagementScore": 34,
+      "engagementScore": 29,
       "publishedAt": "2026-12-20"
     },
     {
@@ -347,16 +346,6 @@
       "topic": "大模型与本地开源算力",
       "engagementScore": 5,
       "publishedAt": "2026-12-14"
-    },
-    {
-      "id": "hf-2612.27739",
-      "platform": "HuggingFace",
-      "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
-      "summary": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry record",
-      "url": "https://huggingface.co/papers/2612.27739",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 5,
-      "publishedAt": "2026-12-16"
     }
   ],
   "sources": [
@@ -364,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 672,
-      "note": "Rust 合规公开接口并发抓取成功（672ms）"
+      "latencyMs": 258,
+      "note": "Rust 合规公开接口并发抓取成功（258ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 120,
-      "note": "Rust 合规公开接口并发抓取成功（120ms）"
+      "latencyMs": 206,
+      "note": "Rust 合规公开接口并发抓取成功（206ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 109,
-      "note": "Rust 合规公开接口并发抓取成功（109ms）"
+      "latencyMs": 178,
+      "note": "Rust 合规公开接口并发抓取成功（178ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 170,
-      "note": "Rust 合规公开接口并发抓取成功（170ms）"
+      "latencyMs": 156,
+      "note": "Rust 合规公开接口并发抓取成功（156ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 1829,
-      "note": "Rust 合规公开接口并发抓取成功（1829ms）"
+      "latencyMs": 587,
+      "note": "Rust 合规公开接口并发抓取成功（587ms）"
     }
   ]
 }
