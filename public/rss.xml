@@ -4,78 +4,12 @@
     <title>AI科级星 (AIKJX.com) · Rust 高性能全域情报网</title>
     <link>https://aikjx.com</link>
     <description>每 10 分钟企业级自动搜集、SimHash 去重与可审计情报雷达</description>
-    <lastBuildDate>Sun, 20 Dec 2026 07:15:08 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 13:20:27 +0000</lastBuildDate>
     <item>
-      <title>[Physics World] Festive physics: from the world&amp;#8217;s smallest Christmas tree to ultraviolet deer</title>
-      <link>https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/</link>
-      <guid isPermaLink="false">auto-751271def8a89512</guid>
-      <description>The latest research and stories about the holiday season The post Festive physics: from the world&amp;#8217;s smallest Christmas tree to ultraviolet deer appeared first on Physics World .</description>
-    </item>
-    <item>
-      <title>[Physics World] Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions?</title>
-      <link>https://physicsworld.com/a/quiz-of-the-week-what-could-confirm-the-creation-of-a-quark-gluon-plasma-in-light-nuclei-collisions/</link>
-      <guid isPermaLink="false">auto-21e083d8f9ca5e53</guid>
-      <description>Have you been keeping up to date with physics news? Try our short quiz to find out The post Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions? appeared first on Physics World .</description>
-    </item>
-    <item>
-      <title>[arXiv Hardware] Yield-Aware I/O Planning for Hybrid-Bonded Chiplets</title>
-      <link>https://arxiv.org/abs/2612.27558</link>
-      <guid isPermaLink="false">auto-a288facd3ea4c33c</guid>
-      <description>arXiv:2612.27558v1 Announce Type: new Abstract: As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bondin</description>
-    </item>
-    <item>
-      <title>[arXiv Hardware] Gx: Prefix-Coded Floating-Point Words with a Fitted Per-Tensor Precision Allocation</title>
-      <link>https://arxiv.org/abs/2612.27294</link>
-      <guid isPermaLink="false">auto-70df84a0bd1738e6</guid>
-      <description>arXiv:2612.27294v1 Announce Type: new Abstract: We describe Gx, a family of fixed-width number formats in which a canonical prefix code over the binades of a tensor sets how many mantissa bits each binade gets. A $W$-bit G word is a sign bi</description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] Online Predictive Coding for Adaptive Shape Control of Soft Robots</title>
-      <link>https://arxiv.org/abs/2612.27250</link>
-      <guid isPermaLink="false">auto-e1595d335134cd9c</guid>
-      <description>arXiv:2612.27250v1 Announce Type: new Abstract: Soft robots are well suited to tasks requiring adaptability and safe interaction, but their compliance introduces nonlinear effects that make modeling difficult. Therefore, they are typically </description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] Offline Abstract World Model for Autonomous Racing from LiDAR</title>
-      <link>https://arxiv.org/abs/2612.27239</link>
-      <guid isPermaLink="false">auto-e01e621e9cd4b951</guid>
-      <description>arXiv:2612.27239v1 Announce Type: new Abstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which ca</description>
-    </item>
-    <item>
-      <title>[arXiv Physics] Gauge theory of gravity from the principal bundle viewpoint</title>
-      <link>https://arxiv.org/abs/2612.11819</link>
-      <guid isPermaLink="false">auto-a9773165defd87d5</guid>
-      <description>arXiv:2612.11819v2 Announce Type: replace Abstract: The gauge structure of metric teleparallel gravity was recently analysed in Trautman's framework [JHEP 05 (2026) 182]. Contrary to an inference of that analysis, a frame field can be obtai</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Spectral Graph Uncertainty Principles via the Graph Fractional Fourier Transform</title>
-      <link>https://arxiv.org/abs/2607.06574</link>
-      <guid isPermaLink="false">auto-80cf49080e7b2ded</guid>
-      <description>arXiv:2607.06574v2 Announce Type: replace Abstract: This paper develops a graph fractional uncertainty principle in the graph fractional Fourier transform (GFRFT) domain. We introduce localization operators in the vertex domain and the grap</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] Reliable Activation Steering under Sampling</title>
-      <link>https://arxiv.org/abs/2612.27282</link>
-      <guid isPermaLink="false">auto-e684b0248a7704b2</guid>
-      <description>arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typicall</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation</title>
-      <link>https://arxiv.org/abs/2612.27260</link>
-      <guid isPermaLink="false">auto-39ebab7ae226d6cd</guid>
-      <description>arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screen</description>
-    </item>
-    <item>
-      <title>[vllm-project/vllm] v0.36.0rc1</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
-      <guid isPermaLink="false">auto-3837b0a4114c7d09</guid>
-      <description>&lt;p&gt;[CI/Build] Backport CUDA release runtime locks and torch backend sele…&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>[Physics World] Transforming QA data into clinical intelligence: introducing the Simon analytics platform</title>
-      <link>https://physicsworld.com/a/transforming-qa-data-into-clinical-intelligence-introducing-the-simon-analytics-platform/</link>
-      <guid isPermaLink="false">auto-6a5e50b18ebb6a72</guid>
-      <description>New insights and analytics platform from Sun Nuclear unifies radiotherapy QA data across every linac, every site and every point in time The post Transforming QA data into clinical intelligence: introducing the Simon analytics platform appe</description>
+      <title>[leanprover/lean4] v4.38.0-rc2</title>
+      <link>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2</link>
+      <guid isPermaLink="false">auto-3c0167c547af29ff</guid>
+      <description>&lt;p&gt;[Backport releases/v4.38.0] perf: run &lt;code&gt;ControlInfo&lt;/code&gt; handlers in the c…&lt;/p&gt;</description>
     </item>
     <item>
       <title>[Physics World] New form of radioactive decay may have been hiding in plain sight</title>
@@ -84,94 +18,76 @@
       <description>Proposed alpha-beta decay would combine two familiar mechanisms into a single quantum process The post New form of radioactive decay may have been hiding in plain sight appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[leanprover/lean4] v4.38.0-rc2</title>
-      <link>https://github.com/leanprover/lean4/releases/tag/v4.38.0-rc2</link>
-      <guid isPermaLink="false">auto-3c0167c547af29ff</guid>
-      <description>&lt;p&gt;[Backport releases/v4.38.0] perf: run &lt;code&gt;ControlInfo&lt;/code&gt; handlers in the c…&lt;/p&gt;</description>
+      <title>[Physics World] Transforming QA data into clinical intelligence: introducing the Simon analytics platform</title>
+      <link>https://physicsworld.com/a/transforming-qa-data-into-clinical-intelligence-introducing-the-simon-analytics-platform/</link>
+      <guid isPermaLink="false">auto-6a5e50b18ebb6a72</guid>
+      <description>New insights and analytics platform from Sun Nuclear unifies radiotherapy QA data across every linac, every site and every point in time The post Transforming QA data into clinical intelligence: introducing the Simon analytics platform appe</description>
     </item>
     <item>
-      <title>[Physics World] Word wave puzzle no.11</title>
-      <link>https://physicsworld.com/a/word-wave-puzzle-no-11/</link>
-      <guid isPermaLink="false">auto-1a18455e1a1f91f0</guid>
-      <description>Can you work out the word in this puzzle, which relates to a recent Physics World article? The post Word wave puzzle no.11 appeared first on Physics World .</description>
+      <title>[vllm-project/vllm] v0.36.0rc1</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
+      <guid isPermaLink="false">auto-3837b0a4114c7d09</guid>
+      <description>&lt;p&gt;[CI/Build] Backport CUDA release runtime locks and torch backend sele…&lt;/p&gt;</description>
     </item>
     <item>
-      <title>[Physics World] Quantum firms urge rapid adoption of quantum communication protocols amid AI advances</title>
-      <link>https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/</link>
-      <guid isPermaLink="false">auto-93e4180fa4c79f5e</guid>
-      <description>The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum communication protocols amid AI advances appeared first on Physics World .</description>
+      <title>[arXiv cs.AI] A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation</title>
+      <link>https://arxiv.org/abs/2612.27260</link>
+      <guid isPermaLink="false">auto-39ebab7ae226d6cd</guid>
+      <description>arXiv:2612.27260v1 Announce Type: new Abstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screen</description>
     </item>
     <item>
-      <title>[leanprover/lean4] v4.37.1</title>
-      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.1</link>
-      <guid isPermaLink="false">auto-9c67081bf1117177</guid>
-      <description>No content.</description>
+      <title>[arXiv cs.AI] Reliable Activation Steering under Sampling</title>
+      <link>https://arxiv.org/abs/2612.27282</link>
+      <guid isPermaLink="false">auto-e684b0248a7704b2</guid>
+      <description>arXiv:2612.27282v1 Announce Type: new Abstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typicall</description>
     </item>
     <item>
-      <title>[arXiv cs.AI] RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</title>
-      <link>https://arxiv.org/abs/2612.25152</link>
-      <guid isPermaLink="false">auto-4df238452788b798</guid>
-      <description>arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complex</description>
+      <title>[arXiv Math] Spectral Graph Uncertainty Principles via the Graph Fractional Fourier Transform</title>
+      <link>https://arxiv.org/abs/2607.06574</link>
+      <guid isPermaLink="false">auto-80cf49080e7b2ded</guid>
+      <description>arXiv:2607.06574v2 Announce Type: replace Abstract: This paper develops a graph fractional uncertainty principle in the graph fractional Fourier transform (GFRFT) domain. We introduce localization operators in the vertex domain and the grap</description>
     </item>
     <item>
-      <title>[arXiv cs.AI] Calibrating Agentic LLMs for Clinical Prediction</title>
-      <link>https://arxiv.org/abs/2612.25160</link>
-      <guid isPermaLink="false">auto-75e4b68cd4ae92e0</guid>
-      <description>arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, th</description>
+      <title>[arXiv Physics] Gauge theory of gravity from the principal bundle viewpoint</title>
+      <link>https://arxiv.org/abs/2612.11819</link>
+      <guid isPermaLink="false">auto-a9773165defd87d5</guid>
+      <description>arXiv:2612.11819v2 Announce Type: replace Abstract: The gauge structure of metric teleparallel gravity was recently analysed in Trautman's framework [JHEP 05 (2026) 182]. Contrary to an inference of that analysis, a frame field can be obtai</description>
     </item>
     <item>
-      <title>[arXiv Math] An elementary definition of surface area</title>
-      <link>https://arxiv.org/abs/0909.3662</link>
-      <guid isPermaLink="false">auto-c84e9c1e8fe568f1</guid>
-      <description>arXiv:0909.3662v3 Announce Type: replace Abstract: In this paper, we introduce a definition of the area of a continuous surface in the same spirit of the classical definition of the length of a continuous curve and show that it coincides wi</description>
+      <title>[arXiv Robotics] Offline Abstract World Model for Autonomous Racing from LiDAR</title>
+      <link>https://arxiv.org/abs/2612.27239</link>
+      <guid isPermaLink="false">auto-e01e621e9cd4b951</guid>
+      <description>arXiv:2612.27239v1 Announce Type: new Abstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which ca</description>
     </item>
     <item>
-      <title>[arXiv Math] Associativity of discretized triangular norms</title>
-      <link>https://arxiv.org/abs/2610.14072</link>
-      <guid isPermaLink="false">auto-b882deb3e937a9fa</guid>
-      <description>arXiv:2610.14072v2 Announce Type: replace Abstract: In this article, we mainly investigate when the binary operation $T^{[n]}:[0, 1]^2\rightarrow [0, 1]$ satisfies the associative law and thus becomes a triangular norm where \begin{equation</description>
+      <title>[arXiv Robotics] Online Predictive Coding for Adaptive Shape Control of Soft Robots</title>
+      <link>https://arxiv.org/abs/2612.27250</link>
+      <guid isPermaLink="false">auto-e1595d335134cd9c</guid>
+      <description>arXiv:2612.27250v1 Announce Type: new Abstract: Soft robots are well suited to tasks requiring adaptability and safe interaction, but their compliance introduces nonlinear effects that make modeling difficult. Therefore, they are typically </description>
     </item>
     <item>
-      <title>[arXiv Physics] Stationary non-ideal cylindrical flux ropes: orthogonal decomposition, Maxwell locking and magnetic helicity</title>
-      <link>https://arxiv.org/abs/2612.25683</link>
-      <guid isPermaLink="false">auto-82c244b3ddd0c460</guid>
-      <description>arXiv:2612.25683v1 Announce Type: new Abstract: We investigate stationary cylindrical magnetic flux ropes with a field-aligned electric field and their implications for helical structure and magnetic helicity. Since $\boldsymbol E\cdot\bold</description>
+      <title>[arXiv Hardware] Gx: Prefix-Coded Floating-Point Words with a Fitted Per-Tensor Precision Allocation</title>
+      <link>https://arxiv.org/abs/2612.27294</link>
+      <guid isPermaLink="false">auto-70df84a0bd1738e6</guid>
+      <description>arXiv:2612.27294v1 Announce Type: new Abstract: We describe Gx, a family of fixed-width number formats in which a canonical prefix code over the binades of a tensor sets how many mantissa bits each binade gets. A $W$-bit G word is a sign bi</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Geometry and collective bubble response govern force generation in bubble-driven acoustic robots</title>
-      <link>https://arxiv.org/abs/2612.25162</link>
-      <guid isPermaLink="false">auto-573bd242a84d4a29</guid>
-      <description>arXiv:2612.25162v1 Announce Type: new Abstract: Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase the total force. Here, w</description>
+      <title>[arXiv Hardware] Yield-Aware I/O Planning for Hybrid-Bonded Chiplets</title>
+      <link>https://arxiv.org/abs/2612.27558</link>
+      <guid isPermaLink="false">auto-a288facd3ea4c33c</guid>
+      <description>arXiv:2612.27558v1 Announce Type: new Abstract: As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bondin</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework</title>
-      <link>https://arxiv.org/abs/2612.25164</link>
-      <guid isPermaLink="false">auto-61a24409d64bf767</guid>
-      <description>arXiv:2612.25164v1 Announce Type: new Abstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge on</description>
+      <title>[Physics World] Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions?</title>
+      <link>https://physicsworld.com/a/quiz-of-the-week-what-could-confirm-the-creation-of-a-quark-gluon-plasma-in-light-nuclei-collisions/</link>
+      <guid isPermaLink="false">auto-21e083d8f9ca5e53</guid>
+      <description>Have you been keeping up to date with physics news? Try our short quiz to find out The post Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions? appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[arXiv Hardware] Exploring Hardware Support for Ternary LLMs in CPUs</title>
-      <link>https://arxiv.org/abs/2612.25365</link>
-      <guid isPermaLink="false">auto-b578fa9f654f377c</guid>
-      <description>arXiv:2612.25365v1 Announce Type: new Abstract: Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the </description>
-    </item>
-    <item>
-      <title>[arXiv Hardware] Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores</title>
-      <link>https://arxiv.org/abs/2612.25480</link>
-      <guid isPermaLink="false">auto-ed1432690d5853e2</guid>
-      <description>arXiv:2612.25480v1 Announce Type: new Abstract: Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but </description>
-    </item>
-    <item>
-      <title>[Physics World] Nuclear clockmakers: meet the winners of the Physics World Breakthrough of the Year</title>
-      <link>https://physicsworld.com/a/nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year/</link>
-      <guid isPermaLink="false">auto-eb211557943d905d</guid>
-      <description>Ekkehard Peik, Thorsten Schumm and Shiqian Ding are our podcast guests The post Nuclear clockmakers: meet the winners of the &lt;em&gt;Physics World&lt;/em&gt; Breakthrough of the Year appeared first on Physics World .</description>
-    </item>
-    <item>
-      <title>[Physics World] Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year</title>
-      <link>https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/</link>
-      <guid isPermaLink="false">auto-be88099130c2cfe0</guid>
-      <description>New timekeepers have already probed the Standard Model The post Builders of the first nuclear clocks share the &lt;em&gt;Physics World&lt;/em&gt; 2026 Breakthrough of the Year appeared first on Physics World .</description>
+      <title>[Physics World] Festive physics: from the world&amp;#8217;s smallest Christmas tree to ultraviolet deer</title>
+      <link>https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/</link>
+      <guid isPermaLink="false">auto-751271def8a89512</guid>
+      <description>The latest research and stories about the holiday season The post Festive physics: from the world&amp;#8217;s smallest Christmas tree to ultraviolet deer appeared first on Physics World .</description>
     </item>
     <item>
       <title>[astral-sh/uv] 0.14.0</title>
@@ -180,10 +96,94 @@
       <description>&lt;h2&gt;Release Notes&lt;/h2&gt; &lt;p&gt;Released on 2026-12-17.&lt;/p&gt; &lt;p&gt;As uv matures, we're increasingly focused on making its behavior consistent and predictable. Since we released &lt;a href=&quot;https://github.com/astral-sh/uv/releases/tag/0.13.0&quot;&gt;uv 0.13.0&lt;</description>
     </item>
     <item>
-      <title>[astral-sh/uv] 0.13.17</title>
-      <link>https://github.com/astral-sh/uv/releases/tag/0.13.17</link>
-      <guid isPermaLink="false">auto-feef4c17416ee0d1</guid>
-      <description>&lt;h2&gt;Release Notes&lt;/h2&gt; &lt;p&gt;Released on 2026-12-16.&lt;/p&gt; &lt;h3&gt;Enhancements&lt;/h3&gt; &lt;ul&gt; &lt;li&gt;Allow selection of bundled TLS roots, system TLS roots, or both with &lt;code&gt;--tls-ca-store&lt;/code&gt; (&lt;a href=&quot;https://github.com/astral-sh/uv/pull/23895&quot; data</description>
+      <title>[Physics World] Builders of the first nuclear clocks share the Physics World 2026 Breakthrough of the Year</title>
+      <link>https://physicsworld.com/a/builders-of-the-first-nuclear-clocks-share-the-physics-world-2026-breakthrough-of-the-year/</link>
+      <guid isPermaLink="false">auto-be88099130c2cfe0</guid>
+      <description>New timekeepers have already probed the Standard Model The post Builders of the first nuclear clocks share the &lt;em&gt;Physics World&lt;/em&gt; 2026 Breakthrough of the Year appeared first on Physics World .</description>
+    </item>
+    <item>
+      <title>[Physics World] Nuclear clockmakers: meet the winners of the Physics World Breakthrough of the Year</title>
+      <link>https://physicsworld.com/a/nuclear-clockmakers-meet-the-winners-of-the-physics-world-breakthrough-of-the-year/</link>
+      <guid isPermaLink="false">auto-eb211557943d905d</guid>
+      <description>Ekkehard Peik, Thorsten Schumm and Shiqian Ding are our podcast guests The post Nuclear clockmakers: meet the winners of the &lt;em&gt;Physics World&lt;/em&gt; Breakthrough of the Year appeared first on Physics World .</description>
+    </item>
+    <item>
+      <title>[arXiv Hardware] Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores</title>
+      <link>https://arxiv.org/abs/2612.25480</link>
+      <guid isPermaLink="false">auto-ed1432690d5853e2</guid>
+      <description>arXiv:2612.25480v1 Announce Type: new Abstract: Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but </description>
+    </item>
+    <item>
+      <title>[arXiv Hardware] Exploring Hardware Support for Ternary LLMs in CPUs</title>
+      <link>https://arxiv.org/abs/2612.25365</link>
+      <guid isPermaLink="false">auto-b578fa9f654f377c</guid>
+      <description>arXiv:2612.25365v1 Announce Type: new Abstract: Large Language Models (LLMs) are becoming increasingly ubiquitous. However, their continuously growing number of parameters imposes severe demands on memory capacity and bandwidth. One of the </description>
+    </item>
+    <item>
+      <title>[arXiv Robotics] Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework</title>
+      <link>https://arxiv.org/abs/2612.25164</link>
+      <guid isPermaLink="false">auto-61a24409d64bf767</guid>
+      <description>arXiv:2612.25164v1 Announce Type: new Abstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge on</description>
+    </item>
+    <item>
+      <title>[arXiv Robotics] Geometry and collective bubble response govern force generation in bubble-driven acoustic robots</title>
+      <link>https://arxiv.org/abs/2612.25162</link>
+      <guid isPermaLink="false">auto-573bd242a84d4a29</guid>
+      <description>arXiv:2612.25162v1 Announce Type: new Abstract: Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase the total force. Here, w</description>
+    </item>
+    <item>
+      <title>[arXiv Physics] Stationary non-ideal cylindrical flux ropes: orthogonal decomposition, Maxwell locking and magnetic helicity</title>
+      <link>https://arxiv.org/abs/2612.25683</link>
+      <guid isPermaLink="false">auto-82c244b3ddd0c460</guid>
+      <description>arXiv:2612.25683v1 Announce Type: new Abstract: We investigate stationary cylindrical magnetic flux ropes with a field-aligned electric field and their implications for helical structure and magnetic helicity. Since $\boldsymbol E\cdot\bold</description>
+    </item>
+    <item>
+      <title>[arXiv Math] Associativity of discretized triangular norms</title>
+      <link>https://arxiv.org/abs/2610.14072</link>
+      <guid isPermaLink="false">auto-b882deb3e937a9fa</guid>
+      <description>arXiv:2610.14072v2 Announce Type: replace Abstract: In this article, we mainly investigate when the binary operation $T^{[n]}:[0, 1]^2\rightarrow [0, 1]$ satisfies the associative law and thus becomes a triangular norm where \begin{equation</description>
+    </item>
+    <item>
+      <title>[arXiv Math] An elementary definition of surface area</title>
+      <link>https://arxiv.org/abs/0909.3662</link>
+      <guid isPermaLink="false">auto-c84e9c1e8fe568f1</guid>
+      <description>arXiv:0909.3662v3 Announce Type: replace Abstract: In this paper, we introduce a definition of the area of a continuous surface in the same spirit of the classical definition of the length of a continuous curve and show that it coincides wi</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] Calibrating Agentic LLMs for Clinical Prediction</title>
+      <link>https://arxiv.org/abs/2612.25160</link>
+      <guid isPermaLink="false">auto-75e4b68cd4ae92e0</guid>
+      <description>arXiv:2612.25160v1 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, th</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</title>
+      <link>https://arxiv.org/abs/2612.25152</link>
+      <guid isPermaLink="false">auto-4df238452788b798</guid>
+      <description>arXiv:2612.25152v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complex</description>
+    </item>
+    <item>
+      <title>[leanprover/lean4] v4.37.1</title>
+      <link>https://github.com/leanprover/lean4/releases/tag/v4.37.1</link>
+      <guid isPermaLink="false">auto-9c67081bf1117177</guid>
+      <description>No content.</description>
+    </item>
+    <item>
+      <title>[Physics World] Quantum firms urge rapid adoption of quantum communication protocols amid AI advances</title>
+      <link>https://physicsworld.com/a/quantum-firms-urge-rapid-adoption-of-quantum-communication-protocols-amid-ai-advances/</link>
+      <guid isPermaLink="false">auto-93e4180fa4c79f5e</guid>
+      <description>The European firms call for the implementation of Quantum Key Distribution The post Quantum firms urge rapid adoption of quantum communication protocols amid AI advances appeared first on Physics World .</description>
+    </item>
+    <item>
+      <title>[Physics World] Word wave puzzle no.11</title>
+      <link>https://physicsworld.com/a/word-wave-puzzle-no-11/</link>
+      <guid isPermaLink="false">auto-1a18455e1a1f91f0</guid>
+      <description>Can you work out the word in this puzzle, which relates to a recent Physics World article? The post Word wave puzzle no.11 appeared first on Physics World .</description>
+    </item>
+    <item>
+      <title>[Physics World] New microscope uses light and electrons to overcome the diffraction limit at high speed</title>
+      <link>https://physicsworld.com/a/new-microscope-uses-light-and-electrons-to-overcome-the-diffraction-limit-at-high-speed/</link>
+      <guid isPermaLink="false">auto-761d6a8abffbcdab</guid>
+      <description>Near-field instrument achieves rapid imaging The post New microscope uses light and electrons to overcome the diffraction limit at high speed appeared first on Physics World .</description>
     </item>
   </channel>
 </rss>
