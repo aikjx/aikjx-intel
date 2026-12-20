@@ -195,3 +195,86 @@ export interface ComplianceReport {
   datasetSha256: string
   checks: ComplianceCheckItem[]
 }
+
+export interface SourceAnalyticsItem {
+  name: string
+  kind: string
+  status: string
+  fetchedCount: number
+  latencyMs: number
+  reliabilityScore: number
+}
+
+export interface DistributionItem {
+  key: string
+  count: number
+  sharePct: number
+}
+
+export interface PlatformAnalyticsItem {
+  platform: string
+  postCount: number
+  avgEngagement: number
+  topScore: number
+  topTitle: string
+}
+
+export interface KeywordMetric {
+  term: string
+  docFreq: number
+  weight: number
+}
+
+export interface ProfileBenchmarkEntry {
+  profileId: string
+  nameZh: string
+  nameEn: string
+  badgeZh: string
+  badgeEn: string
+  tokensPerRun: number
+  runsPerDay: number
+  monthlyTokens: number
+  estimatedMonthlyCostUsd: number
+  estimatedRunLatencySec: number
+  memoryFootprintMb: number
+  noiseFilterPct: number
+  overallScore: number
+  licenseSafety: string
+  isRecommendedDefault: boolean
+  verdictZh: string
+  verdictEn: string
+  prosZh: string[]
+  prosEn: string[]
+  tradeoffsZh: string[]
+  tradeoffsEn: string[]
+}
+
+export interface FunnelMetrics {
+  rawCandidates: number
+  dedupedFiltered: number
+  publishedSignals: number
+  socialPosts: number
+  historyArchive: number
+  noiseReductionPct: number
+  activeSourcesOk: number
+  activeSourcesTotal: number
+  avgSourceLatencyMs: number
+}
+
+export interface AnalyticsReport {
+  generatedAt: string
+  activeProfile: string
+  effectiveMode: string
+  tokenSpentThisRun: number
+  llmCallsThisRun: number
+  tokensSavedVsFullLlmPct: number
+  funnel: FunnelMetrics
+  sourceEfficiency: SourceAnalyticsItem[]
+  domainDistribution: DistributionItem[]
+  severityDistribution: DistributionItem[]
+  platformAnalytics: PlatformAnalyticsItem[]
+  topKeywords: KeywordMetric[]
+  profileBenchmarks: ProfileBenchmarkEntry[]
+  recommendationZh: string
+  recommendationEn: string
+}

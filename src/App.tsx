@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import {
+  BarChart3,
   BellRing,
   BrainCircuit,
   Flame,
@@ -24,8 +25,10 @@ import historyData from './data/history-2026-12.json'
 import auditLogData from './data/audit-log.json'
 import socialPulseData from './data/social-pulse.json'
 import complianceReportData from './data/compliance-report.json'
+import analyticsReportData from './data/analytics-report.json'
 import { MESSAGES, type Lang } from './i18n'
 import type {
+  AnalyticsReport,
   AuditLogEntry,
   ComplianceReport,
   DiscussionNote,
@@ -38,6 +41,7 @@ import type {
 } from './types/intel'
 import { CommandSearchModal } from './components/CommandSearchModal'
 import { RadarView } from './components/RadarView'
+import { AnalyticsHubView } from './components/AnalyticsHubView'
 import { ToolsView } from './components/ToolsView'
 import { LearnGraphView } from './components/LearnGraphView'
 import { WatchView } from './components/WatchView'
@@ -46,7 +50,7 @@ import { HistoryAuditView } from './components/HistoryAuditView'
 import { SocialPulseView } from './components/SocialPulseView'
 import { DimensionsMatrixView } from './components/DimensionsMatrixView'
 
-type TabKey = 'radar' | 'matrix' | 'social' | 'tools' | 'learn' | 'history' | 'watch' | 'talk'
+type TabKey = 'radar' | 'analytics' | 'matrix' | 'social' | 'tools' | 'learn' | 'history' | 'community'
 
 const SEED_NOTES: DiscussionNote[] = [
   {
@@ -82,8 +86,10 @@ export function App() {
   const auditLogs = auditLogData as AuditLogEntry[]
   const socialReport = socialPulseData as SocialPulseReport
   const complianceReport = complianceReportData as ComplianceReport
+  const analyticsReport = analyticsReportData as AnalyticsReport
 
   const [tab, setTab] = useState<TabKey>('radar')
+  const [communitySubTab, setCommunitySubTab] = useState<'watch' | 'talk'>('watch')
   const [lang, setLang] = useState<Lang>(() => {
     try {
       return localStorage.getItem('aikjx-lang') === 'en' ? 'en' : 'zh'
@@ -213,13 +219,13 @@ export function App() {
 
   const navItems: Array<{ key: TabKey; label: string; icon: typeof Radio }> = [
     { key: 'radar', label: t.nav.radar, icon: Radio },
+    { key: 'analytics', label: t.nav.analytics, icon: BarChart3 },
     { key: 'matrix', label: t.nav.matrix, icon: Layers },
     { key: 'social', label: t.nav.social, icon: Flame },
     { key: 'tools', label: t.nav.tools, icon: Wrench },
     { key: 'learn', label: t.nav.learn, icon: BrainCircuit },
     { key: 'history', label: t.nav.history, icon: History },
-    { key: 'watch', label: t.nav.watch, icon: BellRing },
-    { key: 'talk', label: t.nav.talk, icon: MessageSquare },
+    { key: 'community', label: t.nav.community, icon: BellRing },
   ]
 
   return (
@@ -391,6 +397,8 @@ export function App() {
           />
         )}
 
+        {tab === 'analytics' && <AnalyticsHubView lang={lang} report={analyticsReport} />}
+
         {tab === 'matrix' && (
           <DimensionsMatrixView
             lang={lang}
@@ -444,23 +452,52 @@ export function App() {
           />
         )}
 
-        {tab === 'watch' && (
-          <WatchView
-            lang={lang}
-            availableProjects={availableProjects}
-            watchedProjects={watchedProjects}
-            onToggleWatch={toggleWatch}
-          />
-        )}
+        {tab === 'community' && (
+          <div className="space-y-5">
+            <div className="inline-flex rounded-xl border border-slate-200 bg-white p-1 shadow-xs dark:border-slate-800 dark:bg-slate-900">
+              <button
+                type="button"
+                onClick={() => setCommunitySubTab('watch')}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold transition ${
+                  communitySubTab === 'watch'
+                    ? 'bg-indigo-600 text-white'
+                    : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+                }`}
+              >
+                <BellRing className="h-3.5 w-3.5" />
+                {t.community.subWatch}
+              </button>
+              <button
+                type="button"
+                onClick={() => setCommunitySubTab('talk')}
+                className={`inline-flex items-center gap-1.5 rounded-lg px-3.5 py-1.5 text-xs font-semibold transition ${
+                  communitySubTab === 'talk'
+                    ? 'bg-indigo-600 text-white'
+                    : 'text-slate-600 hover:text-slate-900 dark:text-slate-300 dark:hover:text-white'
+                }`}
+              >
+                <MessageSquare className="h-3.5 w-3.5" />
+                {t.community.subTalk}
+              </button>
+            </div>
 
-        {tab === 'talk' && (
-          <TalkView
-            lang={lang}
-            notes={notes}
-            targets={discussionTargets}
-            onAddNote={addNote}
-            onUpvote={upvoteNote}
-          />
+            {communitySubTab === 'watch' ? (
+              <WatchView
+                lang={lang}
+                availableProjects={availableProjects}
+                watchedProjects={watchedProjects}
+                onToggleWatch={toggleWatch}
+              />
+            ) : (
+              <TalkView
+                lang={lang}
+                notes={notes}
+                targets={discussionTargets}
+                onAddNote={addNote}
+                onUpvote={upvoteNote}
+              />
+            )}
+          </div>
         )}
       </main>
 

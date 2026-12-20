@@ -9,9 +9,16 @@ use std::time::Instant;
 use aikjx_core::algo::ac_compliance::{run_compliance_gate, AhoCorasick};
 use aikjx_core::algo::bm25::{Bm25Index, IndexedDocument};
 use aikjx_core::algo::simhash::{simhash64, SimHashIndex};
+use aikjx_core::analytics::{
+    build_analytics_report, load_profiles_config, render_analytics_csv,
+    render_analytics_markdown, resolve_profile, try_min_token_enrich,
+};
 use aikjx_core::feed::{build_http_client, render_rss_xml, sync_radar_parallel, sync_social_parallel};
-use aikjx_core::model::{HistoryArchiveItem, RadarSignal, SocialPulseReport, SyncStatusReport};
-use aikjx_core::store::DataStore;
+use aikjx_core::model::{
+    AnalyticsReport, ComplianceReport, HistoryArchiveItem, RadarSignal, SocialPulseReport,
+    SyncStatusReport,
+};
+use aikjx_core::store::{atomic_write_text, DataStore};
 use axum::extract::{Query, State};
 use axum::http::StatusCode;
 use axum::response::IntoResponse;
@@ -34,12 +41,23 @@ struct Cli {
 
 #[derive(Subcommand)]
 enum Commands {
-    /// 并发采集情报与社交热议，SimHash 去重、SQLite(WAL) 落库并执行合规闸门
+    /// 并发采集情报与社交热议，SimHash 去重、SQLite(WAL) 落库、生成分析简报并执行合规闸门
     Sync {
         #[arg(long)]
         offline: bool,
         #[arg(long)]
         reset_circuit: bool,
+        #[arg(long)]
+        profile: Option<String>,
+    },
+    /// 零 Token 数据分析、多配置方案横向对比与 CSV/Markdown/JSON 导出
+    Analyze {
+        #[arg(long)]
+        profile: Option<String>,
+        #[arg(long, default_value = "json")]
+        format: String,
+        #[arg(long)]
+        write: bool,
     },
     /// 使用 Okapi BM25 倒排索引进行亚毫秒级混合检索
     Search {
@@ -115,7 +133,69 @@ fn build_search_index(root: &Path) -> anyhow::Result<Bm25Index> {
     Ok(Bm25Index::build(docs))
 }
 
-fn run_sync_cmd(root: &Path, offline: bool, reset_circuit: bool) -> anyhow::Result<()> {
+fn generate_and_persist_analytics(
+    root: &Path,
+    profile_name: Option<&str>,
+    effective_mode_override: Option<&str>,
+    token_spent: u64,
+    llm_calls: usize,
+    write_file: bool,
+) -> anyhow::Result<AnalyticsReport> {
+    let cfg = load_profiles_config(root);
+    let prof = resolve_profile(&cfg, profile_name)?;
+    let data_dir = root.join("src").join("data");
+
+    let signals: Vec<RadarSignal> =
+        serde_json::from_str(&fs::read_to_string(data_dir.join("radar.json"))?)?;
+    let history: Vec<HistoryArchiveItem> =
+        serde_json::from_str(&fs::read_to_string(data_dir.join("history-2026-12.json"))?)?;
+    let social: SocialPulseReport =
+        serde_json::from_str(&fs::read_to_string(data_dir.join("social-pulse.json"))?)?;
+    let sync_status: SyncStatusReport =
+        serde_json::from_str(&fs::read_to_string(data_dir.join("sync-status.json"))?)?;
+    let compliance: ComplianceReport =
+        serde_json::from_str(&fs::read_to_string(data_dir.join("compliance-report.json"))?)?;
+
+    let now_iso = chrono::Utc::now().to_rfc3339_opts(chrono::SecondsFormat::Secs, true);
+    let effective_mode = effective_mode_override.unwrap_or_else(|| {
+        if prof.llm_enabled {
+            "min-token (simulated without API call)"
+        } else {
+            "zero-token"
+        }
+    });
+
+    let report = build_analytics_report(
+        &now_iso,
+        prof,
+        effective_mode,
+        token_spent,
+        llm_calls,
+        &signals,
+        &history,
+        &social,
+        &sync_status,
+        &compliance,
+        &cfg,
+    );
+
+    if write_file {
+        atomic_write_text(
+            &data_dir.join("analytics-report.json"),
+            &(serde_json::to_string_pretty(&report)? + "\n"),
+        )?;
+    }
+    Ok(report)
+}
+
+fn run_sync_cmd(
+    root: &Path,
+    offline: bool,
+    reset_circuit: bool,
+    profile_name: Option<&str>,
+) -> anyhow::Result<()> {
+    let cfg = load_profiles_config(root);
+    let active_profile = resolve_profile(&cfg, profile_name)?;
     let mut store = DataStore::open(root)?;
     store.hydrate_from_json()?;
     let client = build_http_client()?;
@@ -124,7 +204,17 @@ fn run_sync_cmd(root: &Path, offline: bool, reset_circuit: bool) -> anyhow::Resu
     let now_iso = now_utc.to_rfc3339_opts(chrono::SecondsFormat::Secs, true);
     let run_id = format!("rust-{}", now_utc.format("%Y%m%dT%H%M%SZ"));
 
-    let radar_out = sync_radar_parallel(&mut store, &client, offline, reset_circuit)?;
+    let mut radar_out = sync_radar_parallel(&mut store, &client, offline, reset_circuit)?;
+    let (token_spent, llm_calls, effective_mode) = if !offline {
+        try_min_token_enrich(
+            &client,
+            &active_profile.id,
+            active_profile.max_llm_items_per_run,
+            &mut radar_out.added_signals,
+        )
+    } else {
+        (0, 0, "zero-token (offline)".into())
+    };
     if !radar_out.added_signals.is_empty() {
         store.upsert_signals(&radar_out.added_signals)?;
         store.upsert_history(&radar_out.added_history)?;
@@ -190,11 +280,24 @@ fn run_sync_cmd(root: &Path, offline: bool, reset_circuit: bool) -> anyhow::Resu
     let compliance = run_compliance_gate(root)?;
     store.write_status_and_compliance(&status, &compliance)?;
 
+    let analytics = generate_and_persist_analytics(
+        root,
+        Some(&active_profile.id),
+        Some(&effective_mode),
+        token_spent,
+        llm_calls,
+        true,
+    )?;
+
     let (sig_cnt, hist_cnt, post_cnt) = store.count_stats()?;
     println!(
         "{}",
         serde_json::to_string_pretty(&serde_json::json!({
             "runId": run_id,
+            "profile": active_profile.id,
+            "effectiveMode": effective_mode,
+            "tokenSpent": token_spent,
+            "tokensSavedPct": analytics.tokens_saved_vs_full_llm_pct,
             "mode": mode,
             "sqliteCounts": { "signals": sig_cnt, "history": hist_cnt, "socialPosts": post_cnt },
             "added": radar_out.added_signals.len(),
@@ -358,6 +461,25 @@ async fn run_serve_cmd(root: PathBuf, port: u16) -> anyhow::Result<()> {
                 api_json_file(st, "compliance-report.json").await
             }),
         )
+        .route(
+            "/api/analytics",
+            get(|st: State<Arc<AppState>>| async move {
+                api_json_file(st, "analytics-report.json").await
+            }),
+        )
+        .route(
+            "/api/profiles",
+            get(|st: State<Arc<AppState>>| async move {
+                let path = st.root.join("config").join("collector-profiles.json");
+                match fs::read_to_string(path) {
+                    Ok(raw) => match serde_json::from_str::<serde_json::Value>(&raw) {
+                        Ok(v) => (StatusCode::OK, Json(v)).into_response(),
+                        Err(e) => (StatusCode::INTERNAL_SERVER_ERROR, e.to_string()).into_response(),
+                    },
+                    Err(e) => (StatusCode::NOT_FOUND, e.to_string()).into_response(),
+                }
+            }),
+        )
         .fallback_service(ServeDir::new(dist_dir))
         .layer(CorsLayer::permissive())
         .with_state(state);
@@ -378,7 +500,20 @@ async fn main() -> anyhow::Result<()> {
         Commands::Sync {
             offline,
             reset_circuit,
-        } => run_sync_cmd(&root, offline, reset_circuit)?,
+            profile,
+        } => run_sync_cmd(&root, offline, reset_circuit, profile.as_deref())?,
+        Commands::Analyze {
+            profile,
+            format,
+            write,
+        } => {
+            let rep = generate_and_persist_analytics(&root, profile.as_deref(), None, 0, 0, write)?;
+            match format.as_str() {
+                "markdown" | "md" => println!("{}", render_analytics_markdown(&rep)),
+                "csv" => print!("{}", render_analytics_csv(&rep)),
+                _ => println!("{}", serde_json::to_string_pretty(&rep)?),
+            }
+        }
         Commands::Search { query, limit } => {
             let t0 = Instant::now();
             let index = build_search_index(&root)?;

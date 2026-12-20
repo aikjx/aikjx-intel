@@ -1,0 +1,118 @@
+{
+  "schemaVersion": "1.0",
+  "defaultProfile": "zero-token",
+  "profiles": [
+    {
+      "id": "zero-token",
+      "nameZh": "零 Token 纯算法引擎（默认推荐）",
+      "nameEn": "Zero-Token Deterministic Engine (Recommended)",
+      "badgeZh": "0 Token · $0/月 · 极速",
+      "badgeEn": "0 Tokens · $0/mo · Ultra-Fast",
+      "recommendedForZh": "每 10 分钟无人值守巡检、稳定长期公开站（aikjx.com）、极低运维成本",
+      "recommendedForEn": "10-min unattended cron monitoring, evergreen public sites, $0 recurring LLM cost",
+      "llmEnabled": false,
+      "llmTriggerPolicy": "none",
+      "maxLlmItemsPerRun": 0,
+      "expectedTokensPerRun": 0,
+      "estimatedMonthlyCostUsd": 0,
+      "refreshIntervalMinutes": 10,
+      "collectors": ["official-rss-atom", "public-social-json"],
+      "dedupMethod": "simhash64-pigeonhole-hamming<=5",
+      "rankingMethod": "okapi-bm25 + popularity-ln1p",
+      "summaryMethod": "deterministic-lead-sentence + rule-cluster",
+      "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
+      "prosZh": [
+        "零大模型 Token 消耗，不惧 API 涨价或密钥限流",
+        "Rust 并行采集 + SimHash 去重 + BM25 检索亚毫秒响应",
+        "输出 100% 确定可复现，无 LLM 幻觉，Git Diff 干净极简"
+      ],
+      "prosEn": [
+        "Zero LLM token spend; immune to API rate limits or price hikes",
+        "Sub-millisecond Rust BM25 search & deterministic SimHash dedup",
+        "100% reproducible outputs with zero hallucination and clean Git diffs"
+      ],
+      "tradeoffsZh": [
+        "摘要偏抽取式，对超长英文论文缺少深度双语重写",
+        "不主动渲染重度 SPA 网页正文，聚焦官方 Feed 与开放 API"
+      ],
+      "tradeoffsEn": [
+        "Extractive summaries rather than deep bilingual prose rewrites",
+        "Skips heavy JS browser rendering; focuses on primary feeds & open APIs"
+      ]
+    },
+    {
+      "id": "min-token",
+      "nameZh": "极简 Token 精选提炼（高性价比增强）",
+      "nameEn": "Min-Token Delta Enricher (Best Value Upgrade)",
+      "badgeZh": "~900 Tokens/次 · 降本 92%",
+      "badgeEn": "~900 Tokens/run · 92% Savings",
+      "recommendedForZh": "需要中文深度要点提炼、且已配置本地 Ollama 或按量轻量 API 的站点",
+      "recommendedForEn": "Teams wanting bilingual executive takeaways using local Ollama or Flash/Mini APIs",
+      "llmEnabled": true,
+      "llmTriggerPolicy": "top-k-novel-breaking-only",
+      "maxLlmItemsPerRun": 3,
+      "expectedTokensPerRun": 900,
+      "estimatedMonthlyCostUsd": 0.45,
+      "refreshIntervalMinutes": 30,
+      "collectors": ["official-rss-atom", "public-social-json"],
+      "dedupMethod": "simhash64-pigeonhole-hamming<=5",
+      "rankingMethod": "okapi-bm25 + popularity-ln1p",
+      "summaryMethod": "zero-token-prefilter -> top-3-llm-bilingual-brief",
+      "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
+      "prosZh": [
+        "先由零 Token Rust 漏斗砍掉 ~90% 重复与低质条目，仅 Top-3 增量调 LLM",
+        "若未设置 API Key 自动无损回退到 zero-token 模式，绝不报错停摆",
+        "兼顾低成本与可读性，适合生成早晚报导读与迁移建议"
+      ],
+      "prosEn": [
+        "Rust pre-filter discards ~90% noise first; only top-3 novel items hit LLM",
+        "Gracefully falls back to zero-token if API keys are absent",
+        "Balances low cost with readable executive summaries & migration notes"
+      ],
+      "tradeoffsZh": [
+        "若高频 10 分钟跑全天，仍需注意免费模型或网关的 QPM 额度",
+        "引入外部模型响应延迟（约 +2~6 秒/批）"
+      ],
+      "tradeoffsEn": [
+        "Requires API quota or local Ollama daemon when running frequently",
+        "Adds ~2-6s external inference latency per run"
+      ]
+    },
+    {
+      "id": "browser-hybrid",
+      "nameZh": "无头渲染深度剖析（按需深挖）",
+      "nameEn": "Headless Browser Deep-Dive (On-Demand Only)",
+      "badgeZh": "~12,000+ Tokens/次 · 高内存",
+      "badgeEn": "~12,000+ Tokens/run · Heavy",
+      "recommendedForZh": "每天 1~2 次专题研报或抓取无 RSS 的动态文档站（Crawl4AI Apache-2.0）",
+      "recommendedForEn": "1-2x daily deep research or SPA docs lacking RSS via Crawl4AI (Apache-2.0)",
+      "llmEnabled": true,
+      "llmTriggerPolicy": "full-page-markdown-chunk",
+      "maxLlmItemsPerRun": 12,
+      "expectedTokensPerRun": 12500,
+      "estimatedMonthlyCostUsd": 8.5,
+      "refreshIntervalMinutes": 720,
+      "collectors": ["official-rss-atom", "public-social-json", "crawl4ai-headless"],
+      "dedupMethod": "simhash64-pigeonhole-hamming<=5",
+      "rankingMethod": "okapi-bm25 + embedding-rerank",
+      "summaryMethod": "playwright-dom-markdown -> multi-chunk-llm",
+      "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
+      "prosZh": [
+        "可抓取需要 JS 渲染的深度博客、长文档与研究综述全文",
+        "适合形成专题级长文拆解与代码迁移指南"
+      ],
+      "prosEn": [
+        "Captures JS-rendered long-form articles, docs, and survey pages in full",
+        "Useful for deep research briefs and multi-step migration walkthroughs"
+      ],
+      "tradeoffsZh": [
+        "Token 与内存成本比零 Token 模式高出两个数量级，不适合 10 分钟自动化",
+        "易受目标站反爬与浏览器冷启动拖慢（30~120 秒/批）"
+      ],
+      "tradeoffsEn": [
+        "Orders of magnitude higher token & RAM cost; unsuitable for 10m cron",
+        "Sensitive to anti-bot defenses and headless browser cold starts"
+      ]
+    }
+  ]
+}

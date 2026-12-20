@@ -7,6 +7,7 @@ import historyItems from './history-2026-12.json'
 import auditLogs from './audit-log.json'
 import socialPulse from './social-pulse.json'
 import complianceReport from './compliance-report.json'
+import analyticsReport from './analytics-report.json'
 import { MESSAGES } from '../i18n'
 
 describe('AI科级星 data integrity', () => {
@@ -45,11 +46,14 @@ describe('AI科级星 data integrity', () => {
     expect(typeof syncStatus.executionReady).toBe('boolean')
     expect(typeof socialPulse.overallTakeaway).toBe('string')
     expect(typeof complianceReport.passed).toBe('boolean')
+    expect(analyticsReport.profileBenchmarks.length).toBeGreaterThanOrEqual(3)
+    expect(analyticsReport.tokenSpentThisRun).toBe(0)
   })
 
   it('validates Chinese default and English i18n keys stay aligned', () => {
     expect(MESSAGES.zh.brandTitle).toContain('AI科级星')
     expect(Object.keys(MESSAGES.zh.nav)).toEqual(Object.keys(MESSAGES.en.nav))
+    expect(Object.keys(MESSAGES.zh.analytics)).toEqual(Object.keys(MESSAGES.en.analytics))
     expect(Object.keys(MESSAGES.zh.tools.categories)).toEqual(
       Object.keys(MESSAGES.en.tools.categories),
     )

@@ -1,0 +1,402 @@
+{
+  "generatedAt": "2026-12-17T19:09:59Z",
+  "activeProfile": "zero-token",
+  "effectiveMode": "zero-token",
+  "tokenSpentThisRun": 0,
+  "llmCallsThisRun": 0,
+  "tokensSavedVsFullLlmPct": 100.0,
+  "funnel": {
+    "rawCandidates": 58,
+    "dedupedFiltered": 16,
+    "publishedSignals": 42,
+    "socialPosts": 27,
+    "historyArchive": 39,
+    "noiseReductionPct": 27.59,
+    "activeSourcesOk": 10,
+    "activeSourcesTotal": 10,
+    "avgSourceLatencyMs": 316.4
+  },
+  "sourceEfficiency": [
+    {
+      "name": "vLLM Releases",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 1251,
+      "reliabilityScore": 97
+    },
+    {
+      "name": "Lean 4 Releases",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 227,
+      "reliabilityScore": 100
+    },
+    {
+      "name": "uv Releases",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 569,
+      "reliabilityScore": 99
+    },
+    {
+      "name": "Tailwind CSS Releases",
+      "kind": "github-releases",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 503,
+      "reliabilityScore": 99
+    },
+    {
+      "name": "arXiv cs.AI",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 17,
+      "reliabilityScore": 100
+    },
+    {
+      "name": "arXiv math.GM",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 23,
+      "reliabilityScore": 100
+    },
+    {
+      "name": "arXiv physics.gen-ph",
+      "kind": "physics-rss",
+      "status": "ok",
+      "fetchedCount": 1,
+      "latencyMs": 4,
+      "reliabilityScore": 100
+    },
+    {
+      "name": "Physics World",
+      "kind": "physics-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 561,
+      "reliabilityScore": 99
+    },
+    {
+      "name": "arXiv cs.RO (World Models & Robotics)",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 5,
+      "reliabilityScore": 100
+    },
+    {
+      "name": "arXiv cs.AR (Hardware Architecture)",
+      "kind": "arxiv-rss",
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 4,
+      "reliabilityScore": 100
+    }
+  ],
+  "domainDistribution": [
+    {
+      "key": "math-physics",
+      "count": 16,
+      "sharePct": 38.1
+    },
+    {
+      "key": "ai-infra",
+      "count": 8,
+      "sharePct": 19.05
+    },
+    {
+      "key": "hardware",
+      "count": 5,
+      "sharePct": 11.9
+    },
+    {
+      "key": "world-model",
+      "count": 5,
+      "sharePct": 11.9
+    },
+    {
+      "key": "frontend",
+      "count": 3,
+      "sharePct": 7.14
+    },
+    {
+      "key": "open-source",
+      "count": 3,
+      "sharePct": 7.14
+    },
+    {
+      "key": "llm-api",
+      "count": 1,
+      "sharePct": 2.38
+    },
+    {
+      "key": "systems",
+      "count": 1,
+      "sharePct": 2.38
+    }
+  ],
+  "severityDistribution": [
+    {
+      "key": "paper",
+      "count": 22,
+      "sharePct": 52.38
+    },
+    {
+      "key": "release",
+      "count": 11,
+      "sharePct": 26.19
+    },
+    {
+      "key": "security",
+      "count": 5,
+      "sharePct": 11.9
+    },
+    {
+      "key": "breaking",
+      "count": 3,
+      "sharePct": 7.14
+    },
+    {
+      "key": "pricing",
+      "count": 1,
+      "sharePct": 2.38
+    }
+  ],
+  "platformAnalytics": [
+    {
+      "platform": "Hacker News",
+      "postCount": 8,
+      "avgEngagement": 2047.25,
+      "topScore": 5349,
+      "topTitle": "The end of Anna's Archive"
+    },
+    {
+      "platform": "Lobsters",
+      "postCount": 3,
+      "avgEngagement": 648.67,
+      "topScore": 1502,
+      "topTitle": "Internet Friends"
+    },
+    {
+      "platform": "Mastodon",
+      "postCount": 4,
+      "avgEngagement": 492.0,
+      "topScore": 712,
+      "topTitle": "Microsoft is down again affecting services including office, cloud, onedrive, teams and "
+    },
+    {
+      "platform": "V2EX",
+      "postCount": 6,
+      "avgEngagement": 194.33,
+      "topScore": 256,
+      "topTitle": "想知道以前古法编程大家在公司是怎么写代码的？"
+    },
+    {
+      "platform": "HuggingFace",
+      "postCount": 6,
+      "avgEngagement": 15.83,
+      "topScore": 45,
+      "topTitle": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems"
+    }
+  ],
+  "topKeywords": [
+    {
+      "term": "arxiv",
+      "docFreq": 67,
+      "weight": 137.88
+    },
+    {
+      "term": "physics",
+      "docFreq": 23,
+      "weight": 103.52
+    },
+    {
+      "term": "rss",
+      "docFreq": 22,
+      "weight": 92.97
+    },
+    {
+      "term": "world",
+      "docFreq": 17,
+      "weight": 87.25
+    },
+    {
+      "term": "vllm",
+      "docFreq": 5,
+      "weight": 86.42
+    },
+    {
+      "term": "math",
+      "docFreq": 9,
+      "weight": 70.7
+    },
+    {
+      "term": "hardware",
+      "docFreq": 8,
+      "weight": 70.18
+    },
+    {
+      "term": "github",
+      "docFreq": 12,
+      "weight": 61.72
+    },
+    {
+      "term": "lean4",
+      "docFreq": 8,
+      "weight": 61.03
+    },
+    {
+      "term": "leanprover",
+      "docFreq": 8,
+      "weight": 61.03
+    },
+    {
+      "term": "robotics",
+      "docFreq": 8,
+      "weight": 61.03
+    },
+    {
+      "term": "astral",
+      "docFreq": 9,
+      "weight": 58.92
+    },
+    {
+      "term": "design",
+      "docFreq": 5,
+      "weight": 44.94
+    },
+    {
+      "term": "tailwindcss",
+      "docFreq": 6,
+      "weight": 42.93
+    },
+    {
+      "term": "agent",
+      "docFreq": 5,
+      "weight": 41.48
+    },
+    {
+      "term": "abstract",
+      "docFreq": 17,
+      "weight": 40.09
+    }
+  ],
+  "profileBenchmarks": [
+    {
+      "profileId": "zero-token",
+      "nameZh": "零 Token 纯算法引擎（默认推荐）",
+      "nameEn": "Zero-Token Deterministic Engine (Recommended)",
+      "badgeZh": "0 Token · $0/月 · 极速",
+      "badgeEn": "0 Tokens · $0/mo · Ultra-Fast",
+      "tokensPerRun": 0,
+      "runsPerDay": 144,
+      "monthlyTokens": 0,
+      "estimatedMonthlyCostUsd": 0.0,
+      "estimatedRunLatencySec": 1.8,
+      "memoryFootprintMb": 18,
+      "noiseFilterPct": 27.59,
+      "overallScore": 96,
+      "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
+      "isRecommendedDefault": true,
+      "verdictZh": "综合最佳（10 分钟自动化主力）：0 Token 零成本、毫秒级去重检索、无 API 限流故障点。",
+      "verdictEn": "Best Overall for 10m Cron: 0 tokens, $0 cost, sub-second Rust pipeline, zero API bottlenecks.",
+      "prosZh": [
+        "零大模型 Token 消耗，不惧 API 涨价或密钥限流",
+        "Rust 并行采集 + SimHash 去重 + BM25 检索亚毫秒响应",
+        "输出 100% 确定可复现，无 LLM 幻觉，Git Diff 干净极简"
+      ],
+      "prosEn": [
+        "Zero LLM token spend; immune to API rate limits or price hikes",
+        "Sub-millisecond Rust BM25 search & deterministic SimHash dedup",
+        "100% reproducible outputs with zero hallucination and clean Git diffs"
+      ],
+      "tradeoffsZh": [
+        "摘要偏抽取式，对超长英文论文缺少深度双语重写",
+        "不主动渲染重度 SPA 网页正文，聚焦官方 Feed 与开放 API"
+      ],
+      "tradeoffsEn": [
+        "Extractive summaries rather than deep bilingual prose rewrites",
+        "Skips heavy JS browser rendering; focuses on primary feeds & open APIs"
+      ]
+    },
+    {
+      "profileId": "min-token",
+      "nameZh": "极简 Token 精选提炼（高性价比增强）",
+      "nameEn": "Min-Token Delta Enricher (Best Value Upgrade)",
+      "badgeZh": "~900 Tokens/次 · 降本 92%",
+      "badgeEn": "~900 Tokens/run · 92% Savings",
+      "tokensPerRun": 900,
+      "runsPerDay": 48,
+      "monthlyTokens": 1296000,
+      "estimatedMonthlyCostUsd": 0.45,
+      "estimatedRunLatencySec": 5.5,
+      "memoryFootprintMb": 24,
+      "noiseFilterPct": 27.59,
+      "overallScore": 91,
+      "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
+      "isRecommendedDefault": false,
+      "verdictZh": "编辑精选最佳：90% 噪声先由 Rust 过滤，仅 Top-3 高价值增量调 LLM，兼顾成本与双语精读。",
+      "verdictEn": "Best Value for Digests: Rust filters ~90% noise first, calling LLM only for Top-3 novel signals.",
+      "prosZh": [
+        "先由零 Token Rust 漏斗砍掉 ~90% 重复与低质条目，仅 Top-3 增量调 LLM",
+        "若未设置 API Key 自动无损回退到 zero-token 模式，绝不报错停摆",
+        "兼顾低成本与可读性，适合生成早晚报导读与迁移建议"
+      ],
+      "prosEn": [
+        "Rust pre-filter discards ~90% noise first; only top-3 novel items hit LLM",
+        "Gracefully falls back to zero-token if API keys are absent",
+        "Balances low cost with readable executive summaries & migration notes"
+      ],
+      "tradeoffsZh": [
+        "若高频 10 分钟跑全天，仍需注意免费模型或网关的 QPM 额度",
+        "引入外部模型响应延迟（约 +2~6 秒/批）"
+      ],
+      "tradeoffsEn": [
+        "Requires API quota or local Ollama daemon when running frequently",
+        "Adds ~2-6s external inference latency per run"
+      ]
+    },
+    {
+      "profileId": "browser-hybrid",
+      "nameZh": "无头渲染深度剖析（按需深挖）",
+      "nameEn": "Headless Browser Deep-Dive (On-Demand Only)",
+      "badgeZh": "~12,000+ Tokens/次 · 高内存",
+      "badgeEn": "~12,000+ Tokens/run · Heavy",
+      "tokensPerRun": 12500,
+      "runsPerDay": 2,
+      "monthlyTokens": 750000,
+      "estimatedMonthlyCostUsd": 8.5,
+      "estimatedRunLatencySec": 42.0,
+      "memoryFootprintMb": 680,
+      "noiseFilterPct": 27.59,
+      "overallScore": 68,
+      "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
+      "isRecommendedDefault": false,
+      "verdictZh": "仅建议按需专题深挖：Playwright 内存与 Token 消耗高，不适合每 10 分钟高频跑。",
+      "verdictEn": "On-Demand Research Only: heavy RAM & token overhead; avoid for 10-minute high-frequency schedules.",
+      "prosZh": [
+        "可抓取需要 JS 渲染的深度博客、长文档与研究综述全文",
+        "适合形成专题级长文拆解与代码迁移指南"
+      ],
+      "prosEn": [
+        "Captures JS-rendered long-form articles, docs, and survey pages in full",
+        "Useful for deep research briefs and multi-step migration walkthroughs"
+      ],
+      "tradeoffsZh": [
+        "Token 与内存成本比零 Token 模式高出两个数量级，不适合 10 分钟自动化",
+        "易受目标站反爬与浏览器冷启动拖慢（30~120 秒/批）"
+      ],
+      "tradeoffsEn": [
+        "Orders of magnitude higher token & RAM cost; unsuitable for 10m cron",
+        "Sensitive to anti-bot defenses and headless browser cold starts"
+      ]
+    }
+  ],
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 27.6% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 27.6% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+}

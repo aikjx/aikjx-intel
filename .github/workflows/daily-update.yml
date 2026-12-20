@@ -34,7 +34,7 @@ jobs:
       - name: Run Rust core tests & enterprise 10-minute sync + compliance gate
         run: |
           cargo test --workspace --locked
-          cargo run --release --locked -p aikjx-cli -- sync
+          cargo run --release --locked -p aikjx-cli -- sync --profile zero-token
 
       - name: Setup pnpm & Node
         uses: pnpm/action-setup@v4
@@ -55,7 +55,7 @@ jobs:
         run: |
           git config user.name "aikjx-bot"
           git config user.email "aikjx-bot@users.noreply.github.com"
-          git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json public/rss.xml
+          git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json src/data/analytics-report.json public/rss.xml
           if ! git diff --cached --quiet; then
             git commit -m "chore(radar): 10m enterprise sync & git history archive"
             git push

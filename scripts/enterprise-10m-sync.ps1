@@ -26,10 +26,10 @@ function Invoke-SyncCycle {
   $ts = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
   Write-Host "[$ts] 启动 AI科级星 Rust 企业级采集周期..."
   cargo test --workspace --offline
-  cargo run --release --offline -p aikjx-cli -- sync
+  cargo run --release --offline -p aikjx-cli -- sync --profile zero-token
   pnpm run test
 
-  git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json public/rss.xml
+  git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json src/data/analytics-report.json public/rss.xml
   $staged = git diff --cached --name-only
   if ($staged) {
     $msg = "chore(radar): 10m enterprise sync ($(Get-Date -Format 'yyyy-MM-dd HH:mm'))"
