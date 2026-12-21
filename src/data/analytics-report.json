@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T23:57:49Z",
+  "generatedAt": "2026-12-21T03:28:45Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 14.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 316.5
+    "avgSourceLatencyMs": 318.2
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 238,
-      "reliabilityScore": 100
+      "latencyMs": 907,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 205,
+      "latencyMs": 274,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 861,
-      "reliabilityScore": 98
+      "latencyMs": 799,
+      "reliabilityScore": 99
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 720,
+      "latencyMs": 512,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 15,
+      "latencyMs": 6,
       "reliabilityScore": 95
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 113,
+      "latencyMs": 73,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 15,
+      "latencyMs": 84,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 856,
-      "reliabilityScore": 98
+      "latencyMs": 507,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 127,
+      "latencyMs": 11,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 15,
+      "latencyMs": 9,
       "reliabilityScore": 95
     }
   ],
@@ -171,37 +171,37 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1375.25,
-      "topScore": 2899,
-      "topTitle": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
+      "avgEngagement": 1103.13,
+      "topScore": 2642,
+      "topTitle": "Block Anthropic traffic from your websites"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 738.25,
-      "topScore": 968,
-      "topTitle": "today i saw someone say that it's not a settled opinion, among the tech savvy left, whet"
+      "avgEngagement": 734.0,
+      "topScore": 1398,
+      "topTitle": "This is a super long shot, but if anyone can help, it's Mastodon In 1966, something call"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 132.6,
-      "topScore": 327,
+      "avgEngagement": 148.4,
+      "topScore": 341,
       "topTitle": "Adobe Must Die"
-    },
-    {
-      "platform": "HuggingFace",
-      "postCount": 5,
-      "avgEngagement": 85.0,
-      "topScore": 270,
-      "topTitle": "FEAL: The First Exam for Agentic Laboratories"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 64.0,
-      "topScore": 124,
+      "avgEngagement": 107.67,
+      "topScore": 150,
       "topTitle": "Anthropic 一出事，站里都静悄悄？"
+    },
+    {
+      "platform": "HuggingFace",
+      "postCount": 5,
+      "avgEngagement": 30.0,
+      "topScore": 55,
+      "topTitle": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents"
     }
   ],
   "topKeywords": [
@@ -281,9 +281,9 @@
       "weight": 55.48
     },
     {
-      "term": "first",
-      "docFreq": 13,
-      "weight": 53.93
+      "term": "project",
+      "docFreq": 6,
+      "weight": 52.97
     }
   ],
   "profileBenchmarks": [

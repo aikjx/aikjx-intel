@@ -1,5 +1,15 @@
 [
   {
+    "runId": "rust-20261221T032843Z",
+    "timestamp": "2026-12-21T03:28:43Z",
+    "mode": "auto-rss",
+    "added": 0,
+    "deduped": 10,
+    "errors": 0,
+    "prevHash": "fb4bedc62061f1c1d0de01c97f90a12a0c4a1ffbba9c11a704e41c5c64f9d47c",
+    "hash": "bf2a871f4271dfbbdfa46bf3debc9f893b98ac293d879ffe9dbd2c8501a16af9"
+  },
+  {
     "runId": "rust-20261220T235747Z",
     "timestamp": "2026-12-20T23:57:47Z",
     "mode": "auto-rss",
