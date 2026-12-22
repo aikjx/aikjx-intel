@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T02:04:20Z",
+  "generatedAt": "2026-12-22T08:44:50Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
   "llmCallsThisRun": 0,
   "tokensSavedVsFullLlmPct": 100.0,
   "funnel": {
-    "rawCandidates": 76,
-    "dedupedFiltered": 16,
+    "rawCandidates": 68,
+    "dedupedFiltered": 8,
     "publishedSignals": 60,
     "socialPosts": 28,
-    "historyArchive": 70,
-    "noiseReductionPct": 21.05,
+    "historyArchive": 72,
+    "noiseReductionPct": 11.76,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 371.4
+    "avgSourceLatencyMs": 365.7
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1039,
+      "latencyMs": 1186,
       "reliabilityScore": 98
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 220,
+      "latencyMs": 262,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 599,
+      "latencyMs": 725,
       "reliabilityScore": 99
     },
     {
@@ -46,31 +46,31 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 604,
+      "latencyMs": 569,
       "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.AI",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 40,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 2,
+      "reliabilityScore": 95
     },
     {
       "name": "arXiv math.GM",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 69,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 45,
+      "reliabilityScore": 95
     },
     {
       "name": "arXiv physics.gen-ph",
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 8,
+      "latencyMs": 2,
       "reliabilityScore": 95
     },
     {
@@ -78,24 +78,24 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1059,
+      "latencyMs": 861,
       "reliabilityScore": 98
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 60,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 3,
+      "reliabilityScore": 95
     },
     {
       "name": "arXiv cs.AR (Hardware Architecture)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 16,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 2,
+      "reliabilityScore": 95
     }
   ],
   "domainDistribution": [
@@ -156,37 +156,37 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1218.75,
-      "topScore": 3285,
+      "avgEngagement": 1538.38,
+      "topScore": 3687,
       "topTitle": "Opus 5.6 and Sonnet 5.6"
     },
     {
       "platform": "Mastodon",
-      "postCount": 3,
-      "avgEngagement": 994.67,
-      "topScore": 2353,
-      "topTitle": "Last minute Christmas gift for the geologist in your life ..."
+      "postCount": 4,
+      "avgEngagement": 274.25,
+      "topScore": 482,
+      "topTitle": "You can remove a single tech company from existence. Either BAM it's insolvent, its shit"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 271.67,
-      "topScore": 604,
-      "topTitle": "坐在工位上，眼泪止不住"
+      "avgEngagement": 274.67,
+      "topScore": 462,
+      "topTitle": "年底最让人感动的 prompt"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 156.4,
-      "topScore": 297,
+      "avgEngagement": 175.6,
+      "topScore": 331,
       "topTitle": "I want to write good documentation, how do I become a better technical writer?"
     },
     {
       "platform": "HuggingFace",
-      "postCount": 6,
-      "avgEngagement": 12.5,
-      "topScore": 40,
-      "topTitle": "Privacy-Preserving Video Understanding with Small Vision-Language Models"
+      "postCount": 5,
+      "avgEngagement": 108.0,
+      "topScore": 305,
+      "topTitle": "Self-Managing Agent Teams Achieve Collective Intelligence"
     }
   ],
   "topKeywords": [
@@ -197,8 +197,8 @@
     },
     {
       "term": "world",
-      "docFreq": 40,
-      "weight": 172.18
+      "docFreq": 42,
+      "weight": 174.47
     },
     {
       "term": "arxiv",
@@ -267,8 +267,8 @@
     },
     {
       "term": "agent",
-      "docFreq": 7,
-      "weight": 54.55
+      "docFreq": 8,
+      "weight": 59.25
     }
   ],
   "profileBenchmarks": [
@@ -284,7 +284,7 @@
       "estimatedMonthlyCostUsd": 0.0,
       "estimatedRunLatencySec": 1.8,
       "memoryFootprintMb": 18,
-      "noiseFilterPct": 21.05,
+      "noiseFilterPct": 11.76,
       "overallScore": 96,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": true,
@@ -321,7 +321,7 @@
       "estimatedMonthlyCostUsd": 0.45,
       "estimatedRunLatencySec": 5.5,
       "memoryFootprintMb": 24,
-      "noiseFilterPct": 21.05,
+      "noiseFilterPct": 11.76,
       "overallScore": 91,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": false,
@@ -358,7 +358,7 @@
       "estimatedMonthlyCostUsd": 8.5,
       "estimatedRunLatencySec": 42.0,
       "memoryFootprintMb": 680,
-      "noiseFilterPct": 21.05,
+      "noiseFilterPct": 11.76,
       "overallScore": 68,
       "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
       "isRecommendedDefault": false,
@@ -382,6 +382,6 @@
       ]
     }
   ],
-  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 21.1% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
-  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 21.1% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 11.8% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 11.8% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
 }

@@ -48,6 +48,30 @@
     "contentHash": "d5debc6286f3a1b6"
   },
   {
+    "id": "hist-2d809ce11beac136",
+    "date": "2026-11-06",
+    "month": "2026-11",
+    "category": "科技",
+    "title": "[tailwindlabs/tailwindcss] v4.3.5",
+    "summary": "<h3>Fixed</h3> <ul> <li>Canonicalization: improve performance in projects with many functional variant values (e.g. a <code>matchVariant</code> plugin with thousands of values) (<a href=\"https://github.com/tailwindlabs/tailwindcss/pull/2066",
+    "verification": "verified-primary",
+    "sourceName": "Tailwind CSS Releases",
+    "sourceUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.5",
+    "contentHash": "2d809ce11beac136"
+  },
+  {
+    "id": "hist-d5debc6286f3a1b6",
+    "date": "2026-11-09",
+    "month": "2026-11",
+    "category": "科技",
+    "title": "[tailwindlabs/tailwindcss] v4.3.4",
+    "summary": "<h3>Added</h3> <ul> <li>Add <code>@tailwindcss/turbopack</code>, a Turbopack loader for using Tailwind CSS with Next.js (<a href=\"https://github.com/tailwindlabs/tailwindcss/pull/20367\" data-hovercard-type=\"pull_request\" data-hovercard-url=",
+    "verification": "verified-primary",
+    "sourceName": "Tailwind CSS Releases",
+    "sourceUrl": "https://github.com/tailwindlabs/tailwindcss/releases/tag/v4.3.4",
+    "contentHash": "d5debc6286f3a1b6"
+  },
+  {
     "id": "hist-c80b88290ed8e519",
     "date": "2026-12-21",
     "month": "2026-12",
