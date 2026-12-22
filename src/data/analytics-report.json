@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T16:12:05Z",
+  "generatedAt": "2026-12-22T21:29:01Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
   "llmCallsThisRun": 0,
   "tokensSavedVsFullLlmPct": 100.0,
   "funnel": {
-    "rawCandidates": 66,
-    "dedupedFiltered": 6,
+    "rawCandidates": 77,
+    "dedupedFiltered": 17,
     "publishedSignals": 60,
     "socialPosts": 28,
-    "historyArchive": 86,
-    "noiseReductionPct": 9.09,
+    "historyArchive": 89,
+    "noiseReductionPct": 22.08,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 232.1
+    "avgSourceLatencyMs": 294.8
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 731,
-      "reliabilityScore": 99
+      "latencyMs": 888,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 268,
+      "latencyMs": 213,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 60,
-      "reliabilityScore": 100
+      "latencyMs": 591,
+      "reliabilityScore": 99
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 577,
+      "latencyMs": 502,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 65,
+      "latencyMs": 21,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 85,
+      "latencyMs": 25,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 10,
+      "latencyMs": 4,
       "reliabilityScore": 100
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 493,
+      "latencyMs": 688,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 23,
+      "latencyMs": 10,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 9,
+      "latencyMs": 6,
       "reliabilityScore": 100
     }
   ],
@@ -103,6 +103,11 @@
       "key": "math-physics",
       "count": 25,
       "sharePct": 41.67
+    },
+    {
+      "key": "ai-infra",
+      "count": 11,
+      "sharePct": 18.33
     },
     {
       "key": "hardware",
@@ -115,17 +120,12 @@
       "sharePct": 18.33
     },
     {
-      "key": "ai-infra",
-      "count": 10,
-      "sharePct": 16.67
+      "key": "frontend",
+      "count": 1,
+      "sharePct": 1.67
     },
     {
       "key": "open-source",
-      "count": 2,
-      "sharePct": 3.33
-    },
-    {
-      "key": "frontend",
       "count": 1,
       "sharePct": 1.67
     }
@@ -156,37 +156,37 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 2283.88,
-      "topScore": 4005,
-      "topTitle": "\"I can't give you that tokenizer\""
+      "avgEngagement": 1420.0,
+      "topScore": 2624,
+      "topTitle": "Claude won't finish an XSS audit on my own website without “Defense Access”"
     },
     {
       "platform": "Mastodon",
-      "postCount": 3,
-      "avgEngagement": 575.0,
-      "topScore": 641,
-      "topTitle": "2027🤝 # NewYear"
+      "postCount": 4,
+      "avgEngagement": 665.75,
+      "topScore": 1126,
+      "topTitle": "Before everyone starts posting their impressive achievements of 2026, here's a little ap"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 314.67,
-      "topScore": 618,
+      "avgEngagement": 320.33,
+      "topScore": 622,
       "topTitle": "年底最让人感动的 prompt"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 118.0,
-      "topScore": 225,
+      "avgEngagement": 171.8,
+      "topScore": 279,
       "topTitle": "Apple has a private CSS property to add Liquid Glass effects to web content"
     },
     {
       "platform": "HuggingFace",
-      "postCount": 6,
-      "avgEngagement": 42.5,
-      "topScore": 175,
-      "topTitle": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"
+      "postCount": 5,
+      "avgEngagement": 4.0,
+      "topScore": 10,
+      "topTitle": "The Cost of Sounding Different: Accent Bias in Audio Language Models"
     }
   ],
   "topKeywords": [
@@ -197,8 +197,8 @@
     },
     {
       "term": "world",
-      "docFreq": 37,
-      "weight": 168.45
+      "docFreq": 36,
+      "weight": 167.12
     },
     {
       "term": "rss",
@@ -221,6 +221,11 @@
       "weight": 122.21
     },
     {
+      "term": "vllm",
+      "docFreq": 5,
+      "weight": 99.82
+    },
+    {
       "term": "math",
       "docFreq": 14,
       "weight": 97.32
@@ -232,8 +237,8 @@
     },
     {
       "term": "type",
-      "docFreq": 40,
-      "weight": 74.55
+      "docFreq": 41,
+      "weight": 75.29
     },
     {
       "term": "announce",
@@ -261,14 +266,9 @@
       "weight": 50.43
     },
     {
-      "term": "post",
-      "docFreq": 14,
-      "weight": 47.27
-    },
-    {
-      "term": "robots",
-      "docFreq": 7,
-      "weight": 44.32
+      "term": "project",
+      "docFreq": 5,
+      "weight": 44.36
     }
   ],
   "profileBenchmarks": [
@@ -284,7 +284,7 @@
       "estimatedMonthlyCostUsd": 0.0,
       "estimatedRunLatencySec": 1.8,
       "memoryFootprintMb": 18,
-      "noiseFilterPct": 9.09,
+      "noiseFilterPct": 22.08,
       "overallScore": 96,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": true,
@@ -321,7 +321,7 @@
       "estimatedMonthlyCostUsd": 0.45,
       "estimatedRunLatencySec": 5.5,
       "memoryFootprintMb": 24,
-      "noiseFilterPct": 9.09,
+      "noiseFilterPct": 22.08,
       "overallScore": 91,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": false,
@@ -358,7 +358,7 @@
       "estimatedMonthlyCostUsd": 8.5,
       "estimatedRunLatencySec": 42.0,
       "memoryFootprintMb": 680,
-      "noiseFilterPct": 9.09,
+      "noiseFilterPct": 22.08,
       "overallScore": 68,
       "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
       "isRecommendedDefault": false,
@@ -382,6 +382,6 @@
       ]
     }
   ],
-  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 9.1% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
-  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 9.1% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 22.1% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 22.1% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
 }
