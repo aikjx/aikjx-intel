@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-21T20:05:11Z",
+  "generatedAt": "2026-12-22T02:04:20Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
   "llmCallsThisRun": 0,
   "tokensSavedVsFullLlmPct": 100.0,
   "funnel": {
-    "rawCandidates": 74,
-    "dedupedFiltered": 14,
+    "rawCandidates": 76,
+    "dedupedFiltered": 16,
     "publishedSignals": 60,
-    "socialPosts": 27,
-    "historyArchive": 68,
-    "noiseReductionPct": 18.92,
+    "socialPosts": 28,
+    "historyArchive": 70,
+    "noiseReductionPct": 21.05,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 392.0
+    "avgSourceLatencyMs": 371.4
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1363,
-      "reliabilityScore": 97
+      "latencyMs": 1039,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 283,
+      "latencyMs": 220,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 619,
+      "latencyMs": 599,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 453,
+      "latencyMs": 604,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 20,
+      "latencyMs": 40,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 73,
+      "latencyMs": 69,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 6,
+      "latencyMs": 8,
       "reliabilityScore": 95
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1078,
+      "latencyMs": 1059,
       "reliabilityScore": 98
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 18,
+      "latencyMs": 60,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 7,
+      "latencyMs": 16,
       "reliabilityScore": 100
     }
   ],
@@ -156,36 +156,36 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1043.5,
-      "topScore": 2287,
-      "topTitle": "Not a great way for paying back what you learned from others"
+      "avgEngagement": 1218.75,
+      "topScore": 3285,
+      "topTitle": "Opus 5.6 and Sonnet 5.6"
     },
     {
       "platform": "Mastodon",
       "postCount": 3,
-      "avgEngagement": 980.0,
-      "topScore": 1218,
-      "topTitle": "How do you ensure that residents of your city are able to access up-to-date news from th"
+      "avgEngagement": 994.67,
+      "topScore": 2353,
+      "topTitle": "Last minute Christmas gift for the geologist in your life ..."
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 264.0,
-      "topScore": 548,
+      "avgEngagement": 271.67,
+      "topScore": 604,
       "topTitle": "坐在工位上，眼泪止不住"
     },
     {
       "platform": "Lobsters",
-      "postCount": 4,
-      "avgEngagement": 140.25,
-      "topScore": 260,
+      "postCount": 5,
+      "avgEngagement": 156.4,
+      "topScore": 297,
       "topTitle": "I want to write good documentation, how do I become a better technical writer?"
     },
     {
       "platform": "HuggingFace",
       "postCount": 6,
-      "avgEngagement": 8.33,
-      "topScore": 30,
+      "avgEngagement": 12.5,
+      "topScore": 40,
       "topTitle": "Privacy-Preserving Video Understanding with Small Vision-Language Models"
     }
   ],
@@ -193,82 +193,82 @@
     {
       "term": "physics",
       "docFreq": 56,
-      "weight": 192.19
+      "weight": 193.71
     },
     {
       "term": "world",
-      "docFreq": 39,
-      "weight": 169.9
+      "docFreq": 40,
+      "weight": 172.18
     },
     {
       "term": "arxiv",
       "docFreq": 130,
-      "weight": 156.56
+      "weight": 159.49
     },
     {
       "term": "rss",
       "docFreq": 46,
-      "weight": 149.7
+      "weight": 150.74
     },
     {
       "term": "vllm",
       "docFreq": 7,
-      "weight": 118.93
+      "weight": 119.32
     },
     {
       "term": "hardware",
       "docFreq": 16,
-      "weight": 113.7
+      "weight": 114.18
     },
     {
       "term": "robotics",
       "docFreq": 16,
-      "weight": 105.76
+      "weight": 106.22
     },
     {
       "term": "math",
       "docFreq": 14,
-      "weight": 96.93
+      "weight": 97.32
     },
     {
       "term": "abstract",
       "docFreq": 34,
-      "weight": 69.19
+      "weight": 69.6
     },
     {
       "term": "lean4",
       "docFreq": 8,
-      "weight": 65.6
+      "weight": 65.83
     },
     {
       "term": "leanprover",
       "docFreq": 8,
-      "weight": 65.6
+      "weight": 65.83
     },
     {
       "term": "announce",
       "docFreq": 33,
-      "weight": 64.38
+      "weight": 64.76
     },
     {
       "term": "type",
       "docFreq": 33,
-      "weight": 64.38
+      "weight": 64.76
     },
     {
       "term": "github",
       "docFreq": 12,
-      "weight": 64.07
+      "weight": 64.32
     },
     {
       "term": "astral",
       "docFreq": 9,
-      "weight": 60.32
+      "weight": 60.53
     },
     {
-      "term": "project",
-      "docFreq": 6,
-      "weight": 52.97
+      "term": "agent",
+      "docFreq": 7,
+      "weight": 54.55
     }
   ],
   "profileBenchmarks": [
@@ -284,7 +284,7 @@
       "estimatedMonthlyCostUsd": 0.0,
       "estimatedRunLatencySec": 1.8,
       "memoryFootprintMb": 18,
-      "noiseFilterPct": 18.92,
+      "noiseFilterPct": 21.05,
       "overallScore": 96,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": true,
@@ -321,7 +321,7 @@
       "estimatedMonthlyCostUsd": 0.45,
       "estimatedRunLatencySec": 5.5,
       "memoryFootprintMb": 24,
-      "noiseFilterPct": 18.92,
+      "noiseFilterPct": 21.05,
       "overallScore": 91,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": false,
@@ -358,7 +358,7 @@
       "estimatedMonthlyCostUsd": 8.5,
       "estimatedRunLatencySec": 42.0,
       "memoryFootprintMb": 680,
-      "noiseFilterPct": 18.92,
+      "noiseFilterPct": 21.05,
       "overallScore": 68,
       "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
       "isRecommendedDefault": false,
@@ -382,6 +382,6 @@
       ]
     }
   ],
-  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 18.9% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
-  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 18.9% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 21.1% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 21.1% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
 }
