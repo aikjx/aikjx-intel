@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-22T08:44:50Z",
+  "generatedAt": "2026-12-22T16:12:05Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
   "llmCallsThisRun": 0,
   "tokensSavedVsFullLlmPct": 100.0,
   "funnel": {
-    "rawCandidates": 68,
-    "dedupedFiltered": 8,
+    "rawCandidates": 66,
+    "dedupedFiltered": 6,
     "publishedSignals": 60,
     "socialPosts": 28,
-    "historyArchive": 72,
-    "noiseReductionPct": 11.76,
+    "historyArchive": 86,
+    "noiseReductionPct": 9.09,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 365.7
+    "avgSourceLatencyMs": 232.1
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1186,
-      "reliabilityScore": 98
+      "latencyMs": 731,
+      "reliabilityScore": 99
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 262,
+      "latencyMs": 268,
       "reliabilityScore": 100
     },
     {
@@ -38,91 +38,91 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 725,
-      "reliabilityScore": 99
+      "latencyMs": 60,
+      "reliabilityScore": 100
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 569,
+      "latencyMs": 577,
       "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.AI",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 0,
-      "latencyMs": 2,
-      "reliabilityScore": 95
+      "fetchedCount": 2,
+      "latencyMs": 65,
+      "reliabilityScore": 100
     },
     {
       "name": "arXiv math.GM",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 0,
-      "latencyMs": 45,
-      "reliabilityScore": 95
+      "fetchedCount": 2,
+      "latencyMs": 85,
+      "reliabilityScore": 100
     },
     {
       "name": "arXiv physics.gen-ph",
       "kind": "physics-rss",
       "status": "ok",
-      "fetchedCount": 0,
-      "latencyMs": 2,
-      "reliabilityScore": 95
+      "fetchedCount": 2,
+      "latencyMs": 10,
+      "reliabilityScore": 100
     },
     {
       "name": "Physics World",
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 861,
-      "reliabilityScore": 98
+      "latencyMs": 493,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 0,
-      "latencyMs": 3,
-      "reliabilityScore": 95
+      "fetchedCount": 2,
+      "latencyMs": 23,
+      "reliabilityScore": 100
     },
     {
       "name": "arXiv cs.AR (Hardware Architecture)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 0,
-      "latencyMs": 2,
-      "reliabilityScore": 95
+      "fetchedCount": 2,
+      "latencyMs": 9,
+      "reliabilityScore": 100
     }
   ],
   "domainDistribution": [
     {
       "key": "math-physics",
-      "count": 26,
-      "sharePct": 43.33
-    },
-    {
-      "key": "ai-infra",
-      "count": 12,
-      "sharePct": 20.0
+      "count": 25,
+      "sharePct": 41.67
     },
     {
       "key": "hardware",
-      "count": 9,
-      "sharePct": 15.0
+      "count": 11,
+      "sharePct": 18.33
     },
     {
       "key": "world-model",
-      "count": 9,
-      "sharePct": 15.0
+      "count": 11,
+      "sharePct": 18.33
+    },
+    {
+      "key": "ai-infra",
+      "count": 10,
+      "sharePct": 16.67
     },
     {
       "key": "open-source",
-      "count": 3,
-      "sharePct": 5.0
+      "count": 2,
+      "sharePct": 3.33
     },
     {
       "key": "frontend",
@@ -133,21 +133,21 @@
   "severityDistribution": [
     {
       "key": "paper",
-      "count": 43,
-      "sharePct": 71.67
+      "count": 49,
+      "sharePct": 81.67
     },
     {
       "key": "release",
-      "count": 10,
-      "sharePct": 16.67
-    },
-    {
-      "key": "security",
-      "count": 4,
-      "sharePct": 6.67
+      "count": 5,
+      "sharePct": 8.33
     },
     {
       "key": "breaking",
+      "count": 3,
+      "sharePct": 5.0
+    },
+    {
+      "key": "security",
       "count": 3,
       "sharePct": 5.0
     }
@@ -156,74 +156,69 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1538.38,
-      "topScore": 3687,
-      "topTitle": "Opus 5.6 and Sonnet 5.6"
+      "avgEngagement": 2283.88,
+      "topScore": 4005,
+      "topTitle": "\"I can't give you that tokenizer\""
     },
     {
       "platform": "Mastodon",
-      "postCount": 4,
-      "avgEngagement": 274.25,
-      "topScore": 482,
-      "topTitle": "You can remove a single tech company from existence. Either BAM it's insolvent, its shit"
+      "postCount": 3,
+      "avgEngagement": 575.0,
+      "topScore": 641,
+      "topTitle": "2027🤝 # NewYear"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 274.67,
-      "topScore": 462,
+      "avgEngagement": 314.67,
+      "topScore": 618,
       "topTitle": "年底最让人感动的 prompt"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 175.6,
-      "topScore": 331,
-      "topTitle": "I want to write good documentation, how do I become a better technical writer?"
+      "avgEngagement": 118.0,
+      "topScore": 225,
+      "topTitle": "Apple has a private CSS property to add Liquid Glass effects to web content"
     },
     {
       "platform": "HuggingFace",
-      "postCount": 5,
-      "avgEngagement": 108.0,
-      "topScore": 305,
-      "topTitle": "Self-Managing Agent Teams Achieve Collective Intelligence"
+      "postCount": 6,
+      "avgEngagement": 42.5,
+      "topScore": 175,
+      "topTitle": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality"
     }
   ],
   "topKeywords": [
     {
       "term": "physics",
-      "docFreq": 56,
-      "weight": 193.71
+      "docFreq": 58,
+      "weight": 197.55
     },
     {
       "term": "world",
-      "docFreq": 42,
-      "weight": 174.47
-    },
-    {
-      "term": "arxiv",
-      "docFreq": 130,
-      "weight": 159.49
+      "docFreq": 37,
+      "weight": 168.45
     },
     {
       "term": "rss",
-      "docFreq": 46,
-      "weight": 150.74
+      "docFreq": 51,
+      "weight": 156.81
     },
     {
-      "term": "vllm",
-      "docFreq": 7,
-      "weight": 119.32
+      "term": "arxiv",
+      "docFreq": 152,
+      "weight": 139.29
     },
     {
       "term": "hardware",
-      "docFreq": 16,
-      "weight": 114.18
+      "docFreq": 20,
+      "weight": 129.54
     },
     {
       "term": "robotics",
-      "docFreq": 16,
-      "weight": 106.22
+      "docFreq": 20,
+      "weight": 122.21
     },
     {
       "term": "math",
@@ -232,43 +227,48 @@
     },
     {
       "term": "abstract",
-      "docFreq": 34,
-      "weight": 69.6
-    },
-    {
-      "term": "lean4",
-      "docFreq": 8,
-      "weight": 65.83
-    },
-    {
-      "term": "leanprover",
-      "docFreq": 8,
-      "weight": 65.83
-    },
-    {
-      "term": "announce",
-      "docFreq": 33,
-      "weight": 64.76
+      "docFreq": 40,
+      "weight": 76.33
     },
     {
       "term": "type",
-      "docFreq": 33,
-      "weight": 64.76
+      "docFreq": 40,
+      "weight": 74.55
     },
     {
-      "term": "github",
-      "docFreq": 12,
-      "weight": 64.32
+      "term": "announce",
+      "docFreq": 39,
+      "weight": 70.19
     },
     {
-      "term": "astral",
-      "docFreq": 9,
-      "weight": 60.53
+      "term": "quantum",
+      "docFreq": 6,
+      "weight": 56.68
     },
     {
-      "term": "agent",
-      "docFreq": 8,
-      "weight": 59.25
+      "term": "first",
+      "docFreq": 14,
+      "weight": 52.83
+    },
+    {
+      "term": "agentic",
+      "docFreq": 7,
+      "weight": 51.14
+    },
+    {
+      "term": "graph",
+      "docFreq": 4,
+      "weight": 50.43
+    },
+    {
+      "term": "post",
+      "docFreq": 14,
+      "weight": 47.27
+    },
+    {
+      "term": "robots",
+      "docFreq": 7,
+      "weight": 44.32
     }
   ],
   "profileBenchmarks": [
@@ -284,7 +284,7 @@
       "estimatedMonthlyCostUsd": 0.0,
       "estimatedRunLatencySec": 1.8,
       "memoryFootprintMb": 18,
-      "noiseFilterPct": 11.76,
+      "noiseFilterPct": 9.09,
       "overallScore": 96,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": true,
@@ -321,7 +321,7 @@
       "estimatedMonthlyCostUsd": 0.45,
       "estimatedRunLatencySec": 5.5,
       "memoryFootprintMb": 24,
-      "noiseFilterPct": 11.76,
+      "noiseFilterPct": 9.09,
       "overallScore": 91,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": false,
@@ -358,7 +358,7 @@
       "estimatedMonthlyCostUsd": 8.5,
       "estimatedRunLatencySec": 42.0,
       "memoryFootprintMb": 680,
-      "noiseFilterPct": 11.76,
+      "noiseFilterPct": 9.09,
       "overallScore": 68,
       "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
       "isRecommendedDefault": false,
@@ -382,6 +382,6 @@
       ]
     }
   ],
-  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 11.8% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
-  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 11.8% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 9.1% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 9.1% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
 }
