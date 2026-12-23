@@ -4,72 +4,66 @@
     <title>AI科级星 (AIKJX.com) · Rust 高性能全域情报网</title>
     <link>https://aikjx.com</link>
     <description>每 10 分钟企业级自动搜集、SimHash 去重与可审计情报雷达</description>
-    <lastBuildDate>Wed, 23 Dec 2026 01:33:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:47:11 +0000</lastBuildDate>
     <item>
-      <title>[arXiv Hardware] Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory</title>
-      <link>https://arxiv.org/abs/2612.31869</link>
-      <guid isPermaLink="false">auto-54d3df93d643677c</guid>
-      <description>arXiv:2612.31869v1 Announce Type: new Abstract: Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with</description>
+      <title>[arXiv Hardware] We Can't Checkpoint the World: Stream-Aware Hyperdimensional Inference for Intermittent Computing</title>
+      <link>https://arxiv.org/abs/2612.35729</link>
+      <guid isPermaLink="false">auto-9e02ff023bf055eb</guid>
+      <description>arXiv:2612.35729v1 Announce Type: new Abstract: Batteryless devices that classify live sensor streams face a problem that checkpointing alone cannot solve: observations missed while the device is off can never be recovered. We present SHINE</description>
     </item>
     <item>
-      <title>[arXiv Hardware] Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs</title>
-      <link>https://arxiv.org/abs/2612.31724</link>
-      <guid isPermaLink="false">auto-56f0e3a582091f9f</guid>
-      <description>arXiv:2612.31724v1 Announce Type: new Abstract: In agentic coding workloads, execution alternates between a large language model (LLM) provider, which serves each LLM call, and a general-purpose CPU, which executes the harness (i.e., the so</description>
+      <title>[arXiv Hardware] RTA-SMA: Harnessing Ray Tracing Accelerators for Learned Speculative Memory Access in GPUs</title>
+      <link>https://arxiv.org/abs/2612.35546</link>
+      <guid isPermaLink="false">auto-3de126e6ccdbc578</guid>
+      <description>arXiv:2612.35546v1 Announce Type: new Abstract: GPU applications can be limited by memory accesses while leaving substantial bandwidth unused, because the requests that could use this bandwidth are exposed too late. Idle ray tracing acceler</description>
     </item>
     <item>
-      <title>[arXiv Robotics] AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies</title>
-      <link>https://arxiv.org/abs/2612.31402</link>
-      <guid isPermaLink="false">auto-8ff3ba4efe6061d4</guid>
-      <description>arXiv:2612.31402v1 Announce Type: new Abstract: Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\</description>
+      <title>[arXiv Robotics] Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution</title>
+      <link>https://arxiv.org/abs/2612.35640</link>
+      <guid isPermaLink="false">auto-fd9053cf110b7555</guid>
+      <description>arXiv:2612.35640v1 Announce Type: new Abstract: Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles </description>
     </item>
     <item>
-      <title>[arXiv Robotics] Social Robots and Loneliness: A Meta-Analysis</title>
-      <link>https://arxiv.org/abs/2612.31372</link>
-      <guid isPermaLink="false">auto-d933229412ebba84</guid>
-      <description>arXiv:2612.31372v1 Announce Type: new Abstract: Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies t</description>
+      <title>[arXiv Robotics] Scaling Reinforcement Learning in World Models for Generalist Embodied Agents</title>
+      <link>https://arxiv.org/abs/2612.35592</link>
+      <guid isPermaLink="false">auto-bb144de7a19bf8d5</guid>
+      <description>arXiv:2612.35592v1 Announce Type: new Abstract: We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified </description>
     </item>
     <item>
-      <title>[Physics World] No gel required: dry and stretchy material enables long-lasting wearable ultrasound</title>
-      <link>https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/</link>
-      <guid isPermaLink="false">auto-b204fe44e06252c0</guid>
-      <description>A liquid-free, soft and pliable elastomer maintains effective ultrasound coupling during prolonged drying and vigorous exercise The post No gel required: dry and stretchy material enables long-lasting wearable ultrasound appeared first on P</description>
+      <title>[arXiv Physics] An empirically constrained low density regime Covariant Modified Gravity: accurate rendering of galactic rotation curves and lensing resulting in present accelerated cosmological expansion</title>
+      <link>https://arxiv.org/abs/2609.20865</link>
+      <guid isPermaLink="false">auto-365632c56e572efc</guid>
+      <description>arXiv:2609.20865v3 Announce Type: replace Abstract: We present a covariant modified gravity theory calibrated to match all the galactic phenomenology usually attributed to dark matter in the low acceleration regime, including the flat rotat</description>
     </item>
     <item>
-      <title>[Physics World] Life-and-death meteorology: the true science behind the movie Pressure</title>
-      <link>https://physicsworld.com/a/life-and-death-meteorology-the-true-science-behind-the-movie-pressure/</link>
-      <guid isPermaLink="false">auto-567762119422dd0a</guid>
-      <description>Mike Follows delves into the history and science behind the events portrayed in the film Pressure The post Life-and-death meteorology: the true science behind the movie &lt;em&gt;Pressure&lt;/em&gt; appeared first on Physics World .</description>
+      <title>[arXiv Physics] Induced Couplings and Causal Bounds from Nondegenerate Dirac Lagrangians</title>
+      <link>https://arxiv.org/abs/2607.09738</link>
+      <guid isPermaLink="false">auto-65b6819c8067b94a</guid>
+      <description>arXiv:2607.09738v2 Announce Type: replace Abstract: The standard Dirac Lagrangian is linear in the field derivatives and therefore has a vanishing Hessian. We identify the minimal null deformations of this Lagrangian that make the covariant</description>
     </item>
     <item>
-      <title>[arXiv Physics] Autonomous Discovery of Quantum PDE Solvers by an Agentic AI Scientific Community</title>
-      <link>https://arxiv.org/abs/2612.32530</link>
-      <guid isPermaLink="false">auto-93d896560246162d</guid>
-      <description>arXiv:2612.32530v1 Announce Type: new Abstract: We show that an AI scientific community, a swarm of agentic virtual laboratories that write programs and interact under citation metrics, can autonomously design quantum circuits for the solut</description>
+      <title>[arXiv Math] Theorems Related to Fermat's Sums of Two Squares</title>
+      <link>https://arxiv.org/abs/2607.19420</link>
+      <guid isPermaLink="false">auto-eff8b091b57456fb</guid>
+      <description>arXiv:2607.19420v2 Announce Type: replace Abstract: In this paper, we study the factorization of sums of two squares X2 + Y2. We show the existence of linear and quadratic progressions on X that generate both factorizations and alternative </description>
     </item>
     <item>
-      <title>[arXiv Physics] Principles of Heisenberg's Matrix Mechanics</title>
-      <link>https://arxiv.org/abs/2612.31366</link>
-      <guid isPermaLink="false">auto-1f159fd650e0590a</guid>
-      <description>arXiv:2612.31366v1 Announce Type: new Abstract: Werner Heisenberg's landmark paper of July 1925 introduced matrix mechanics as a systematic approach to handling quantum effects. While the 'old' quantum theory -- developed primarily through </description>
+      <title>[arXiv Math] Bounds of triangular subnorms and their algorithms</title>
+      <link>https://arxiv.org/abs/2606.26131</link>
+      <guid isPermaLink="false">auto-5bab30b1f523a051</guid>
+      <description>arXiv:2606.26131v2 Announce Type: replace Abstract: This article deals with the upper and lower bounds of triangular subnorms generated by continuous, strictly decreasing additive generators. It first establishes necessary and sufficient co</description>
     </item>
     <item>
-      <title>[arXiv Math] Gap sets of two-generated numerical semigroups</title>
-      <link>https://arxiv.org/abs/2612.31890</link>
-      <guid isPermaLink="false">auto-14c14b5373dbea74</guid>
-      <description>arXiv:2612.31890v1 Announce Type: new Abstract: We provide an explicit description of the gap sets of numerical semigroups of embedding dimension two.</description>
+      <title>[arXiv cs.AI] CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents</title>
+      <link>https://arxiv.org/abs/2612.35695</link>
+      <guid isPermaLink="false">auto-0bd64c7c9a05f479</guid>
+      <description>arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. Fi</description>
     </item>
     <item>
-      <title>[arXiv Math] Piecewise-Regular Polar Curves with Puiseux-Type Cusps</title>
-      <link>https://arxiv.org/abs/2612.31888</link>
-      <guid isPermaLink="false">auto-cf7db47c1427d576</guid>
-      <description>arXiv:2612.31888v1 Announce Type: new Abstract: We develop a geometric and asymptotic framework for approximating the arc length of polar curves by inscribed polygonal lines. An exact representation of each polygonal segment is first obtain</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review</title>
-      <link>https://arxiv.org/abs/2612.31382</link>
-      <guid isPermaLink="false">auto-09626465bd3d2a87</guid>
-      <description>arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the dow</description>
+      <title>[arXiv cs.AI] Artificial Intelligence in Wargaming and the Future of Operational Planning</title>
+      <link>https://arxiv.org/abs/2612.35591</link>
+      <guid isPermaLink="false">auto-e52b8a0472f503a1</guid>
+      <description>arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that</description>
     </item>
     <item>
       <title>[arXiv cs.AI] AI-resistance of materials science: the ch\^ateau fort in the AI era</title>
@@ -78,58 +72,70 @@
       <description>arXiv:2612.31364v1 Announce Type: new Abstract: Artificial intelligence (AI) has achieved remarkable success across multiple academic fields, particularly in mathematics and other abstract disciplines. In experimental sciences such as mater</description>
     </item>
     <item>
-      <title>[arXiv Hardware] SuperFloat: A Parameter-Aware Numeric Format for Efficient Deep Learning Inference</title>
-      <link>https://arxiv.org/abs/2612.29673</link>
-      <guid isPermaLink="false">auto-3a36e494b1d563ad</guid>
-      <description>arXiv:2612.29673v1 Announce Type: new Abstract: Deep neural networks are typically trained and stored using floating point representations that provide far greater dynamic range than is required for the majority of model parameters. Neural </description>
+      <title>[arXiv cs.AI] Better Reviews, Busier Area Chairs: Why a Little Human Judgment Matters in AI-Assisted Review</title>
+      <link>https://arxiv.org/abs/2612.31382</link>
+      <guid isPermaLink="false">auto-09626465bd3d2a87</guid>
+      <description>arXiv:2612.31382v1 Announce Type: new Abstract: Growing submission volumes have intensified interest in AI-assisted peer review, but its benefits depend on the expert effort required to turn reviews into reliable decisions. We study the dow</description>
     </item>
     <item>
-      <title>[arXiv Hardware] Energy--reliability tradeoffs at the limits of CMOS voltage scaling</title>
-      <link>https://arxiv.org/abs/2612.29625</link>
-      <guid isPermaLink="false">auto-656523c429cbdd56</guid>
-      <description>arXiv:2612.29625v1 Announce Type: new Abstract: AI models may be able to efficiently correct for the errors introduced by ultra-low-voltage, \emph{reliably unreliable} digital processors: this work develops a complete physical theory of the</description>
+      <title>[arXiv Math] Piecewise-Regular Polar Curves with Puiseux-Type Cusps</title>
+      <link>https://arxiv.org/abs/2612.31888</link>
+      <guid isPermaLink="false">auto-cf7db47c1427d576</guid>
+      <description>arXiv:2612.31888v1 Announce Type: new Abstract: We develop a geometric and asymptotic framework for approximating the arc length of polar curves by inscribed polygonal lines. An exact representation of each polygonal segment is first obtain</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Hyper-Dynamic Robot Manipulation</title>
-      <link>https://arxiv.org/abs/2612.29536</link>
-      <guid isPermaLink="false">auto-8b40e5705454f9a1</guid>
-      <description>arXiv:2612.29536v1 Announce Type: new Abstract: Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these ta</description>
+      <title>[arXiv Math] Gap sets of two-generated numerical semigroups</title>
+      <link>https://arxiv.org/abs/2612.31890</link>
+      <guid isPermaLink="false">auto-14c14b5373dbea74</guid>
+      <description>arXiv:2612.31890v1 Announce Type: new Abstract: We provide an explicit description of the gap sets of numerical semigroups of embedding dimension two.</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Targeted Reinforcement Learning via Agentic Programmatic Exploration</title>
-      <link>https://arxiv.org/abs/2612.29497</link>
-      <guid isPermaLink="false">auto-1b78b923d09e4349</guid>
-      <description>arXiv:2612.29497v1 Announce Type: new Abstract: Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with e</description>
+      <title>[arXiv Physics] Principles of Heisenberg's Matrix Mechanics</title>
+      <link>https://arxiv.org/abs/2612.31366</link>
+      <guid isPermaLink="false">auto-1f159fd650e0590a</guid>
+      <description>arXiv:2612.31366v1 Announce Type: new Abstract: Werner Heisenberg's landmark paper of July 1925 introduced matrix mechanics as a systematic approach to handling quantum effects. While the 'old' quantum theory -- developed primarily through </description>
     </item>
     <item>
-      <title>[arXiv Math] Boundary phenomena for slow recurrences:finite and infinite critical sets</title>
-      <link>https://arxiv.org/abs/2611.05424</link>
-      <guid isPermaLink="false">auto-7f787f937e6ed990</guid>
-      <description>arXiv:2611.05424v3 Announce Type: replace Abstract: For a second-order recurrence with positive integral coefficients, the slow length of an integer is the largest index at which it can occur when the initial terms range over positive integ</description>
+      <title>[arXiv Physics] Autonomous Discovery of Quantum PDE Solvers by an Agentic AI Scientific Community</title>
+      <link>https://arxiv.org/abs/2612.32530</link>
+      <guid isPermaLink="false">auto-93d896560246162d</guid>
+      <description>arXiv:2612.32530v1 Announce Type: new Abstract: We show that an AI scientific community, a swarm of agentic virtual laboratories that write programs and interact under citation metrics, can autonomously design quantum circuits for the solut</description>
     </item>
     <item>
-      <title>[arXiv Math] A Divisor-Weighted Golomb Sequence: Zeta Asymptotics and Arithmetic Fluctuations</title>
-      <link>https://arxiv.org/abs/2610.03811</link>
-      <guid isPermaLink="false">auto-b878eef7f86914ed</guid>
-      <description>arXiv:2610.03811v2 Announce Type: replace Abstract: Let $A$ be the nondecreasing sequence in which each positive integer $m$ occurs $\sum_{d\mid m}A(d)$ times. Write $\zeta$ for the Riemann zeta function and put $$\varphi=(1+\sqrt5)/2,\quad</description>
+      <title>[Physics World] Life-and-death meteorology: the true science behind the movie Pressure</title>
+      <link>https://physicsworld.com/a/life-and-death-meteorology-the-true-science-behind-the-movie-pressure/</link>
+      <guid isPermaLink="false">auto-567762119422dd0a</guid>
+      <description>Mike Follows delves into the history and science behind the events portrayed in the film Pressure The post Life-and-death meteorology: the true science behind the movie &lt;em&gt;Pressure&lt;/em&gt; appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[arXiv cs.AI] NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use</title>
-      <link>https://arxiv.org/abs/2612.29645</link>
-      <guid isPermaLink="false">auto-6eebdd18f774c096</guid>
-      <description>arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's </description>
+      <title>[Physics World] No gel required: dry and stretchy material enables long-lasting wearable ultrasound</title>
+      <link>https://physicsworld.com/a/no-gel-required-dry-and-stretchy-material-enables-long-lasting-wearable-ultrasound/</link>
+      <guid isPermaLink="false">auto-b204fe44e06252c0</guid>
+      <description>A liquid-free, soft and pliable elastomer maintains effective ultrasound coupling during prolonged drying and vigorous exercise The post No gel required: dry and stretchy material enables long-lasting wearable ultrasound appeared first on P</description>
     </item>
     <item>
-      <title>[arXiv cs.AI] Consilient persona induction from observed behaviour for user simulation by language models</title>
-      <link>https://arxiv.org/abs/2612.29581</link>
-      <guid isPermaLink="false">auto-151f9586a9fc46b5</guid>
-      <description>arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. </description>
+      <title>[arXiv Robotics] Social Robots and Loneliness: A Meta-Analysis</title>
+      <link>https://arxiv.org/abs/2612.31372</link>
+      <guid isPermaLink="false">auto-d933229412ebba84</guid>
+      <description>arXiv:2612.31372v1 Announce Type: new Abstract: Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies t</description>
     </item>
     <item>
-      <title>[Physics World] Going underground: Korea&amp;#8217;s Yemilab bets on long-range strategy in astroparticle physics</title>
-      <link>https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/</link>
-      <guid isPermaLink="false">auto-c80b88290ed8e519</guid>
-      <description>What is the research mission at the Center for Underground Physics (CUP)? CUP focuses on what’s broadly termed Beyond Standard Model (BSM) physics. Put another way, ours is a fundamental science remit that aims to deepen understanding of th</description>
+      <title>[arXiv Robotics] AcrossWAM2.0: A Compact Adapter-Based Predictive Interface for Robot Policies</title>
+      <link>https://arxiv.org/abs/2612.31402</link>
+      <guid isPermaLink="false">auto-8ff3ba4efe6061d4</guid>
+      <description>arXiv:2612.31402v1 Announce Type: new Abstract: Lower future-feature prediction error does not by itself establish better closed-loop robot decisions. We study this distinction with WAM, which maps VLM-native representations to a fixed $64\</description>
+    </item>
+    <item>
+      <title>[arXiv Hardware] Demystifying the Microarchitectural Bottlenecks of Agentic Coding Workloads using Sisyphus: Characterization, Analysis, and Implications for Future CPUs</title>
+      <link>https://arxiv.org/abs/2612.31724</link>
+      <guid isPermaLink="false">auto-56f0e3a582091f9f</guid>
+      <description>arXiv:2612.31724v1 Announce Type: new Abstract: In agentic coding workloads, execution alternates between a large language model (LLM) provider, which serves each LLM call, and a general-purpose CPU, which executes the harness (i.e., the so</description>
+    </item>
+    <item>
+      <title>[arXiv Hardware] Characterizing Grouped-Query Attention on Bank-Level Processing-in-Memory</title>
+      <link>https://arxiv.org/abs/2612.31869</link>
+      <guid isPermaLink="false">auto-54d3df93d643677c</guid>
+      <description>arXiv:2612.31869v1 Announce Type: new Abstract: Bank-level processing-in-memory (PIM) accelerates the attention layers of large language model (LLM) inference by computing next to the DRAM banks, but existing PIM designs were evaluated with</description>
     </item>
     <item>
       <title>[Physics World] Neutron and X-ray imaging reveals new Jurassic reptile species</title>
@@ -138,52 +144,46 @@
       <description>156-million-year-old fossil initially thought to be a snake is actually an early freshwater animal that lived alongside dinosaurs The post Neutron and X-ray imaging reveals new Jurassic reptile species appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[Physics World] Festive physics: from the world&amp;#8217;s smallest Christmas tree to ultraviolet deer</title>
-      <link>https://physicsworld.com/a/festive-physics-from-the-worlds-smallest-christmas-tree-to-ultraviolet-deer/</link>
-      <guid isPermaLink="false">auto-751271def8a89512</guid>
-      <description>The latest research and stories about the holiday season The post Festive physics: from the world&amp;#8217;s smallest Christmas tree to ultraviolet deer appeared first on Physics World .</description>
+      <title>[Physics World] Going underground: Korea&amp;#8217;s Yemilab bets on long-range strategy in astroparticle physics</title>
+      <link>https://physicsworld.com/a/going-underground-koreas-yemilab-bets-on-long-range-strategy-in-astroparticle-physics/</link>
+      <guid isPermaLink="false">auto-c80b88290ed8e519</guid>
+      <description>What is the research mission at the Center for Underground Physics (CUP)? CUP focuses on what’s broadly termed Beyond Standard Model (BSM) physics. Put another way, ours is a fundamental science remit that aims to deepen understanding of th</description>
     </item>
     <item>
-      <title>[Physics World] Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions?</title>
-      <link>https://physicsworld.com/a/quiz-of-the-week-what-could-confirm-the-creation-of-a-quark-gluon-plasma-in-light-nuclei-collisions/</link>
-      <guid isPermaLink="false">auto-21e083d8f9ca5e53</guid>
-      <description>Have you been keeping up to date with physics news? Try our short quiz to find out The post Quiz of the week: what could confirm the creation of a quark–gluon plasma in light–nuclei collisions? appeared first on Physics World .</description>
+      <title>[arXiv cs.AI] Consilient persona induction from observed behaviour for user simulation by language models</title>
+      <link>https://arxiv.org/abs/2612.29581</link>
+      <guid isPermaLink="false">auto-151f9586a9fc46b5</guid>
+      <description>arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. </description>
     </item>
     <item>
-      <title>[arXiv Hardware] Yield-Aware I/O Planning for Hybrid-Bonded Chiplets</title>
-      <link>https://arxiv.org/abs/2612.27558</link>
-      <guid isPermaLink="false">auto-a288facd3ea4c33c</guid>
-      <description>arXiv:2612.27558v1 Announce Type: new Abstract: As semiconductor integration evolves toward 3D-stacked chiplet architectures with increasing numbers of individual dies, bonding yield has become a critical issue. This paper augments a bondin</description>
+      <title>[arXiv cs.AI] NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use</title>
+      <link>https://arxiv.org/abs/2612.29645</link>
+      <guid isPermaLink="false">auto-6eebdd18f774c096</guid>
+      <description>arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user's </description>
     </item>
     <item>
-      <title>[arXiv Hardware] Gx: Prefix-Coded Floating-Point Words with a Fitted Per-Tensor Precision Allocation</title>
-      <link>https://arxiv.org/abs/2612.27294</link>
-      <guid isPermaLink="false">auto-70df84a0bd1738e6</guid>
-      <description>arXiv:2612.27294v1 Announce Type: new Abstract: We describe Gx, a family of fixed-width number formats in which a canonical prefix code over the binades of a tensor sets how many mantissa bits each binade gets. A $W$-bit G word is a sign bi</description>
+      <title>[arXiv Math] A Divisor-Weighted Golomb Sequence: Zeta Asymptotics and Arithmetic Fluctuations</title>
+      <link>https://arxiv.org/abs/2610.03811</link>
+      <guid isPermaLink="false">auto-b878eef7f86914ed</guid>
+      <description>arXiv:2610.03811v2 Announce Type: replace Abstract: Let $A$ be the nondecreasing sequence in which each positive integer $m$ occurs $\sum_{d\mid m}A(d)$ times. Write $\zeta$ for the Riemann zeta function and put $$\varphi=(1+\sqrt5)/2,\quad</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Online Predictive Coding for Adaptive Shape Control of Soft Robots</title>
-      <link>https://arxiv.org/abs/2612.27250</link>
-      <guid isPermaLink="false">auto-e1595d335134cd9c</guid>
-      <description>arXiv:2612.27250v1 Announce Type: new Abstract: Soft robots are well suited to tasks requiring adaptability and safe interaction, but their compliance introduces nonlinear effects that make modeling difficult. Therefore, they are typically </description>
+      <title>[arXiv Math] Boundary phenomena for slow recurrences:finite and infinite critical sets</title>
+      <link>https://arxiv.org/abs/2611.05424</link>
+      <guid isPermaLink="false">auto-7f787f937e6ed990</guid>
+      <description>arXiv:2611.05424v3 Announce Type: replace Abstract: For a second-order recurrence with positive integral coefficients, the slow length of an integer is the largest index at which it can occur when the initial terms range over positive integ</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Offline Abstract World Model for Autonomous Racing from LiDAR</title>
-      <link>https://arxiv.org/abs/2612.27239</link>
-      <guid isPermaLink="false">auto-e01e621e9cd4b951</guid>
-      <description>arXiv:2612.27239v1 Announce Type: new Abstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which ca</description>
+      <title>[arXiv Robotics] Targeted Reinforcement Learning via Agentic Programmatic Exploration</title>
+      <link>https://arxiv.org/abs/2612.29497</link>
+      <guid isPermaLink="false">auto-1b78b923d09e4349</guid>
+      <description>arXiv:2612.29497v1 Announce Type: new Abstract: Long-horizon robot tasks demand diverse skills. Equipping LLM-based coding agents with deep reinforcement learning (RL) could enable hybrid skill libraries that combine modular programs with e</description>
     </item>
     <item>
-      <title>[arXiv Physics] Gauge theory of gravity from the principal bundle viewpoint</title>
-      <link>https://arxiv.org/abs/2612.11819</link>
-      <guid isPermaLink="false">auto-a9773165defd87d5</guid>
-      <description>arXiv:2612.11819v2 Announce Type: replace Abstract: The gauge structure of metric teleparallel gravity was recently analysed in Trautman's framework [JHEP 05 (2026) 182]. Contrary to an inference of that analysis, a frame field can be obtai</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Spectral Graph Uncertainty Principles via the Graph Fractional Fourier Transform</title>
-      <link>https://arxiv.org/abs/2607.06574</link>
-      <guid isPermaLink="false">auto-80cf49080e7b2ded</guid>
-      <description>arXiv:2607.06574v2 Announce Type: replace Abstract: This paper develops a graph fractional uncertainty principle in the graph fractional Fourier transform (GFRFT) domain. We introduce localization operators in the vertex domain and the grap</description>
+      <title>[arXiv Robotics] Hyper-Dynamic Robot Manipulation</title>
+      <link>https://arxiv.org/abs/2612.29536</link>
+      <guid isPermaLink="false">auto-8b40e5705454f9a1</guid>
+      <description>arXiv:2612.29536v1 Announce Type: new Abstract: Humans learn reactive skills like catching a ball in two parts: they first learn how a thrown ball flies, then practice moving their own hands to meet it. Getting robots to succeed at these ta</description>
     </item>
   </channel>
 </rss>
