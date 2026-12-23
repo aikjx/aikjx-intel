@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T21:29:01Z",
+  "generatedAt": "2026-12-23T01:33:38Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -10,11 +10,11 @@
     "dedupedFiltered": 17,
     "publishedSignals": 60,
     "socialPosts": 28,
-    "historyArchive": 89,
+    "historyArchive": 92,
     "noiseReductionPct": 22.08,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 294.8
+    "avgSourceLatencyMs": 363.8
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 888,
+      "latencyMs": 951,
       "reliabilityScore": 98
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 213,
+      "latencyMs": 216,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 591,
-      "reliabilityScore": 99
+      "latencyMs": 912,
+      "reliabilityScore": 98
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 502,
+      "latencyMs": 601,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 21,
+      "latencyMs": 45,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 25,
+      "latencyMs": 111,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 4,
+      "latencyMs": 8,
       "reliabilityScore": 100
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 688,
+      "latencyMs": 775,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 10,
+      "latencyMs": 11,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 6,
+      "latencyMs": 8,
       "reliabilityScore": 100
     }
   ],
@@ -103,11 +103,6 @@
       "key": "math-physics",
       "count": 25,
       "sharePct": 41.67
-    },
-    {
-      "key": "ai-infra",
-      "count": 11,
-      "sharePct": 18.33
     },
     {
       "key": "hardware",
@@ -120,12 +115,17 @@
       "sharePct": 18.33
     },
     {
-      "key": "frontend",
-      "count": 1,
-      "sharePct": 1.67
+      "key": "ai-infra",
+      "count": 10,
+      "sharePct": 16.67
     },
     {
       "key": "open-source",
+      "count": 2,
+      "sharePct": 3.33
+    },
+    {
+      "key": "frontend",
       "count": 1,
       "sharePct": 1.67
     }
@@ -156,44 +156,44 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1420.0,
-      "topScore": 2624,
-      "topTitle": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+      "avgEngagement": 1184.75,
+      "topScore": 2079,
+      "topTitle": "Starship Caught"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 665.75,
-      "topScore": 1126,
+      "avgEngagement": 769.75,
+      "topScore": 1803,
       "topTitle": "Before everyone starts posting their impressive achievements of 2026, here's a little ap"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 320.33,
-      "topScore": 622,
-      "topTitle": "年底最让人感动的 prompt"
+      "avgEngagement": 172.33,
+      "topScore": 336,
+      "topTitle": "告别 surge/clash 等，做了个 AI 时代的更好看好用的智能代理软件"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 171.8,
-      "topScore": 279,
+      "avgEngagement": 167.8,
+      "topScore": 284,
       "topTitle": "Apple has a private CSS property to add Liquid Glass effects to web content"
     },
     {
       "platform": "HuggingFace",
       "postCount": 5,
-      "avgEngagement": 4.0,
-      "topScore": 10,
+      "avgEngagement": 7.0,
+      "topScore": 25,
       "topTitle": "The Cost of Sounding Different: Accent Bias in Audio Language Models"
     }
   ],
   "topKeywords": [
     {
       "term": "physics",
-      "docFreq": 58,
-      "weight": 197.55
+      "docFreq": 59,
+      "weight": 197.99
     },
     {
       "term": "world",
@@ -221,11 +221,6 @@
       "weight": 122.21
     },
     {
-      "term": "vllm",
-      "docFreq": 5,
-      "weight": 99.82
-    },
-    {
       "term": "math",
       "docFreq": 14,
       "weight": 97.32
@@ -237,8 +232,8 @@
     },
     {
       "term": "type",
-      "docFreq": 41,
-      "weight": 75.29
+      "docFreq": 40,
+      "weight": 74.55
     },
     {
       "term": "announce",
@@ -266,9 +261,14 @@
       "weight": 50.43
     },
     {
-      "term": "project",
-      "docFreq": 5,
-      "weight": 44.36
+      "term": "language",
+      "docFreq": 11,
+      "weight": 48.06
+    },
+    {
+      "term": "models",
+      "docFreq": 11,
+      "weight": 48.06
     }
   ],
   "profileBenchmarks": [
