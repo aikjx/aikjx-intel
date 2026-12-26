@@ -38,6 +38,28 @@ class TestDailySync(unittest.TestCase):
         self.assertEqual(items[0]["publishedAt"], "2026-12-16")
         self.assertEqual(items[0]["_historyCategory"], "AI")
 
+    def test_parse_rss_rfc822_pubdate_uses_real_date(self) -> None:
+        src = {
+            "name": "Physics World",
+            "kind": "physics-rss",
+            "domain": "math-physics",
+            "historyCategory": "物理",
+            "project": "Physics World",
+            "url": "https://physicsworld.com/feed/",
+        }
+        rss = """<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><item>
+  <title>Quantum fluid spacetime</title>
+  <link>https://physicsworld.com/a/quantum-fluid-spacetime/</link>
+  <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+  <description>Could spacetime behave like a quantum fluid?</description>
+</item></channel></rss>
+"""
+        items = daily_sync.parse_feed_xml(rss, src)
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]["publishedAt"], "2026-12-17")
+        self.assertEqual(items[0]["severity"], "paper")
+
     def test_merge_deduplicates_and_strips_internal_keys(self) -> None:
         existing = [{"id": "1", "sourceUrl": "https://a.test/1", "title": "old"}]
         incoming = [

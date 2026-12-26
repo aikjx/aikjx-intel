@@ -279,6 +279,8 @@ pub fn parse_feed_items(
         };
         let published_at = if pub_raw.len() >= 10 && pub_raw.as_bytes()[4] == b'-' {
             pub_raw[..10].to_string()
+        } else if let Ok(parsed) = chrono::DateTime::parse_from_rfc2822(&pub_raw) {
+            parsed.format("%Y-%m-%d").to_string()
         } else {
             today.clone()
         };
@@ -847,4 +849,32 @@ fn xml_escape(s: &str) -> String {
         .replace('<', "&lt;")
         .replace('>', "&gt;")
         .replace('"', "&quot;")
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn parse_rss_rfc822_pubdate_uses_real_date() {
+        let src = FeedSourceSpec {
+            name: "Physics World",
+            kind: "physics-rss",
+            domain: "math-physics",
+            history_category: "物理",
+            project: "Physics World",
+            url: "https://physicsworld.com/feed/",
+        };
+        let xml = r#"<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"><channel><item>
+  <title>Quantum fluid spacetime</title>
+  <link>https://physicsworld.com/a/quantum-fluid-spacetime/</link>
+  <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+  <description>Could spacetime behave like a quantum fluid?</description>
+</item></channel></rss>"#;
+        let parsed = parse_feed_items(xml, &src, 5);
+        assert_eq!(parsed.len(), 1);
+        assert_eq!(parsed[0].0.published_at, "2026-12-17");
+        assert_eq!(parsed[0].1.date, "2026-12-17");
+    }
 }

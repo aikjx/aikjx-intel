@@ -180,7 +180,7 @@ def parse_feed_xml(xml_text: str, source: Dict[str, str], limit: int = 2) -> Lis
         title = (item.findtext("title") or "").strip()
         link = (item.findtext("link") or "").strip()
         desc = strip_html(item.findtext("description") or "")[:240]
-        pub = (item.findtext("pubDate") or "")[:16]
+        pub = (item.findtext("pubDate") or "").strip()
         date_str = _normalize_date(pub)
         if not title or not link:
             continue
@@ -189,9 +189,14 @@ def parse_feed_xml(xml_text: str, source: Dict[str, str], limit: int = 2) -> Lis
 
 
 def _normalize_date(raw: str) -> str:
+    import email.utils
+
     if re.match(r"^\d{4}-\d{2}-\d{2}", raw):
         return raw[:10]
-    return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
+    try:
+        return email.utils.parsedate_to_datetime(raw).astimezone(dt.timezone.utc).strftime("%Y-%m-%d")
+    except (TypeError, ValueError, IndexError):
+        return dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d")
 
 
 def _build_signal(
@@ -282,7 +287,7 @@ def fetch_url(url: str, timeout: int = 12) -> str:
 
 
 def merge_signals(
-    existing: List[Dict[str, Any]], incoming: List[Dict[str, Any]], max_items: int = 60
+    existing: List[Dict[str, Any]], incoming: List[Dict[str, Any]], max_items: int = 160
 ) -> Tuple[List[Dict[str, Any]], List[Dict[str, Any]], int]:
     seen_urls = {item.get("sourceUrl") for item in existing}
     seen_ids = {item.get("id") for item in existing}

@@ -136,6 +136,23 @@
     "alternatives": ["ChatGPT", "Claude", "Gemini"]
   },
   {
+    "id": "site-tripo3d",
+    "name": "Tripo Studio (Tripo 3D)",
+    "kind": "website",
+    "tagline": "AI 3D 模型创作与分享工作台，提供免费 3D 模型浏览、下载与 3D 打印资源",
+    "category": "ai-runtime",
+    "license": "商业服务",
+    "pricing": "以官网实时页面为准（含免费 3D 模型资源）",
+    "repo": "https://studio.tripo3d.ai/?utm_source=creator_invite&utm_medium=linkcopy&utm_campaign=referral_landing_page&invite_code=ZWQY0K&uid=4195112",
+    "starsLabel": "AI 3D 生成与模型社区",
+    "platforms": ["Web"],
+    "installCommand": "https://studio.tripo3d.ai/?utm_source=creator_invite&utm_medium=linkcopy&utm_campaign=referral_landing_page&invite_code=ZWQY0K&uid=4195112",
+    "quickStart": "通过带邀请码 ZWQY0K（uid=4195112）的链接进入 Tripo Studio，浏览/下载 3D 模型或在线生成 3D 资产；邀请奖励与额度规则以官方页面说明为准。",
+    "pros": ["在线 3D 模型工作台，无需本地部署即可体验", "提供大量免费 3D 模型资源，可用于 3D 打印与原型制作"],
+    "caveats": ["当前链接为带邀请码与 uid 的推广链接，注册前请自行核对官方条款与隐私政策", "模型授权范围、商用许可与生成质量以官网说明及实际导出结果为准"],
+    "alternatives": ["ComfyUI", "Meshy", "Rodin"]
+  },
+  {
     "id": "site-huggingface",
     "name": "Hugging Face",
     "kind": "website",

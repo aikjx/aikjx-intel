@@ -220,7 +220,7 @@ fn run_sync_cmd(
         store.upsert_history(&radar_out.added_history)?;
     }
 
-    let existing_signals = store.load_all_signals(60)?;
+    let existing_signals = store.load_all_signals(160)?;
     let hist_path = store.data_dir().join("history-2026-12.json");
     let mut existing_history: Vec<HistoryArchiveItem> = if hist_path.exists() {
         serde_json::from_str(&fs::read_to_string(&hist_path)?)?
