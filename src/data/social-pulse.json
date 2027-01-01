@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270101T142314Z",
-  "generatedAt": "2027-01-01T14:23:14Z",
+  "runId": "social-20270101T143321Z",
+  "generatedAt": "2027-01-01T14:33:21Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 43%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -75,60 +75,60 @@
       "id": "hn-51138528",
       "platform": "Hacker News",
       "title": "Grok 5",
-      "summary": "HN 首页热议（1095 赞 / 755 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1097 赞 / 759 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://spacexsi.com/news/grok-5",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2605,
+      "engagementScore": 2615,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51139671",
       "platform": "Hacker News",
       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "summary": "HN 首页热议（761 赞 / 559 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（765 赞 / 562 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51139671",
       "topic": "隐私、安全与合规治理",
-      "engagementScore": 1879,
+      "engagementScore": 1889,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（939 赞 / 239 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（943 赞 / 242 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1417,
+      "engagementScore": 1427,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51137492",
       "platform": "Hacker News",
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "summary": "HN 首页热议（763 赞 / 168 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（770 赞 / 168 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://thelastshelf.org/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1099,
+      "engagementScore": 1106,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51143884",
       "platform": "Hacker News",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "summary": "HN 首页热议（687 赞 / 155 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（700 赞 / 159 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://github.com/openai/codex/issues/71902",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 997,
+      "engagementScore": 1018,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51139409",
       "platform": "Hacker News",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "HN 首页热议（444 赞 / 272 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（448 赞 / 274 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51139409",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 988,
+      "engagementScore": 996,
       "publishedAt": "2026-12-31"
     },
     {
@@ -138,27 +138,27 @@
       "summary": "I am so relieved. 😅 # backup # database # fun # meme",
       "url": "https://floss.social/@ostechnix/117886110043037183",
       "topic": "软件工程与基础架构",
-      "engagementScore": 866,
+      "engagementScore": 917,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51137210",
       "platform": "Hacker News",
       "title": "Optimus Gen 3 plays soccer [video]",
-      "summary": "HN 首页热议（203 赞 / 276 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（207 赞 / 281 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "topic": "科技与效率泛谈",
-      "engagementScore": 755,
+      "engagementScore": 769,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51143406",
       "platform": "Hacker News",
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "summary": "HN 首页热议（319 赞 / 96 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（329 赞 / 99 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 511,
+      "engagementScore": 527,
       "publishedAt": "2027-01-01"
     },
     {
@@ -168,7 +168,7 @@
       "summary": "Happy New Year 2027! May your projects be fruitful, your path rich with hidden gems, and any bad dragons stay asleep all year long. # illustration # krita",
       "url": "https://framapiaf.org/@davidrevoy/117886893066350505",
       "topic": "科技与效率泛谈",
-      "engagementScore": 435,
+      "engagementScore": 479,
       "publishedAt": "2027-01-01"
     },
     {
@@ -178,7 +178,7 @@
       "summary": "To the VC employees who are doing research on Pixelfed, let me save you some time: still not for sale. Take your millions elsewhere, I'd rather be broke and be able to sleep at night, than sell out an",
       "url": "https://mastodon.social/@dansup/117886483385984393",
       "topic": "科技与效率泛谈",
-      "engagementScore": 379,
+      "engagementScore": 389,
       "publishedAt": "2027-01-01"
     },
     {
@@ -215,10 +215,10 @@
       "id": "lob-qudndk",
       "platform": "Lobsters",
       "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "summary": "Lobsters 硬核系统社区讨论（标签: cryptography, security，43 分 / 23 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: cryptography, security，43 分 / 24 评论）。",
       "url": "https://just-use-rsa-4096-and-stop-caring.com/",
       "topic": "隐私、安全与合规治理",
-      "engagementScore": 175,
+      "engagementScore": 177,
       "publishedAt": "2026-12-31"
     },
     {
@@ -228,7 +228,7 @@
       "summary": "今年 6,7 月份长期定时点炸全鸡或者炸全鸡加可乐套餐，有好几次漏可乐致电过去店员一开始不相信那我说查监控吧，核实后确实少了也不致歉轻飘飘一句反正你也经常点下次补你嘛，后续了解到因为我备注都是“需要番茄酱和吸管”，导致店员记住了我，我也就同意了。 后面看视频看到评论区有人说肯德基服务挺好的漏餐还会主",
       "url": "https://www.v2ex.com/t/1269250",
       "topic": "科技与效率泛谈",
-      "engagementScore": 108,
+      "engagementScore": 110,
       "publishedAt": "2027-01-01"
     },
     {
@@ -238,7 +238,7 @@
       "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a f",
       "url": "https://huggingface.co/papers/2612.51119",
       "topic": "软件工程与基础架构",
-      "engagementScore": 90,
+      "engagementScore": 95,
       "publishedAt": "2026-12-30"
     },
     {
@@ -248,7 +248,7 @@
       "summary": "当然，我知道其实他在搞广子，搞用户。 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用",
       "url": "https://www.v2ex.com/t/1269199",
       "topic": "科技与效率泛谈",
-      "engagementScore": 84,
+      "engagementScore": 86,
       "publishedAt": "2027-01-01"
     },
     {
@@ -268,7 +268,7 @@
       "summary": "用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。 后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.F",
       "url": "https://www.v2ex.com/t/1269231",
       "topic": "软件工程与基础架构",
-      "engagementScore": 56,
+      "engagementScore": 58,
       "publishedAt": "2027-01-01"
     },
     {
@@ -357,36 +357,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 878,
-      "note": "Rust 合规公开接口并发抓取成功（878ms）"
+      "latencyMs": 249,
+      "note": "Rust 合规公开接口并发抓取成功（249ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 159,
-      "note": "Rust 合规公开接口并发抓取成功（159ms）"
+      "latencyMs": 83,
+      "note": "Rust 合规公开接口并发抓取成功（83ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 485,
-      "note": "Rust 合规公开接口并发抓取成功（485ms）"
+      "latencyMs": 370,
+      "note": "Rust 合规公开接口并发抓取成功（370ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 84,
-      "note": "Rust 合规公开接口并发抓取成功（84ms）"
+      "latencyMs": 57,
+      "note": "Rust 合规公开接口并发抓取成功（57ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 3,
-      "latencyMs": 2442,
-      "note": "Rust 合规公开接口并发抓取成功（2442ms）"
+      "latencyMs": 895,
+      "note": "Rust 合规公开接口并发抓取成功（895ms）"
     }
   ]
 }

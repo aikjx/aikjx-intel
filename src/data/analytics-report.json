@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:23:17Z",
+  "generatedAt": "2027-01-01T14:33:22Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 11.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 375.1
+    "avgSourceLatencyMs": 226.5
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1088,
-      "reliabilityScore": 98
+      "latencyMs": 27,
+      "reliabilityScore": 100
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 290,
+      "latencyMs": 224,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 671,
+      "latencyMs": 530,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 602,
+      "latencyMs": 564,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 10,
+      "latencyMs": 5,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 36,
+      "latencyMs": 53,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 64,
+      "latencyMs": 54,
       "reliabilityScore": 100
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 949,
-      "reliabilityScore": 98
+      "latencyMs": 798,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 38,
+      "latencyMs": 6,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 3,
+      "latencyMs": 4,
       "reliabilityScore": 100
     }
   ],
@@ -171,36 +171,36 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1281.38,
-      "topScore": 2605,
+      "avgEngagement": 1293.38,
+      "topScore": 2615,
       "topTitle": "Grok 5"
     },
     {
       "platform": "Mastodon",
       "postCount": 3,
-      "avgEngagement": 560.0,
-      "topScore": 866,
+      "avgEngagement": 595.0,
+      "topScore": 917,
       "topTitle": "I am so relieved. 😅 # backup # database # fun # meme"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 131.2,
+      "avgEngagement": 131.6,
       "topScore": 223,
       "topTitle": "I send HTML email, and you probably should, too"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 91.0,
+      "avgEngagement": 92.0,
       "topScore": 202,
       "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
     {
       "platform": "HuggingFace",
       "postCount": 6,
-      "avgEngagement": 21.67,
-      "topScore": 90,
+      "avgEngagement": 22.5,
+      "topScore": 95,
       "topTitle": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"
     }
   ],
