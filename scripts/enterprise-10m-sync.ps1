@@ -1,60 +1,81 @@
 ﻿<#
 .SYNOPSIS
-  AI科级星 (AIKJX.com) 本地/VPS 企业级 10 分钟定时采集、校验、Git 归档与自动推送脚本
+  AI科级星 (AIKJX.com) 本地只读预览脚本（已降级：不写数据、不提交、不推送、不部署）
+.DESCRIPTION
+  治理调整（2027-01-01）：GitHub Actions（.github/workflows/daily-update.yml）是 AIKJX 数据的唯一写入者。
+  本脚本只做只读巡检：显示工作树状态与最近一次同步记录，避免并发写同一批生成物造成合并冲突。
+  采集与发布请通过 GitHub Actions 定时任务或手动 workflow_dispatch 触发。
 .EXAMPLE
-  # 单次执行（同步 + 校验 + 有新增才提交并推送）
+  # 单次只读巡检
   .\scripts\enterprise-10m-sync.ps1 -Once
 
-  # 每 10 分钟循环常驻运行
-  .\scripts\enterprise-10m-sync.ps1
+  # 每 10 分钟只读巡检（不写入任何数据）
+  .\scripts\enterprise-10m-sync.ps1 -IntervalMinutes 10
+
+  # 输出 JSON 便于脚本消费
+  .\scripts\enterprise-10m-sync.ps1 -Once -Json
 #>
 param(
   [int]$IntervalMinutes = 10,
   [switch]$Once,
-  [string]$Proxy = "http://127.0.0.1:7897"
+  [switch]$Json,
+  [string]$Proxy = ""
 )
 
 $ErrorActionPreference = "Stop"
 $RepoRoot = Split-Path -Parent $PSScriptRoot
 Set-Location $RepoRoot
 
-if ($Proxy -and -not $env:AIKJX_HTTP_PROXY) {
-  $env:AIKJX_HTTP_PROXY = $Proxy
-}
-
-function Invoke-SyncCycle {
+function Invoke-PreviewCycle {
   $ts = Get-Date -Format "yyyy-MM-dd HH:mm:ss"
-  Write-Host "[$ts] 启动 AI科级星 Rust 企业级采集周期..."
-  cargo test --workspace --offline
-  cargo run --release --offline -p aikjx-cli -- sync --profile zero-token
-  pnpm run test
-
-  git add src/data/radar.json src/data/history-2026-12.json src/data/sync-status.json src/data/audit-log.json src/data/audit-log.ndjson src/data/social-pulse.json src/data/compliance-report.json src/data/analytics-report.json public/rss.xml
-  $staged = git diff --cached --name-only
-  if ($staged) {
-    $msg = "chore(radar): 10m enterprise sync ($(Get-Date -Format 'yyyy-MM-dd HH:mm'))"
-    git commit -m $msg
-    if ($Proxy) {
-      git -c "http.proxy=$Proxy" push origin main
-    } else {
-      git push origin main
+  $statusPath = Join-Path $RepoRoot "src/data/sync-status.json"
+  $status = $null
+  if (Test-Path -LiteralPath $statusPath) {
+    try {
+      $status = Get-Content -LiteralPath $statusPath -Raw -Encoding UTF8 | ConvertFrom-Json
+    } catch {
+      $status = $null
     }
-    Write-Host "[$ts] 已归档并推送至 GitHub。"
+  }
+  $changes = @(git status --short 2>$null)
+  $report = [ordered]@{
+    checkedAt = $ts
+    mode = "read-only-preview"
+    singleWriter = "GitHub Actions (.github/workflows/daily-update.yml)"
+    lastRunAt = if ($status) { $status.lastRunAt } else { $null }
+    lastRunId = if ($status) { $status.runId } else { $null }
+    dirtyFiles = $changes.Count
+    dirtyList = $changes
+  }
+  if ($Json) {
+    $report | ConvertTo-Json -Depth 4
+    return
+  }
+  Write-Host "[$ts] AIKJX 只读巡检（本脚本不写入数据、不提交、不推送、不部署）"
+  Write-Host "  唯一写入者: GitHub Actions (.github/workflows/daily-update.yml)"
+  if ($status) {
+    Write-Host "  最近同步: runId=$($status.runId) lastRunAt=$($status.lastRunAt)"
   } else {
-    Write-Host "[$ts] 无数据变更，跳过 Git 提交。"
+    Write-Host "  最近同步: 未找到 src/data/sync-status.json"
+  }
+  if ($changes.Count -gt 0) {
+    Write-Host "  本地未提交改动($($changes.Count)):"
+    $changes | ForEach-Object { Write-Host "    $_" }
+  } else {
+    Write-Host "  本地工作树干净"
   }
 }
 
 if ($Once) {
-  Invoke-SyncCycle
+  Invoke-PreviewCycle
   exit 0
 }
 
 while ($true) {
   try {
-    Invoke-SyncCycle
+    Invoke-PreviewCycle
   } catch {
-    Write-Warning "本轮同步异常（将在下个 10 分钟周期重试）: $_"
+    Write-Warning "只读巡检异常（将在下个周期重试）: $_"
   }
   Start-Sleep -Seconds ($IntervalMinutes * 60)
 }
