@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270101T133333Z",
-  "generatedAt": "2027-01-01T13:33:33Z",
+  "runId": "social-20270101T134313Z",
+  "generatedAt": "2027-01-01T13:43:13Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 46%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -58,8 +58,8 @@
     },
     {
       "topic": "隐私、安全与合规治理",
-      "count": 2,
-      "sharePct": 7,
+      "count": 3,
+      "sharePct": 11,
       "takeaway": "零日漏洞披露机制、后量子/基础密码学性能、供应链锁版本与开源许可证审计持续成为高热焦点。",
       "keywords": [
         "Tell",
@@ -68,17 +68,6 @@
         "Sysadmins",
         "Just"
       ]
-    },
-    {
-      "topic": "AI 硬件、芯片与算力基建",
-      "count": 1,
-      "sharePct": 4,
-      "takeaway": "出口管制与 HBM/CoWoS 封装瓶颈倒逼云厂商加码自研 ASIC 与异构推理栈，光子互连与新材料成为突破口。",
-      "keywords": [
-        "NetBSD",
-        "hardware",
-        "acceleration"
-      ]
     }
   ],
   "posts": [
@@ -86,60 +75,60 @@
       "id": "hn-51138528",
       "platform": "Hacker News",
       "title": "Grok 5",
-      "summary": "HN 首页热议（1074 赞 / 747 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1075 赞 / 750 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://spacexsi.com/news/grok-5",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2568,
+      "engagementScore": 2575,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51139671",
       "platform": "Hacker News",
       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
-      "summary": "HN 首页热议（734 赞 / 541 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（737 赞 / 547 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51139671",
       "topic": "隐私、安全与合规治理",
-      "engagementScore": 1816,
+      "engagementScore": 1831,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（925 赞 / 233 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（928 赞 / 234 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1391,
+      "engagementScore": 1396,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51137492",
       "platform": "Hacker News",
       "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
-      "summary": "HN 首页热议（715 赞 / 160 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（725 赞 / 162 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://thelastshelf.org/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1035,
+      "engagementScore": 1049,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51139409",
       "platform": "Hacker News",
       "title": "Ask HN: Good alternatives to Claude?",
-      "summary": "HN 首页热议（424 赞 / 259 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（425 赞 / 262 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51139409",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 942,
+      "engagementScore": 949,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51143884",
       "platform": "Hacker News",
       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
-      "summary": "HN 首页热议（603 赞 / 141 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（626 赞 / 143 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://github.com/openai/codex/issues/71902",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 885,
+      "engagementScore": 912,
       "publishedAt": "2027-01-01"
     },
     {
@@ -149,17 +138,17 @@
       "summary": "this is how AI announcements feel like to me tbh",
       "url": "https://tech.lgbt/@ShadowJonathan/117886017720688891",
       "topic": "科技与效率泛谈",
-      "engagementScore": 699,
+      "engagementScore": 741,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51137210",
       "platform": "Hacker News",
       "title": "Optimus Gen 3 plays soccer [video]",
-      "summary": "HN 首页热议（194 赞 / 240 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（196 赞 / 247 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
       "topic": "科技与效率泛谈",
-      "engagementScore": 674,
+      "engagementScore": 690,
       "publishedAt": "2026-12-31"
     },
     {
@@ -169,17 +158,17 @@
       "summary": "I am so relieved. 😅 # backup # database # fun # meme",
       "url": "https://floss.social/@ostechnix/117886110043037183",
       "topic": "软件工程与基础架构",
-      "engagementScore": 633,
+      "engagementScore": 674,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51143406",
       "platform": "Hacker News",
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
-      "summary": "HN 首页热议（279 赞 / 88 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（289 赞 / 89 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 455,
+      "engagementScore": 467,
       "publishedAt": "2027-01-01"
     },
     {
@@ -189,17 +178,17 @@
       "summary": "To the VC employees who are doing research on Pixelfed, let me save you some time: still not for sale. Take your millions elsewhere, I'd rather be broke and be able to sleep at night, than sell out an",
       "url": "https://mastodon.social/@dansup/117886483385984393",
       "topic": "科技与效率泛谈",
-      "engagementScore": 287,
+      "engagementScore": 307,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "lob-xgv2np",
       "platform": "Lobsters",
       "title": "I send HTML email, and you probably should, too",
-      "summary": "Lobsters 硬核系统社区讨论（标签: a11y, email, unix，45 分 / 41 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: a11y, email, unix，45 分 / 42 评论）。",
       "url": "https://roblillack.net/write-html-email",
       "topic": "科技与效率泛谈",
-      "engagementScore": 217,
+      "engagementScore": 219,
       "publishedAt": "2026-12-31"
     },
     {
@@ -209,7 +198,7 @@
       "summary": "🧵 A new year's tale of coincidence? A few days ago, I stumbled across this 1920s hat box, complete with top hat, key & original polishing pad. Finding vintage hats in such perfect condition, especiall",
       "url": "https://mastodon.social/@Richard_Littler/117886414847625616",
       "topic": "科技与效率泛谈",
-      "engagementScore": 189,
+      "engagementScore": 213,
       "publishedAt": "2027-01-01"
     },
     {
@@ -223,6 +212,16 @@
       "publishedAt": "2026-12-31"
     },
     {
+      "id": "lob-qudndk",
+      "platform": "Lobsters",
+      "title": "Sysadmins: Just use RSA-4096 and stop caring",
+      "summary": "Lobsters 硬核系统社区讨论（标签: cryptography, security，43 分 / 21 评论）。",
+      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
+      "topic": "隐私、安全与合规治理",
+      "engagementScore": 171,
+      "publishedAt": "2026-12-31"
+    },
+    {
       "id": "v2-1269262",
       "platform": "V2EX",
       "title": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！",
@@ -233,33 +232,13 @@
       "publishedAt": "2027-01-01"
     },
     {
-      "id": "lob-qudndk",
-      "platform": "Lobsters",
-      "title": "Sysadmins: Just use RSA-4096 and stop caring",
-      "summary": "Lobsters 硬核系统社区讨论（标签: cryptography, security，42 分 / 21 评论）。",
-      "url": "https://just-use-rsa-4096-and-stop-caring.com/",
-      "topic": "隐私、安全与合规治理",
-      "engagementScore": 168,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "lob-3lymhc",
-      "platform": "Lobsters",
-      "title": "NetBSD with hardware 3d acceleration is working on the Wii U",
-      "summary": "Lobsters 硬核系统社区讨论（标签: graphics, netbsd，35 分 / 4 评论）。",
-      "url": "https://mstdn.ca/@jmcneill/117878391142282560",
-      "topic": "AI 硬件、芯片与算力基建",
-      "engagementScore": 113,
-      "publishedAt": "2026-12-31"
-    },
-    {
       "id": "v2-1269250",
       "platform": "V2EX",
       "title": "下单近 200 次肯德基外送在今年最后一天被拉黑",
       "summary": "今年 6,7 月份长期定时点炸全鸡或者炸全鸡加可乐套餐，有好几次漏可乐致电过去店员一开始不相信那我说查监控吧，核实后确实少了也不致歉轻飘飘一句反正你也经常点下次补你嘛，后续了解到因为我备注都是“需要番茄酱和吸管”，导致店员记住了我，我也就同意了。 后面看视频看到评论区有人说肯德基服务挺好的漏餐还会主",
       "url": "https://www.v2ex.com/t/1269250",
       "topic": "科技与效率泛谈",
-      "engagementScore": 102,
+      "engagementScore": 104,
       "publishedAt": "2027-01-01"
     },
     {
@@ -310,6 +289,16 @@
       "url": "https://www.v2ex.com/t/1269206",
       "topic": "AI Agent 与编程自治",
       "engagementScore": 38,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "lob-qythxe",
+      "platform": "Lobsters",
+      "title": "Keeping SSH keys off my laptop",
+      "summary": "Lobsters 硬核系统社区讨论（标签: security，7 分 / 7 评论）。",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "topic": "隐私、安全与合规治理",
+      "engagementScore": 35,
       "publishedAt": "2027-01-01"
     },
     {
@@ -368,36 +357,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 334,
-      "note": "Rust 合规公开接口并发抓取成功（334ms）"
+      "latencyMs": 813,
+      "note": "Rust 合规公开接口并发抓取成功（813ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 124,
-      "note": "Rust 合规公开接口并发抓取成功（124ms）"
+      "latencyMs": 73,
+      "note": "Rust 合规公开接口并发抓取成功（73ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 616,
-      "note": "Rust 合规公开接口并发抓取成功（616ms）"
+      "latencyMs": 615,
+      "note": "Rust 合规公开接口并发抓取成功（615ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 169,
-      "note": "Rust 合规公开接口并发抓取成功（169ms）"
+      "latencyMs": 79,
+      "note": "Rust 合规公开接口并发抓取成功（79ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 2090,
-      "note": "Rust 合规公开接口并发抓取成功（2090ms）"
+      "latencyMs": 3148,
+      "note": "Rust 合规公开接口并发抓取成功（3148ms）"
     }
   ]
 }
