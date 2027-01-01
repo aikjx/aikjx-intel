@@ -1,22 +1,12 @@
 {
-<<<<<<< HEAD
   "checkedAt": "2026-12-26T04:15:13Z",
   "passed": true,
   "datasetSha256": "0cbb80b54fe9cd118aa8a3177978619e6ea2134c5036d03d4fc1cce162220d14",
-=======
-  "checkedAt": "2026-12-23T07:47:11Z",
-  "passed": true,
-  "datasetSha256": "751d057f30326e4a7954531e359a647b311a170b29383ba2c3c759189c3b187d",
->>>>>>> 4e5a580a1011999d46c810f8e55a08ab5506c0e3
   "checks": [
     {
       "name": "公开信源与 HTTPS 合规校验 (Rust)",
       "passed": true,
-<<<<<<< HEAD
       "detail": "已核验 329 个公开来源链接，全部符合 HTTPS 公开可访问策略"
-=======
-      "detail": "已核验 214 个公开来源链接，全部符合 HTTPS 公开可访问策略"
->>>>>>> 4e5a580a1011999d46c810f8e55a08ab5506c0e3
     },
     {
       "name": "Aho-Corasick PII 与密钥防泄漏扫描 (Rust)",
