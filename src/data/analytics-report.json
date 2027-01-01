@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:12:39Z",
+  "generatedAt": "2027-01-01T14:23:17Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 11.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 230.0
+    "avgSourceLatencyMs": 375.1
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 215,
-      "reliabilityScore": 100
+      "latencyMs": 1088,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 202,
+      "latencyMs": 290,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 187,
-      "reliabilityScore": 100
+      "latencyMs": 671,
+      "reliabilityScore": 99
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 572,
+      "latencyMs": 602,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 76,
+      "latencyMs": 10,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 132,
+      "latencyMs": 36,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 15,
+      "latencyMs": 64,
       "reliabilityScore": 100
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 871,
+      "latencyMs": 949,
       "reliabilityScore": 98
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 16,
+      "latencyMs": 38,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 14,
+      "latencyMs": 3,
       "reliabilityScore": 100
     }
   ],
@@ -171,29 +171,29 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1264.75,
-      "topScore": 2599,
+      "avgEngagement": 1281.38,
+      "topScore": 2605,
       "topTitle": "Grok 5"
     },
     {
       "platform": "Mastodon",
       "postCount": 3,
-      "avgEngagement": 513.33,
-      "topScore": 832,
+      "avgEngagement": 560.0,
+      "topScore": 866,
       "topTitle": "I am so relieved. 😅 # backup # database # fun # meme"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 130.0,
+      "avgEngagement": 131.2,
       "topScore": 223,
       "topTitle": "I send HTML email, and you probably should, too"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 89.67,
-      "topScore": 196,
+      "avgEngagement": 91.0,
+      "topScore": 202,
       "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
     {
