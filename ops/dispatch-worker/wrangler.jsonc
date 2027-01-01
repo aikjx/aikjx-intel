@@ -1,0 +1,17 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aikjx-dispatch",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "triggers": {
+    "crons": ["*/10 * * * *"]
+  },
+  "vars": {
+    "GITHUB_REPO": "aikjx/aikjx-intel",
+    "WORKFLOW_FILE": "daily-update.yml",
+    "GITHUB_REF": "main"
+  },
+  "observability": {
+    "enabled": true
+  }
+}
