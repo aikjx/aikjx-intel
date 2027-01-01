@@ -1,113 +1,113 @@
 {
-  "runId": "rust-20261226T041510Z",
-  "lastRunAt": "2026-12-26T04:15:10Z",
+  "runId": "rust-20270101T120212Z",
+  "lastRunAt": "2027-01-01T12:02:12Z",
   "scheduleInterval": "每 10 分钟自动巡检 (Rust 并行引擎)",
   "mode": "auto-rss",
   "executionReady": true,
-  "totalSignals": 141,
-  "addedCount": 7,
-  "dedupedCount": 6,
-  "summaryNote": "Rust 并行引擎本轮巡检完成：新增 7 条，SimHash/URL 去重 6 条，错误 0 个信源。",
+  "totalSignals": 154,
+  "addedCount": 13,
+  "dedupedCount": 7,
+  "summaryNote": "Rust 并行引擎本轮巡检完成：新增 13 条，SimHash/URL 去重 7 条，错误 0 个信源。",
   "sources": [
     {
       "name": "vLLM Releases",
       "kind": "github-releases",
-      "status": "circuit-open",
-      "fetchedCount": 0,
-      "latencyMs": 0,
-      "consecutiveErrors": 3,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "连续失败 3 次已熔断（可加 --reset-circuit 重置）"
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 212,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（212ms）"
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 362,
+      "latencyMs": 228,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（362ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（228ms）"
     },
     {
       "name": "uv Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1257,
+      "latencyMs": 211,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（1257ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（211ms）"
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1089,
+      "latencyMs": 526,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（1089ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（526ms）"
     },
     {
       "name": "arXiv cs.AI",
       "kind": "arxiv-rss",
-      "status": "circuit-open",
-      "fetchedCount": 0,
-      "latencyMs": 0,
-      "consecutiveErrors": 3,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "连续失败 3 次已熔断（可加 --reset-circuit 重置）"
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 73,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（73ms）"
     },
     {
       "name": "arXiv math.GM",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 697,
+      "latencyMs": 118,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（697ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（118ms）"
     },
     {
       "name": "arXiv physics.gen-ph",
       "kind": "physics-rss",
       "status": "ok",
-      "fetchedCount": 1,
-      "latencyMs": 553,
+      "fetchedCount": 2,
+      "latencyMs": 15,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（553ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（15ms）"
     },
     {
       "name": "Physics World",
       "kind": "physics-rss",
-      "status": "circuit-open",
-      "fetchedCount": 0,
-      "latencyMs": 0,
-      "consecutiveErrors": 3,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "连续失败 3 次已熔断（可加 --reset-circuit 重置）"
+      "status": "ok",
+      "fetchedCount": 2,
+      "latencyMs": 700,
+      "consecutiveErrors": 0,
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（700ms）"
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 773,
+      "latencyMs": 16,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（773ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（16ms）"
     },
     {
       "name": "arXiv cs.AR (Hardware Architecture)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 445,
+      "latencyMs": 14,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2026-12-26T04:15:10Z",
-      "note": "Rust 并发抓取成功（445ms）"
+      "lastCheckedAt": "2027-01-01T12:02:12Z",
+      "note": "Rust 并发抓取成功（14ms）"
     }
   ]
 }
