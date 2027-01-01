@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T17:02:53Z",
+  "generatedAt": "2027-01-01T21:03:09Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -9,12 +9,12 @@
     "rawCandidates": 174,
     "dedupedFiltered": 20,
     "publishedSignals": 154,
-    "socialPosts": 19,
+    "socialPosts": 21,
     "historyArchive": 151,
     "noiseReductionPct": 11.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 231.9
+    "avgSourceLatencyMs": 238.3
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 80,
+      "latencyMs": 138,
       "reliabilityScore": 100
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 202,
+      "latencyMs": 208,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 612,
+      "latencyMs": 603,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 612,
+      "latencyMs": 554,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 15,
+      "latencyMs": 20,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 138,
+      "latencyMs": 28,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 6,
+      "latencyMs": 25,
       "reliabilityScore": 100
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 623,
+      "latencyMs": 799,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 24,
+      "latencyMs": 6,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 7,
+      "latencyMs": 2,
       "reliabilityScore": 100
     }
   ],
@@ -170,113 +170,113 @@
   "platformAnalytics": [
     {
       "platform": "Mastodon",
-      "postCount": 2,
-      "avgEngagement": 849.0,
-      "topScore": 1315,
-      "topTitle": "Happy New Year 2027! May your projects be fruitful, your path rich with hidden gems, and"
+      "postCount": 4,
+      "avgEngagement": 746.25,
+      "topScore": 1070,
+      "topTitle": "Using open source desktop software in 2017: \"Wow, this shit looks fifteen years old (der"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 166.4,
-      "topScore": 261,
+      "avgEngagement": 134.2,
+      "topScore": 318,
       "topTitle": "The Mac I Want is Linux"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 104.33,
-      "topScore": 260,
+      "avgEngagement": 108.33,
+      "topScore": 272,
       "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
     {
       "platform": "HuggingFace",
       "postCount": 6,
-      "avgEngagement": 21.67,
-      "topScore": 95,
-      "topTitle": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers"
+      "avgEngagement": 13.33,
+      "topScore": 45,
+      "topTitle": "MetaEnv: Learning to Build an Agent-Native World"
     }
   ],
   "topKeywords": [
     {
       "term": "physics",
       "docFreq": 112,
-      "weight": 398.0
+      "weight": 401.18
     },
     {
       "term": "rss",
       "docFreq": 129,
-      "weight": 333.21
+      "weight": 336.16
+    },
+    {
+      "term": "world",
+      "docFreq": 75,
+      "weight": 325.64
     },
     {
       "term": "robotics",
       "docFreq": 66,
-      "weight": 322.47
-    },
-    {
-      "term": "world",
-      "docFreq": 74,
-      "weight": 322.27
+      "weight": 324.36
     },
     {
       "term": "hardware",
-      "docFreq": 54,
-      "weight": 299.09
+      "docFreq": 53,
+      "weight": 298.87
     },
     {
       "term": "vllm",
       "docFreq": 11,
-      "weight": 202.08
+      "weight": 202.71
     },
     {
       "term": "math",
       "docFreq": 24,
-      "weight": 176.41
+      "weight": 177.1
     },
     {
       "term": "arxiv",
       "docFreq": 387,
-      "weight": 160.22
-    },
-    {
-      "term": "language",
-      "docFreq": 38,
-      "weight": 149.73
+      "weight": 169.47
     },
     {
       "term": "type",
       "docFreq": 76,
-      "weight": 148.85
+      "weight": 149.79
+    },
+    {
+      "term": "language",
+      "docFreq": 37,
+      "weight": 146.91
     },
     {
       "term": "models",
-      "docFreq": 39,
-      "weight": 145.74
+      "docFreq": 38,
+      "weight": 142.89
     },
     {
       "term": "abstract",
       "docFreq": 74,
-      "weight": 139.96
+      "weight": 140.83
     },
     {
       "term": "announce",
       "docFreq": 73,
-      "weight": 135.41
+      "weight": 136.25
     },
     {
       "term": "agent",
-      "docFreq": 18,
-      "weight": 125.37
+      "docFreq": 20,
+      "weight": 134.42
     },
     {
       "term": "agents",
       "docFreq": 22,
-      "weight": 120.94
+      "weight": 121.4
     },
     {
       "term": "llm",
-      "docFreq": 19,
-      "weight": 120.21
+      "docFreq": 18,
+      "weight": 116.14
     }
   ],
   "profileBenchmarks": [
