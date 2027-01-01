@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T14:52:44Z",
+  "generatedAt": "2027-01-01T15:03:22Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 11.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 187.3
+    "avgSourceLatencyMs": 201.6
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 28,
+      "latencyMs": 26,
       "reliabilityScore": 100
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 208,
+      "latencyMs": 206,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 506,
+      "latencyMs": 459,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 446,
+      "latencyMs": 479,
       "reliabilityScore": 99
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 54,
+      "latencyMs": 56,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 50,
+      "latencyMs": 58,
       "reliabilityScore": 100
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 564,
+      "latencyMs": 716,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 11,
+      "latencyMs": 8,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1,
+      "latencyMs": 3,
       "reliabilityScore": 100
     }
   ],
@@ -171,29 +171,29 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1319.5,
-      "topScore": 2640,
+      "avgEngagement": 1325.63,
+      "topScore": 2650,
       "topTitle": "Grok 5"
     },
     {
       "platform": "Mastodon",
       "postCount": 3,
-      "avgEngagement": 682.0,
-      "topScore": 981,
+      "avgEngagement": 733.33,
+      "topScore": 1008,
       "topTitle": "I am so relieved. 😅 # backup # database # fun # meme"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 134.0,
+      "avgEngagement": 151.4,
       "topScore": 225,
       "topTitle": "I send HTML email, and you probably should, too"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 95.33,
-      "topScore": 218,
+      "avgEngagement": 95.67,
+      "topScore": 220,
       "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
     {
@@ -227,8 +227,8 @@
     },
     {
       "term": "hardware",
-      "docFreq": 53,
-      "weight": 304.21
+      "docFreq": 54,
+      "weight": 306.1
     },
     {
       "term": "vllm",
