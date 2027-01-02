@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T07:13:08Z",
+  "generatedAt": "2027-01-02T07:23:20Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 367.0
+    "avgSourceLatencyMs": 345.8
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1034,
+      "latencyMs": 956,
       "reliabilityScore": 98
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 195,
+      "latencyMs": 236,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 620,
+      "latencyMs": 575,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 507,
+      "latencyMs": 437,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 41,
+      "latencyMs": 30,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 60,
+      "latencyMs": 106,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 8,
+      "latencyMs": 12,
       "reliabilityScore": 95
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1190,
+      "latencyMs": 1094,
       "reliabilityScore": 98
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 8,
+      "latencyMs": 6,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 7,
+      "latencyMs": 6,
       "reliabilityScore": 95
     }
   ],
@@ -171,30 +171,23 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1270.88,
-      "topScore": 2517,
+      "avgEngagement": 1277.5,
+      "topScore": 2538,
       "topTitle": "Ask HN: What career will you switch to when AI replaces developers?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 331.75,
-      "topScore": 530,
+      "avgEngagement": 354.25,
+      "topScore": 547,
       "topTitle": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fund"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 164.2,
+      "avgEngagement": 165.6,
       "topScore": 377,
       "topTitle": "The Mac I Want is Linux"
-    },
-    {
-      "platform": "V2EX",
-      "postCount": 6,
-      "avgEngagement": 107.67,
-      "topScore": 352,
-      "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
     {
       "platform": "HuggingFace",
@@ -202,6 +195,13 @@
       "avgEngagement": 77.0,
       "topScore": 235,
       "topTitle": "MetaEnv: Learning to Build an Agent-Native World"
+    },
+    {
+      "platform": "V2EX",
+      "postCount": 6,
+      "avgEngagement": 54.67,
+      "topScore": 82,
+      "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
   ],
   "topKeywords": [
