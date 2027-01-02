@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T063315Z",
-  "generatedAt": "2027-01-02T06:33:15Z",
+  "runId": "social-20270102T064303Z",
+  "generatedAt": "2027-01-02T06:43:03Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,80 +71,70 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（499 赞 / 991 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（500 赞 / 992 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2481,
+      "engagementScore": 2484,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（1098 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1099 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1632,
+      "engagementScore": 1633,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（553 赞 / 495 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（555 赞 / 496 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1543,
+      "engagementScore": 1547,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（454 赞 / 414 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（456 赞 / 414 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1282,
+      "engagementScore": 1284,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（765 赞 / 243 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（765 赞 / 246 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1251,
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "masto-117889135013224516",
-      "platform": "Mastodon",
-      "title": "Please enjoy the first cat photo of 2027, I assure you there will be others",
-      "summary": "Please enjoy the first cat photo of 2027, I assure you there will be others",
-      "url": "https://mastodon.social/@scalzi/117889135013224516",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 811,
+      "engagementScore": 1257,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（350 赞 / 215 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（351 赞 / 216 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 780,
+      "engagementScore": 783,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51150413",
       "platform": "Hacker News",
       "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "HN 首页热议（372 赞 / 97 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（374 赞 / 97 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "topic": "科技与效率泛谈",
-      "engagementScore": 566,
+      "engagementScore": 568,
       "publishedAt": "2027-01-01"
     },
     {
@@ -154,17 +144,17 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 495,
+      "engagementScore": 501,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（330 赞 / 54 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（343 赞 / 55 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 438,
+      "engagementScore": 453,
       "publishedAt": "2027-01-02"
     },
     {
@@ -191,11 +181,21 @@
       "id": "lob-y8xygr",
       "platform": "Lobsters",
       "title": "Agents Don’t Hallucinate",
-      "summary": "Lobsters 硬核系统社区讨论（标签: ai，67 分 / 39 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: ai，68 分 / 39 评论）。",
       "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 279,
+      "engagementScore": 282,
       "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "masto-117890461749640309",
+      "platform": "Mastodon",
+      "title": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer",
+      "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
+      "url": "https://fediscience.org/@petergleick/117890461439630750",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 233,
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "hf-2612.39189",
@@ -214,7 +214,7 @@
       "summary": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as soon as possible. Trump is desperately trying to maintain relevance by unleashing violence in the U.S. and abro",
       "url": "https://mastodon.social/@heidilifeldman/117890263079994741",
       "topic": "科技与效率泛谈",
-      "engagementScore": 200,
+      "engagementScore": 209,
       "publishedAt": "2027-01-02"
     },
     {
@@ -224,7 +224,7 @@
       "summary": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb of H-6 high explosives. It is the largest and most powerful non-nuclear weapon that the US military has. Each bom",
       "url": "https://mastodon.social/@QasimRashid/117890309108010157",
       "topic": "科技与效率泛谈",
-      "engagementScore": 179,
+      "engagementScore": 200,
       "publishedAt": "2027-01-02"
     },
     {
@@ -254,7 +254,7 @@
       "summary": "最近做了一个叫 Tiiii（钛字幕）的 App。 和人开会，或者看视频的时候，开中文字幕，眼睛就会一直盯着中文。开英文字幕，偶尔遇到几个不认识的单词，又得暂停去查。 所以我想，能不能直接把不认识的单词解释写在英文字幕上面？ 于是就做了这个 App。 目前支持： - 实时语音识别 - 根据上下文给英文",
       "url": "https://www.v2ex.com/t/1269358",
       "topic": "科技与效率泛谈",
-      "engagementScore": 78,
+      "engagementScore": 80,
       "publishedAt": "2027-01-02"
     },
     {
@@ -274,7 +274,7 @@
       "summary": "1. AI 大多数时候是对的，正如其他人大多数时候也是对的。 2. 如果大多数人在大多数事情上都是错的（当然，这些事情也包括中午该吃午饭、傍晚该吃晚饭之类的日常琐事），那么人类恐怕早就灭亡了。同样，如果 AI 在大多数事情上都是错的，它也不可能发展到今天这样的程度。 3. 其他人也很有能力。如果他们",
       "url": "https://www.v2ex.com/t/1269256",
       "topic": "科技与效率泛谈",
-      "engagementScore": 64,
+      "engagementScore": 68,
       "publishedAt": "2027-01-02"
     },
     {
@@ -288,6 +288,16 @@
       "publishedAt": "2027-01-01"
     },
     {
+      "id": "v2-1269361",
+      "platform": "V2EX",
+      "title": "京东 app 遇到无限验证码弹窗,如何解决",
+      "summary": "![otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp](https://cdn.nodeimage.com/i/otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp) 解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里",
+      "url": "https://www.v2ex.com/t/1269361",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 54,
+      "publishedAt": "2027-01-02"
+    },
+    {
       "id": "lob-plbpv3",
       "platform": "Lobsters",
       "title": "meta: Add a neutral \"I disagree\" flag",
@@ -296,16 +306,6 @@
       "topic": "科技与效率泛谈",
       "engagementScore": 52,
       "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "v2-1269361",
-      "platform": "V2EX",
-      "title": "京东 app 遇到无限验证码弹窗,如何解决",
-      "summary": "![otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp](https://cdn.nodeimage.com/i/otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp) 解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里",
-      "url": "https://www.v2ex.com/t/1269361",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 52,
-      "publishedAt": "2027-01-02"
     },
     {
       "id": "lob-uhjlwk",
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 202,
-      "note": "Rust 合规公开接口并发抓取成功（202ms）"
+      "latencyMs": 506,
+      "note": "Rust 合规公开接口并发抓取成功（506ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 62,
-      "note": "Rust 合规公开接口并发抓取成功（62ms）"
+      "latencyMs": 145,
+      "note": "Rust 合规公开接口并发抓取成功（145ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 216,
-      "note": "Rust 合规公开接口并发抓取成功（216ms）"
+      "latencyMs": 418,
+      "note": "Rust 合规公开接口并发抓取成功（418ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 75,
-      "note": "Rust 合规公开接口并发抓取成功（75ms）"
+      "latencyMs": 59,
+      "note": "Rust 合规公开接口并发抓取成功（59ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 430,
-      "note": "Rust 合规公开接口并发抓取成功（430ms）"
+      "latencyMs": 925,
+      "note": "Rust 合规公开接口并发抓取成功（925ms）"
     }
   ]
 }
