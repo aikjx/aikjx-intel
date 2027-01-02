@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:52:50Z",
+  "generatedAt": "2027-01-02T10:02:59Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 292.3
+    "avgSourceLatencyMs": 176.4
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 831,
-      "reliabilityScore": 98
+      "latencyMs": 63,
+      "reliabilityScore": 100
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 190,
+      "latencyMs": 203,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 472,
+      "latencyMs": 516,
       "reliabilityScore": 99
     },
     {
@@ -46,15 +46,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 500,
-      "reliabilityScore": 99
+      "latencyMs": 37,
+      "reliabilityScore": 100
     },
     {
       "name": "arXiv cs.AI",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 8,
+      "latencyMs": 85,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 85,
+      "latencyMs": 101,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 88,
+      "latencyMs": 6,
       "reliabilityScore": 95
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 2,
+      "latencyMs": 5,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 4,
+      "latencyMs": 5,
       "reliabilityScore": 95
     }
   ],
@@ -171,21 +171,21 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1097.88,
-      "topScore": 1650,
+      "avgEngagement": 1095.63,
+      "topScore": 1652,
       "topTitle": "River-1-Base: 2.66T-parameter open-weight model"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 511.25,
-      "topScore": 778,
+      "avgEngagement": 527.25,
+      "topScore": 801,
       "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 170.4,
+      "avgEngagement": 171.4,
       "topScore": 388,
       "topTitle": "The Mac I Want is Linux"
     },
@@ -199,7 +199,7 @@
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 57.33,
+      "avgEngagement": 58.0,
       "topScore": 90,
       "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
