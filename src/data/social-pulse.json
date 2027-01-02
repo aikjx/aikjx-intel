@@ -1,33 +1,33 @@
 {
-  "runId": "social-20270101T210257Z",
-  "generatedAt": "2027-01-01T21:02:57Z",
+  "runId": "social-20270102T000240Z",
+  "generatedAt": "2027-01-02T00:02:40Z",
   "mode": "auto-social",
-  "overallTakeaway": "Rust 并发引擎本轮完成 21 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 57%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
+  "overallTakeaway": "Rust 并发引擎本轮完成 21 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 48%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
     {
       "topic": "科技与效率泛谈",
-      "count": 12,
-      "sharePct": 57,
+      "count": 10,
+      "sharePct": 48,
       "takeaway": "围绕日常开发效率、工具体验与职场/行业观察的自由讨论。",
       "keywords": [
         "Using",
         "open",
         "source",
-        "sad",
-        "day"
+        "EpiPen",
+        "Allergies"
       ]
     },
     {
       "topic": "AI Agent 与编程自治",
-      "count": 3,
-      "sharePct": 14,
+      "count": 6,
+      "sharePct": 29,
       "takeaway": "开发者正在激烈讨论 AI 辅助编程（Vibe Coding）的团队代码可维护性、AI PR 治理与自治 Agent 沙盒。",
       "keywords": [
+        "told",
+        "about",
+        "Anthropic",
         "Opus",
-        "100",
-        "Claude",
-        "MetaEnv",
-        "Learning"
+        "100"
       ]
     },
     {
@@ -65,17 +65,6 @@
         "virtio-gpu",
         "Technical"
       ]
-    },
-    {
-      "topic": "隐私、安全与合规治理",
-      "count": 1,
-      "sharePct": 5,
-      "takeaway": "零日漏洞披露机制、后量子/基础密码学性能、供应链锁版本与开源许可证审计持续成为高热焦点。",
-      "keywords": [
-        "ARM-FAT",
-        "Adaptive",
-        "veRtex"
-      ]
     }
   ],
   "posts": [
@@ -86,37 +75,37 @@
       "summary": "Using open source desktop software in 2017: \"Wow, this shit looks fifteen years old (derogatory)\" Using open source desktop software in 2027: \"Wow, this shit looks fifteen years old (complimentary)\"",
       "url": "https://mastodon.social/@tess/117887837113321447",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1070,
+      "engagementScore": 1706,
       "publishedAt": "2027-01-01"
     },
     {
-      "id": "masto-117887329109211435",
+      "id": "masto-117888195736051665",
       "platform": "Mastodon",
-      "title": "A sad day for Europe. 🇪🇺 Greece just introduced age verification for teens on social med",
-      "summary": "A sad day for Europe. 🇪🇺 Greece just introduced age verification for teens on social media. 🇬🇷 We say: Don’t call it age verification. Call it centralised personal data collection. And understand that",
-      "url": "https://mastodon.social/@Tutanota/117887329109211435",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 940,
+      "title": "Oh my. So, I told you about # Anthropic and # Claude leaking your enterprise data…well, ",
+      "summary": "Oh my. So, I told you about # Anthropic and # Claude leaking your enterprise data…well, # OpenAI didn’t want to be left out of the party. OpenAI's # Codex desktop app has been sending users' local cod",
+      "url": "https://mefi.social/@MissConstrue/117888195367656106",
+      "topic": "AI Agent 与编程自治",
+      "engagementScore": 860,
       "publishedAt": "2027-01-01"
     },
     {
-      "id": "masto-117887576842678628",
+      "id": "masto-117888636914688575",
       "platform": "Mastodon",
-      "title": "Worth reposting as we enter what is likely to be an eventful year. Be unforgettable in 2",
-      "summary": "Worth reposting as we enter what is likely to be an eventful year. Be unforgettable in 2027.",
-      "url": "https://infosec.exchange/@spaf/117887576547632918",
+      "title": "# EpiPen # Allergies # EmergencyRoom # ShitIFind # NowYouKnow",
+      "summary": "# EpiPen # Allergies # EmergencyRoom # ShitIFind # NowYouKnow",
+      "url": "https://mastodon.world/@jeffowski/117888633976056223",
       "topic": "科技与效率泛谈",
-      "engagementScore": 805,
+      "engagementScore": 403,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "lob-ejjfrn",
       "platform": "Lobsters",
       "title": "The Mac I Want is Linux",
-      "summary": "Lobsters 硬核系统社区讨论（标签: linux, mac，84 分 / 33 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: linux, mac，87 分 / 39 评论）。",
       "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
       "topic": "软件工程与基础架构",
-      "engagementScore": 318,
+      "engagementScore": 339,
       "publishedAt": "2026-12-31"
     },
     {
@@ -126,27 +115,17 @@
       "summary": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：",
       "url": "https://www.v2ex.com/t/1269262",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 272,
-      "publishedAt": "2027-01-01"
+      "engagementScore": 286,
+      "publishedAt": "2027-01-02"
     },
     {
-      "id": "lob-xgv2np",
-      "platform": "Lobsters",
-      "title": "I send HTML email, and you probably should, too",
-      "summary": "Lobsters 硬核系统社区讨论（标签: a11y, email, unix，50 分 / 47 评论）。",
-      "url": "https://roblillack.net/write-html-email",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 244,
-      "publishedAt": "2026-12-31"
-    },
-    {
-      "id": "masto-117888133884636521",
+      "id": "masto-117889135013224516",
       "platform": "Mastodon",
-      "title": "if I'm slower to respond than usual... I'm with our beautiful baby boy, born happy and h",
-      "summary": "if I'm slower to respond than usual... I'm with our beautiful baby boy, born happy and healthy",
-      "url": "https://mastodon.social/@kepano/117888133884636521",
+      "title": "Please enjoy the first cat photo of 2027, I assure you there will be others",
+      "summary": "Please enjoy the first cat photo of 2027, I assure you there will be others",
+      "url": "https://mastodon.social/@scalzi/117889135013224516",
       "topic": "科技与效率泛谈",
-      "engagementScore": 170,
+      "engagementScore": 228,
       "publishedAt": "2027-01-01"
     },
     {
@@ -156,47 +135,17 @@
       "summary": "今年 6,7 月份长期定时点炸全鸡或者炸全鸡加可乐套餐，有好几次漏可乐致电过去店员一开始不相信那我说查监控吧，核实后确实少了也不致歉轻飘飘一句反正你也经常点下次补你嘛，后续了解到因为我备注都是“需要番茄酱和吸管”，导致店员记住了我，我也就同意了。 后面看视频看到评论区有人说肯德基服务挺好的漏餐还会主",
       "url": "https://www.v2ex.com/t/1269250",
       "topic": "科技与效率泛谈",
-      "engagementScore": 126,
-      "publishedAt": "2027-01-01"
+      "engagementScore": 128,
+      "publishedAt": "2027-01-02"
     },
     {
-      "id": "v2-1269199",
-      "platform": "V2EX",
-      "title": "昨天看了 2 小时罗胖演讲。还在强调学习",
-      "summary": "当然，我知道其实他在搞广子，搞用户。 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用",
-      "url": "https://www.v2ex.com/t/1269199",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 88,
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "v2-1269231",
-      "platform": "V2EX",
-      "title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
-      "summary": "用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。 后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.F",
-      "url": "https://www.v2ex.com/t/1269231",
-      "topic": "软件工程与基础架构",
-      "engagementScore": 62,
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "lob-zremyf",
+      "id": "lob-y8xygr",
       "platform": "Lobsters",
-      "title": "What are you doing this weekend?",
-      "summary": "Lobsters 硬核系统社区讨论（标签: ask, programming，11 分 / 13 评论）。",
-      "url": "https://lobste.rs/s/zremyf",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 59,
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "v2-1269213",
-      "platform": "V2EX",
-      "title": "Grok 5 开启测试",
-      "summary": "看官方的评分，基本可以说全面超越 Opus5.6 和 GPT-6.3 Astra，见官方说明：https://spacexsi.com/news/grok-5 ![评分图](https://pbs.twimg.com/media/Ha5TEa7WcAEBRLB?format=jpg&name=med",
-      "url": "https://www.v2ex.com/t/1269213",
-      "topic": "大模型与本地开源算力",
-      "engagementScore": 58,
+      "title": "Agents Don’t Hallucinate",
+      "summary": "Lobsters 硬核系统社区讨论（标签: ai，31 分 / 13 评论）。",
+      "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
+      "topic": "AI Agent 与编程自治",
+      "engagementScore": 119,
       "publishedAt": "2027-01-01"
     },
     {
@@ -206,28 +155,8 @@
       "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the w",
       "url": "https://huggingface.co/papers/2612.39189",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 45,
+      "engagementScore": 105,
       "publishedAt": "2026-12-22"
-    },
-    {
-      "id": "v2-1269256",
-      "platform": "V2EX",
-      "title": "即使 AI 和大多数人都认为你错了，你也要坚持自己的判断",
-      "summary": "1. AI 大多数时候是对的，正如其他人大多数时候也是对的。 2. 如果大多数人在大多数事情上都是错的（当然，这些事情也包括中午该吃午饭、傍晚该吃晚饭之类的日常琐事），那么人类恐怕早就灭亡了。同样，如果 AI 在大多数事情上都是错的，它也不可能发展到今天这样的程度。 3. 其他人也很有能力。如果他们",
-      "url": "https://www.v2ex.com/t/1269256",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 44,
-      "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "lob-gmvfn9",
-      "platform": "Lobsters",
-      "title": "Qubes virtio-gpu Technical Preview",
-      "summary": "Lobsters 硬核系统社区讨论（标签: linux, osdev, virtualization，13 分 / 0 评论）。",
-      "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
-      "topic": "AI 硬件、芯片与算力基建",
-      "engagementScore": 39,
-      "publishedAt": "2027-01-01"
     },
     {
       "id": "hf-2612.49973",
@@ -236,28 +165,88 @@
       "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled compari",
       "url": "https://huggingface.co/papers/2612.49973",
       "topic": "科技与效率泛谈",
-      "engagementScore": 15,
+      "engagementScore": 90,
       "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "v2-1269199",
+      "platform": "V2EX",
+      "title": "昨天看了 2 小时罗胖演讲。还在强调学习",
+      "summary": "当然，我知道其实他在搞广子，搞用户。 实话说，学习无用，睡觉中的幻想或者梦境，或许还有点用",
+      "url": "https://www.v2ex.com/t/1269199",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 88,
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "lob-zremyf",
+      "platform": "Lobsters",
+      "title": "What are you doing this weekend?",
+      "summary": "Lobsters 硬核系统社区讨论（标签: ask, programming，14 分 / 18 评论）。",
+      "url": "https://lobste.rs/s/zremyf",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 78,
+      "publishedAt": "2027-01-01"
+    },
+    {
+      "id": "v2-1269231",
+      "platform": "V2EX",
+      "title": "之前在钛盘里没做好的同步盘，我们拆出来用 Rust 重做成了独立产品 t.File",
+      "summary": "用过钛盘（ tmp.link ）的老朋友可能还有印象，之前我们在钛盘里尝试集成过一次同步盘功能。老实说，当时没做好——硬塞在网盘里逻辑很别扭，旧架构跑同步体验也不够稳。 后来想明白了，网盘分享和本地同步本来就是两码事。所以我们干脆把同步盘从钛盘里彻底拆了出来，和钛盘解除绑定，单独做成了现在的 t.F",
+      "url": "https://www.v2ex.com/t/1269231",
+      "topic": "软件工程与基础架构",
+      "engagementScore": 64,
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "v2-1269213",
+      "platform": "V2EX",
+      "title": "Grok 5 开启测试",
+      "summary": "看官方的评分，基本可以说全面超越 Opus5.6 和 GPT-6.3 Astra，见官方说明：https://spacexsi.com/news/grok-5 ![评分图](https://pbs.twimg.com/media/Ha5TEa7WcAEBRLB?format=jpg&name=med",
+      "url": "https://www.v2ex.com/t/1269213",
+      "topic": "大模型与本地开源算力",
+      "engagementScore": 58,
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "v2-1269256",
+      "platform": "V2EX",
+      "title": "即使 AI 和大多数人都认为你错了，你也要坚持自己的判断",
+      "summary": "1. AI 大多数时候是对的，正如其他人大多数时候也是对的。 2. 如果大多数人在大多数事情上都是错的（当然，这些事情也包括中午该吃午饭、傍晚该吃晚饭之类的日常琐事），那么人类恐怕早就灭亡了。同样，如果 AI 在大多数事情上都是错的，它也不可能发展到今天这样的程度。 3. 其他人也很有能力。如果他们",
+      "url": "https://www.v2ex.com/t/1269256",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 46,
+      "publishedAt": "2027-01-02"
+    },
+    {
+      "id": "lob-gmvfn9",
+      "platform": "Lobsters",
+      "title": "Qubes virtio-gpu Technical Preview",
+      "summary": "Lobsters 硬核系统社区讨论（标签: linux, osdev, virtualization，15 分 / 0 评论）。",
+      "url": "https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790",
+      "topic": "AI 硬件、芯片与算力基建",
+      "engagementScore": 45,
+      "publishedAt": "2027-01-01"
     },
     {
       "id": "lob-uhjlwk",
       "platform": "Lobsters",
       "title": "Doing more with less in the age of AI",
-      "summary": "Lobsters 硬核系统社区讨论（标签: ai, programming，3 分 / 1 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: ai, programming，8 分 / 2 评论）。",
       "url": "https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 11,
+      "engagementScore": 28,
       "publishedAt": "2027-01-01"
     },
     {
-      "id": "hf-2612.51060",
+      "id": "hf-2612.49288",
       "platform": "HuggingFace",
-      "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
-      "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data poo",
-      "url": "https://huggingface.co/papers/2612.51060",
-      "topic": "隐私、安全与合规治理",
-      "engagementScore": 10,
-      "publishedAt": "2026-12-30"
+      "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+      "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automaticall",
+      "url": "https://huggingface.co/papers/2612.49288",
+      "topic": "AI Agent 与编程自治",
+      "engagementScore": 5,
+      "publishedAt": "2026-12-29"
     },
     {
       "id": "hf-2612.48539",
@@ -270,14 +259,14 @@
       "publishedAt": "2026-12-29"
     },
     {
-      "id": "hf-2612.49350",
+      "id": "hf-2612.41929",
       "platform": "HuggingFace",
-      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
-      "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient con",
-      "url": "https://huggingface.co/papers/2612.49350",
+      "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+      "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited t",
+      "url": "https://huggingface.co/papers/2612.41929",
       "topic": "科技与效率泛谈",
-      "engagementScore": 5,
-      "publishedAt": "2026-12-29"
+      "engagementScore": 0,
+      "publishedAt": "2026-12-24"
     },
     {
       "id": "hf-2612.48018",
@@ -302,29 +291,29 @@
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 159,
-      "note": "Rust 合规公开接口并发抓取成功（159ms）"
+      "latencyMs": 83,
+      "note": "Rust 合规公开接口并发抓取成功（83ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 609,
-      "note": "Rust 合规公开接口并发抓取成功（609ms）"
+      "latencyMs": 216,
+      "note": "Rust 合规公开接口并发抓取成功（216ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 102,
-      "note": "Rust 合规公开接口并发抓取成功（102ms）"
+      "latencyMs": 60,
+      "note": "Rust 合规公开接口并发抓取成功（60ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 4507,
-      "note": "Rust 合规公开接口并发抓取成功（4507ms）"
+      "latencyMs": 422,
+      "note": "Rust 合规公开接口并发抓取成功（422ms）"
     }
   ]
 }

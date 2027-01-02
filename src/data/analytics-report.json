@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T21:03:09Z",
+  "generatedAt": "2027-01-02T00:02:52Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 11.49,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 238.3
+    "avgSourceLatencyMs": 191.5
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 138,
+      "latencyMs": 34,
       "reliabilityScore": 100
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 208,
+      "latencyMs": 200,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 603,
+      "latencyMs": 471,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 554,
+      "latencyMs": 478,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 20,
+      "latencyMs": 25,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 28,
+      "latencyMs": 49,
       "reliabilityScore": 100
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 25,
+      "latencyMs": 8,
       "reliabilityScore": 100
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 799,
+      "latencyMs": 599,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 6,
+      "latencyMs": 48,
       "reliabilityScore": 100
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 2,
+      "latencyMs": 3,
       "reliabilityScore": 100
     }
   ],
@@ -171,29 +171,29 @@
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 746.25,
-      "topScore": 1070,
+      "avgEngagement": 799.25,
+      "topScore": 1706,
       "topTitle": "Using open source desktop software in 2017: \"Wow, this shit looks fifteen years old (der"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 134.2,
-      "topScore": 318,
+      "avgEngagement": 121.8,
+      "topScore": 339,
       "topTitle": "The Mac I Want is Linux"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 108.33,
-      "topScore": 272,
+      "avgEngagement": 111.67,
+      "topScore": 286,
       "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
     {
       "platform": "HuggingFace",
       "postCount": 6,
-      "avgEngagement": 13.33,
-      "topScore": 45,
+      "avgEngagement": 34.17,
+      "topScore": 105,
       "topTitle": "MetaEnv: Learning to Build an Agent-Native World"
     }
   ],
@@ -250,8 +250,8 @@
     },
     {
       "term": "models",
-      "docFreq": 38,
-      "weight": 142.89
+      "docFreq": 39,
+      "weight": 146.41
     },
     {
       "term": "abstract",
@@ -270,8 +270,8 @@
     },
     {
       "term": "agents",
-      "docFreq": 22,
-      "weight": 121.4
+      "docFreq": 23,
+      "weight": 125.68
     },
     {
       "term": "llm",
