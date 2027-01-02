@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2027-01-02T08:23:17Z",
+  "checkedAt": "2027-01-02T08:33:26Z",
   "passed": true,
-  "datasetSha256": "b75e7c21f69d4092e4d3ef307baa5c1b03de820228f3485b69b1eb7b7d4c34c3",
+  "datasetSha256": "310b80e1961b2e2fe27b49d1f803664d3d15cbbc85647abad374ccb54f030f3c",
   "checks": [
     {
       "name": "公开信源与 HTTPS 合规校验 (Rust)",

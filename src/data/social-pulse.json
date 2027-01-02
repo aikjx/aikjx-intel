@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T082317Z",
-  "generatedAt": "2027-01-02T08:23:17Z",
+  "runId": "social-20270102T083322Z",
+  "generatedAt": "2027-01-02T08:33:22Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,50 +71,50 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（534 赞 / 1054 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（536 赞 / 1066 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2642,
+      "engagementScore": 2668,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（1109 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1110 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1643,
+      "engagementScore": 1644,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（578 赞 / 504 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（581 赞 / 506 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1586,
+      "engagementScore": 1593,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（503 赞 / 451 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（505 赞 / 456 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1405,
+      "engagementScore": 1417,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（782 赞 / 251 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（783 赞 / 251 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1284,
+      "engagementScore": 1285,
       "publishedAt": "2027-01-01"
     },
     {
@@ -134,17 +134,17 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 645,
+      "engagementScore": 654,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（440 赞 / 72 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（450 赞 / 73 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 584,
+      "engagementScore": 596,
       "publishedAt": "2027-01-02"
     },
     {
@@ -164,7 +164,7 @@
       "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
       "url": "https://fediscience.org/@petergleick/117890461439630750",
       "topic": "科技与效率泛谈",
-      "engagementScore": 546,
+      "engagementScore": 575,
       "publishedAt": "2027-01-02"
     },
     {
@@ -184,7 +184,7 @@
       "summary": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb of H-6 high explosives. It is the largest and most powerful non-nuclear weapon that the US military has. Each bom",
       "url": "https://mastodon.social/@QasimRashid/117890309108010157",
       "topic": "科技与效率泛谈",
-      "engagementScore": 327,
+      "engagementScore": 329,
       "publishedAt": "2027-01-02"
     },
     {
@@ -224,7 +224,7 @@
       "summary": "Ozymandias Greets You for Caturday # Caturday # CatsOfMastodon # CatsOfFediverse # digitalphotography # Ozzy # ozymandias # himilayancat # ragdollcat # closeup # stjohns # portland # nogenerativeai",
       "url": "https://mastodon.social/@RicardoWang/117890877401528545",
       "topic": "科技与效率泛谈",
-      "engagementScore": 115,
+      "engagementScore": 124,
       "publishedAt": "2027-01-02"
     },
     {
@@ -251,10 +251,10 @@
       "id": "lob-plbpv3",
       "platform": "Lobsters",
       "title": "meta: Add a neutral \"I disagree\" flag",
-      "summary": "Lobsters 硬核系统社区讨论（标签: meta，14 分 / 10 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: meta，15 分 / 12 评论）。",
       "url": "https://lobste.rs/s/plbpv3",
       "topic": "科技与效率泛谈",
-      "engagementScore": 62,
+      "engagementScore": 69,
       "publishedAt": "2027-01-01"
     },
     {
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 539,
-      "note": "Rust 合规公开接口并发抓取成功（539ms）"
+      "latencyMs": 276,
+      "note": "Rust 合规公开接口并发抓取成功（276ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 102,
-      "note": "Rust 合规公开接口并发抓取成功（102ms）"
+      "latencyMs": 96,
+      "note": "Rust 合规公开接口并发抓取成功（96ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 143,
-      "note": "Rust 合规公开接口并发抓取成功（143ms）"
+      "latencyMs": 275,
+      "note": "Rust 合规公开接口并发抓取成功（275ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 114,
-      "note": "Rust 合规公开接口并发抓取成功（114ms）"
+      "latencyMs": 93,
+      "note": "Rust 合规公开接口并发抓取成功（93ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 687,
-      "note": "Rust 合规公开接口并发抓取成功（687ms）"
+      "latencyMs": 3976,
+      "note": "Rust 合规公开接口并发抓取成功（3976ms）"
     }
   ]
 }
