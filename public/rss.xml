@@ -4,54 +4,12 @@
     <title>AI科级星 (AIKJX.com) · Rust 高性能全域情报网</title>
     <link>https://aikjx.com</link>
     <description>每 10 分钟企业级自动搜集、SimHash 去重与可审计情报雷达</description>
-    <lastBuildDate>Sat, 2 Jan 2027 10:43:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 2 Jan 2027 10:53:21 +0000</lastBuildDate>
     <item>
-      <title>[arXiv cs.AI] SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference</title>
-      <link>https://arxiv.org/abs/2612.49216</link>
-      <guid isPermaLink="false">auto-cfc82862b2663ed3</guid>
-      <description>arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by mem</description>
-    </item>
-    <item>
-      <title>[arXiv cs.AI] An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR</title>
-      <link>https://arxiv.org/abs/2612.49247</link>
-      <guid isPermaLink="false">auto-4446db87d3cab126</guid>
-      <description>arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal da</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Umbral Calculus, Monomiality and Kapteyn-Bessel Addition Theorems</title>
-      <link>https://arxiv.org/abs/2612.49232</link>
-      <guid isPermaLink="false">auto-f7c47dff1440f630</guid>
-      <description>arXiv:2612.49232v1 Announce Type: new Abstract: The umbral representation of Bessel functions translates multiplication and addition theorems into identities involving Gaussian images and elementary exponential operators. Fixed-argument Bes</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Riccati--Gamma Dynamics for Concavity and Asymptotics of Generalized Dirichlet Eta Functions</title>
-      <link>https://arxiv.org/abs/2605.20238</link>
-      <guid isPermaLink="false">auto-b2f0b315f5967821</guid>
-      <description>arXiv:2605.20238v3 Announce Type: replace Abstract: We develop a unified Riccati--Gamma framework, both analytical and dynamical, for the qualitative study of generalized Dirichlet eta functions. Using a Mellin--Laplace representation invol</description>
-    </item>
-    <item>
-      <title>[arXiv Physics] Effects of Schwarzschild's Black Hole Singularities on Complex Scalar Field</title>
-      <link>https://arxiv.org/abs/2604.01246</link>
-      <guid isPermaLink="false">auto-137c9b7f84033720</guid>
-      <description>arXiv:2604.01246v2 Announce Type: replace Abstract: Complex scalar fields described by a novel Klein-Gordon equation derived from gauge and group theories are considered at the Schwarzschild's black hole singularities. It is shown that the </description>
-    </item>
-    <item>
-      <title>[arXiv Physics] Late-Time Acceleration from Barrow-Corrected Horizon Entropy within Kaniadakis Statistics</title>
-      <link>https://arxiv.org/abs/2611.03692</link>
-      <guid isPermaLink="false">auto-cad4a1299e4548de</guid>
-      <description>arXiv:2611.03692v2 Announce Type: replace Abstract: The Barrow correction to the horizon entropy changes the total number of microstates associated with the horizon, whereas the Kaniadakis correction provides an alternative statistical desc</description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent</title>
-      <link>https://arxiv.org/abs/2612.49170</link>
-      <guid isPermaLink="false">auto-fe030740315e0dbe</guid>
-      <description>arXiv:2612.49170v1 Announce Type: new Abstract: Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodime</description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation</title>
-      <link>https://arxiv.org/abs/2612.49205</link>
-      <guid isPermaLink="false">auto-719f5d7eb3a875e3</guid>
-      <description>arXiv:2612.49205v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs tr</description>
+      <title>[arXiv Hardware] MLP-TAGE Hybrid: Why Larger Tables Beat a Learned Refinement of TAGE-SC-L</title>
+      <link>https://arxiv.org/abs/2612.49777</link>
+      <guid isPermaLink="false">auto-8e7dd8a484a065c0</guid>
+      <description>arXiv:2612.49777v1 Announce Type: new Abstract: Branch predictors such as TAGE-SC-L are already very accurate, so it is unclear whether a neural model can still add useful information at a hardware cost that is worth paying. We study an MLP</description>
     </item>
     <item>
       <title>[arXiv Hardware] PanAgretti: A Panel-Scale Computing Substrate for Agentic AI Serving</title>
@@ -60,10 +18,52 @@
       <description>arXiv:2612.49614v1 Announce Type: new Abstract: Agentic large language model (LLM) serving requires growing capacity for model weights and persistent session state while maintaining low response latency. Meeting these demands requires both </description>
     </item>
     <item>
-      <title>[arXiv Hardware] MLP-TAGE Hybrid: Why Larger Tables Beat a Learned Refinement of TAGE-SC-L</title>
-      <link>https://arxiv.org/abs/2612.49777</link>
-      <guid isPermaLink="false">auto-8e7dd8a484a065c0</guid>
-      <description>arXiv:2612.49777v1 Announce Type: new Abstract: Branch predictors such as TAGE-SC-L are already very accurate, so it is unclear whether a neural model can still add useful information at a hardware cost that is worth paying. We study an MLP</description>
+      <title>[arXiv Robotics] PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation</title>
+      <link>https://arxiv.org/abs/2612.49205</link>
+      <guid isPermaLink="false">auto-719f5d7eb3a875e3</guid>
+      <description>arXiv:2612.49205v1 Announce Type: new Abstract: Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs tr</description>
+    </item>
+    <item>
+      <title>[arXiv Robotics] Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent</title>
+      <link>https://arxiv.org/abs/2612.49170</link>
+      <guid isPermaLink="false">auto-fe030740315e0dbe</guid>
+      <description>arXiv:2612.49170v1 Announce Type: new Abstract: Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodime</description>
+    </item>
+    <item>
+      <title>[arXiv Physics] Late-Time Acceleration from Barrow-Corrected Horizon Entropy within Kaniadakis Statistics</title>
+      <link>https://arxiv.org/abs/2611.03692</link>
+      <guid isPermaLink="false">auto-cad4a1299e4548de</guid>
+      <description>arXiv:2611.03692v2 Announce Type: replace Abstract: The Barrow correction to the horizon entropy changes the total number of microstates associated with the horizon, whereas the Kaniadakis correction provides an alternative statistical desc</description>
+    </item>
+    <item>
+      <title>[arXiv Physics] Effects of Schwarzschild's Black Hole Singularities on Complex Scalar Field</title>
+      <link>https://arxiv.org/abs/2604.01246</link>
+      <guid isPermaLink="false">auto-137c9b7f84033720</guid>
+      <description>arXiv:2604.01246v2 Announce Type: replace Abstract: Complex scalar fields described by a novel Klein-Gordon equation derived from gauge and group theories are considered at the Schwarzschild's black hole singularities. It is shown that the </description>
+    </item>
+    <item>
+      <title>[arXiv Math] Riccati--Gamma Dynamics for Concavity and Asymptotics of Generalized Dirichlet Eta Functions</title>
+      <link>https://arxiv.org/abs/2605.20238</link>
+      <guid isPermaLink="false">auto-b2f0b315f5967821</guid>
+      <description>arXiv:2605.20238v3 Announce Type: replace Abstract: We develop a unified Riccati--Gamma framework, both analytical and dynamical, for the qualitative study of generalized Dirichlet eta functions. Using a Mellin--Laplace representation invol</description>
+    </item>
+    <item>
+      <title>[arXiv Math] Umbral Calculus, Monomiality and Kapteyn-Bessel Addition Theorems</title>
+      <link>https://arxiv.org/abs/2612.49232</link>
+      <guid isPermaLink="false">auto-f7c47dff1440f630</guid>
+      <description>arXiv:2612.49232v1 Announce Type: new Abstract: The umbral representation of Bessel functions translates multiplication and addition theorems into identities involving Gaussian images and elementary exponential operators. Fixed-argument Bes</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR</title>
+      <link>https://arxiv.org/abs/2612.49247</link>
+      <guid isPermaLink="false">auto-4446db87d3cab126</guid>
+      <description>arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal da</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference</title>
+      <link>https://arxiv.org/abs/2612.49216</link>
+      <guid isPermaLink="false">auto-cfc82862b2663ed3</guid>
+      <description>arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by mem</description>
     </item>
     <item>
       <title>[Physics World] From sci-fi to spy-fi: the 10 most-read physics stories of 2026</title>
@@ -78,40 +78,10 @@
       <description>Michael Banks picks his favourite articles this year from the world of everyday physics The post The quirkiest stories from the world of physics in 2026 appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[arXiv Hardware] HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation</title>
-      <link>https://arxiv.org/abs/2612.40506</link>
-      <guid isPermaLink="false">auto-5f22c70b1cfb6f54</guid>
-      <description>arXiv:2612.40506v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has become the main recipe for training large language models (LLMs) to write Verilog, and group relative policy optimization (GRPO) is its most </description>
-    </item>
-    <item>
-      <title>[arXiv Hardware] Minimum Central Twiddle Dictionaries for Vector and Streaming NTTs</title>
-      <link>https://arxiv.org/abs/2612.40350</link>
-      <guid isPermaLink="false">auto-a1a0e2d5083fa53b</guid>
-      <description>arXiv:2612.40350v1 Announce Type: new Abstract: Shifting the origins of the short transforms in a two-pass number-theoretic transform (NTT) changes which central twiddle factors coincide. We derive the exact minimum number of distinct facto</description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training</title>
-      <link>https://arxiv.org/abs/2612.39849</link>
-      <guid isPermaLink="false">auto-206f09d8e6764009</guid>
-      <description>arXiv:2612.39849v1 Announce Type: new Abstract: Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes. However, real-world datasets often contains redundant scenes, creating biased distributions </description>
-    </item>
-    <item>
-      <title>[arXiv Robotics] SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller</title>
-      <link>https://arxiv.org/abs/2612.39819</link>
-      <guid isPermaLink="false">auto-0c7586543a5e81b3</guid>
-      <description>arXiv:2612.39819v1 Announce Type: new Abstract: Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving</description>
-    </item>
-    <item>
-      <title>[arXiv Physics] Joint SN Ia-QSO Cosmological Reconstruction of $H_{0}$ and Statistical Selection of a Photometric AGN Golden Sample</title>
-      <link>https://arxiv.org/abs/2608.23579</link>
-      <guid isPermaLink="false">auto-742119b38914fc3d</guid>
-      <description>arXiv:2608.23579v2 Announce Type: replace Abstract: Extending the cosmological distance scale beyond the redshift range densely populated by Type Ia supernovae remains an important challenge in observational cosmology. Quasars, due to their</description>
-    </item>
-    <item>
-      <title>[arXiv Math] Indefinite integrals of Bessel and Struve functions with half-integer indices, and incomplete gamma functions with integer indices, all multiplied by $Exp(-ax^{2})$ and divided by powers</title>
-      <link>https://arxiv.org/abs/2608.14751</link>
-      <guid isPermaLink="false">auto-4a031550c796f830</guid>
-      <description>arXiv:2608.14751v3 Announce Type: replace Abstract: Indefinite integrals are found for 64 half-integer Bessel and Struve functions, and incomplete gamma functions with integer indices, each multiplied by $Exp(-ax^{2})$ and divided by powers</description>
+      <title>[vllm-project/vllm] v0.36.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
+      <guid isPermaLink="false">auto-f2f623c48cbac716</guid>
+      <description>&lt;h1&gt;v0.36.0&lt;/h1&gt; &lt;h2&gt;Highlights&lt;/h2&gt; &lt;p&gt;This release features 1,055 commits from 427 contributors (107 new)!&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;New models &amp;amp; multimodal support&lt;/strong&gt;: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVF</description>
     </item>
     <item>
       <title>[arXiv Math] Token Space: A Category Theory Framework for AI Computations</title>
@@ -120,70 +90,100 @@
       <description>arXiv:2404.11624v5 Announce Type: replace Abstract: Automated provers add lemmas to growing libraries. In a commercial AI research system, one agent supplies citations for another's report. Two lemmas may have to share a witness. Two report</description>
     </item>
     <item>
-      <title>[vllm-project/vllm] v0.36.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
-      <guid isPermaLink="false">auto-f2f623c48cbac716</guid>
-      <description>&lt;h1&gt;v0.36.0&lt;/h1&gt; &lt;h2&gt;Highlights&lt;/h2&gt; &lt;p&gt;This release features 1,055 commits from 427 contributors (107 new)!&lt;/p&gt; &lt;ul&gt; &lt;li&gt;&lt;strong&gt;New models &amp;amp; multimodal support&lt;/strong&gt;: Qwen4 MoE across NVIDIA, AMD ROCm, and Intel XPU with RedHat NVF</description>
+      <title>[arXiv Math] Indefinite integrals of Bessel and Struve functions with half-integer indices, and incomplete gamma functions with integer indices, all multiplied by $Exp(-ax^{2})$ and divided by powers</title>
+      <link>https://arxiv.org/abs/2608.14751</link>
+      <guid isPermaLink="false">auto-4a031550c796f830</guid>
+      <description>arXiv:2608.14751v3 Announce Type: replace Abstract: Indefinite integrals are found for 64 half-integer Bessel and Struve functions, and incomplete gamma functions with integer indices, each multiplied by $Exp(-ax^{2})$ and divided by powers</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making</title>
-      <link>https://arxiv.org/abs/2612.37891</link>
-      <guid isPermaLink="false">auto-8db094d02def3fcd</guid>
-      <description>arXiv:2612.37891v1 Announce Type: new Abstract: We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by int</description>
+      <title>[arXiv Physics] Joint SN Ia-QSO Cosmological Reconstruction of $H_{0}$ and Statistical Selection of a Photometric AGN Golden Sample</title>
+      <link>https://arxiv.org/abs/2608.23579</link>
+      <guid isPermaLink="false">auto-742119b38914fc3d</guid>
+      <description>arXiv:2608.23579v2 Announce Type: replace Abstract: Extending the cosmological distance scale beyond the redshift range densely populated by Type Ia supernovae remains an important challenge in observational cosmology. Quasars, due to their</description>
     </item>
     <item>
-      <title>[arXiv Hardware] Making Heterogeneity Count: Agentic Design-Space Exploration for AI and HPC Systems</title>
-      <link>https://arxiv.org/abs/2612.39325</link>
-      <guid isPermaLink="false">auto-734585a18c656b93</guid>
-      <description>arXiv:2612.39325v1 Announce Type: new Abstract: AI-HPC systems increasingly integrate diverse accelerators, including GPUs, SRAM-based dataflow processors, wafer-scale engines, and RISC-V accelerators, connected through vendor-specific scal</description>
+      <title>[arXiv Robotics] SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller</title>
+      <link>https://arxiv.org/abs/2612.39819</link>
+      <guid isPermaLink="false">auto-0c7586543a5e81b3</guid>
+      <description>arXiv:2612.39819v1 Announce Type: new Abstract: Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving</description>
     </item>
     <item>
-      <title>[arXiv Hardware] HBFound: Rebuilding the Foundations of HBF for Next-Generation AI Infrastructure</title>
-      <link>https://arxiv.org/abs/2612.39128</link>
-      <guid isPermaLink="false">auto-162776537bb2905d</guid>
-      <description>arXiv:2612.39128v1 Announce Type: new Abstract: As large language models (LLMs) continue to scale, both memory capacity and bandwidth have become critical to efficient LLM serving. High Bandwidth Flash (HBF) bridges this gap by offering ban</description>
+      <title>[arXiv Robotics] Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training</title>
+      <link>https://arxiv.org/abs/2612.39849</link>
+      <guid isPermaLink="false">auto-206f09d8e6764009</guid>
+      <description>arXiv:2612.39849v1 Announce Type: new Abstract: Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes. However, real-world datasets often contains redundant scenes, creating biased distributions </description>
     </item>
     <item>
-      <title>[arXiv Hardware] Pushing the Capacity-Throughput Frontier of High-bandwidth Flash via Sparse Attention in LLM</title>
-      <link>https://arxiv.org/abs/2612.38637</link>
-      <guid isPermaLink="false">auto-16bbe53190fe84ee</guid>
-      <description>arXiv:2612.38637v1 Announce Type: new Abstract: High-bandwidth flash (HBF) is a promising solution for large language model (LLM) inference serving because of its large capacity. However, its limited bandwidth relative to capacity constrain</description>
+      <title>[arXiv Hardware] Minimum Central Twiddle Dictionaries for Vector and Streaming NTTs</title>
+      <link>https://arxiv.org/abs/2612.40350</link>
+      <guid isPermaLink="false">auto-a1a0e2d5083fa53b</guid>
+      <description>arXiv:2612.40350v1 Announce Type: new Abstract: Shifting the origins of the short transforms in a two-pass number-theoretic transform (NTT) changes which central twiddle factors coincide. We derive the exact minimum number of distinct facto</description>
     </item>
     <item>
-      <title>[arXiv Hardware] LoopSlice-CIM: Cross-Loop Incremental Compute-in-Memory for Looped LLMs</title>
-      <link>https://arxiv.org/abs/2612.38614</link>
-      <guid isPermaLink="false">auto-f26077c09cb6d4c9</guid>
-      <description>arXiv:2612.38614v1 Announce Type: new Abstract: Deploying reasoning-capable large language models (LLMs) at the edge demands compact parameter counts. Looped LLMs reduce model size by reusing one shared block across 3-32 passes per token, w</description>
+      <title>[arXiv Hardware] HiVa-GRPO: Calibrated Hints and Harder Variants for Reinforcement Learning of Verilog Generation</title>
+      <link>https://arxiv.org/abs/2612.40506</link>
+      <guid isPermaLink="false">auto-5f22c70b1cfb6f54</guid>
+      <description>arXiv:2612.40506v1 Announce Type: new Abstract: Reinforcement learning with verifiable rewards has become the main recipe for training large language models (LLMs) to write Verilog, and group relative policy optimization (GRPO) is its most </description>
     </item>
     <item>
-      <title>[arXiv Hardware] DynAI: Coupled Dynamic Behavior Synthesis for Frontier LLM System Simulation</title>
-      <link>https://arxiv.org/abs/2612.38243</link>
-      <guid isPermaLink="false">auto-5219b72c32a77f1f</guid>
-      <description>arXiv:2612.38243v1 Announce Type: new Abstract: Frontier large language models (LLMs) rely on four coupled input- and state-dependent dynamic mechanisms: Mixture-of-Experts (MoE) routing, cross-request Prefix KV reuse, Dynamic Sparse Attent</description>
+      <title>[vllm-project/vllm] v0.36.0rc2</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
+      <guid isPermaLink="false">auto-ec72c5cf408b4b35</guid>
+      <description>[Bugfix][MiniMax-M3] Chunk eager vision tower forward to bound peak a…</description>
     </item>
     <item>
-      <title>[arXiv Hardware] Adelia: A 4nm LLM Processing Unit with Streamlined Dataflow and Dual-Mode Parallelism for Maximizing Hardware Efficiency</title>
-      <link>https://arxiv.org/abs/2612.38093</link>
-      <guid isPermaLink="false">auto-840fce99bf1c7dd4</guid>
-      <description>arXiv:2612.38093v1 Announce Type: new Abstract: The proliferation of large language models as cross-domain foundation models is fueled by aggressive scaling in both parameter counts and inference-time computation. The emergence of sophistic</description>
+      <title>[Physics World] Physics World’s podcasts: highlights of 2026 include public trust in science and sci-fi films</title>
+      <link>https://physicsworld.com/a/physics-worlds-podcasts-highlights-of-2026-include-static-electricity-and-sci-fi-films/</link>
+      <guid isPermaLink="false">auto-5bcd614eee17b7e5</guid>
+      <description>Static electricity and Stephen Hawking’s life are also explored The post &lt;em&gt;Physics World&lt;/em&gt;’s podcasts: highlights of 2026 include public trust in science and sci-fi films appeared first on Physics World .</description>
     </item>
     <item>
-      <title>[arXiv Hardware] AutoKernel: Crossing the Opaque Custom-Call Wall via HLO-Boundary-Aware Bi-Level Optimization on Cloud TPU v7x</title>
-      <link>https://arxiv.org/abs/2612.38023</link>
-      <guid isPermaLink="false">auto-455dae523b906b74</guid>
-      <description>arXiv:2612.38023v1 Announce Type: new Abstract: Automated kernel synthesis optimizes tensor operators on isolated micro-benchmarks under the assumption that local speedups compose inside full models. Under whole-graph XLA compilation on Clo</description>
+      <title>[arXiv Math] Regulating periods and Hausdorff measure of Weierstrass-type functions</title>
+      <link>https://arxiv.org/abs/2612.39545</link>
+      <guid isPermaLink="false">auto-5a1cfefd48258db4</guid>
+      <description>arXiv:2612.39545v1 Announce Type: new Abstract: We study regulating periods and Hausdorff measure for Weierstrass-type functions of the form \[ W^{\phi}_{\lambda,b}(x)=\sum_{n=0}^{\infty}\lambda^{n}\phi(b^{n}x), \quad x\in\mathbb{R}, \] whe</description>
     </item>
     <item>
-      <title>[arXiv Hardware] Accurate Models of Intel XMX and Xeon AMX Floating-Point Matrix Multipliers</title>
-      <link>https://arxiv.org/abs/2612.37941</link>
-      <guid isPermaLink="false">auto-3e5d2f49f40a1fe6</guid>
-      <description>arXiv:2612.37941v1 Announce Type: new Abstract: Bit-accurate models of NVIDIA tensor cores and AMD matrix cores, built by numerical feature testing, show that the numerics of these units differ between vendors and between generations. The X</description>
+      <title>[arXiv Math] Analytic Umbral Reconstruction and Semiclassical Analysis of the $5_2^-$ Habiro Series</title>
+      <link>https://arxiv.org/abs/2612.39585</link>
+      <guid isPermaLink="false">auto-d0561c84bb973e49</guid>
+      <description>arXiv:2612.39585v1 Announce Type: new Abstract: For generic colour at fixed $0&lt;q&lt;1$, the Habiro interpolation series of the twist knot $5_2^-$ has quadratic exponential coefficient growth and lies outside every finite Gevrey class. We recon</description>
     </item>
     <item>
-      <title>[arXiv Robotics] Exo-UMI: An In-the-Wild Robot Teaching System with Exoskeleton Tracking and the Action-Conditioned Tactile Expert</title>
-      <link>https://arxiv.org/abs/2612.38187</link>
-      <guid isPermaLink="false">auto-bd2651bf3514745d</guid>
-      <description>arXiv:2612.38187v1 Announce Type: new Abstract: Portable robot demonstration collection can scale imitation learning efficiently, but appearance-based tracking and vision-only policies remain brittle in contact-rich tasks. We present Exo-UM</description>
+      <title>[arXiv Physics] Pathologies of massless self-interacting vectors</title>
+      <link>https://arxiv.org/abs/2612.38974</link>
+      <guid isPermaLink="false">auto-816fe82c867ae06c</guid>
+      <description>arXiv:2612.38974v1 Announce Type: new Abstract: Self-interacting vector fields are known to suffer from loss of hyperbolicity. It has been suggested that the massless limit of a self-interacting vector with a quartic potential is an excepti</description>
+    </item>
+    <item>
+      <title>[arXiv Physics] Diminishing Dark Energy and the Evolution of Gravitational Waves in an FLRW Universe in $f(R,T)$ Gravity</title>
+      <link>https://arxiv.org/abs/2612.38983</link>
+      <guid isPermaLink="false">auto-266c5a6672d243c2</guid>
+      <description>arXiv:2612.38983v1 Announce Type: new Abstract: We propose an $f(R,T)$ gravity model with $T$ being the trace of the energy--momentum tensor of standard matter, without introducing any exotic forms of matter. This model allows for two scena</description>
+    </item>
+    <item>
+      <title>[arXiv Physics] Observational Constraints on Two-Component Dark Energy with Joint GRB Calibration</title>
+      <link>https://arxiv.org/abs/2612.38987</link>
+      <guid isPermaLink="false">auto-7663dae009e6c1f9</guid>
+      <description>arXiv:2612.38987v1 Announce Type: new Abstract: We constrain a two-component dark energy model using GOLD120 GRB, CC, Pantheon+SH0ES supernovae, and DESI DR2 BAO. Cosmological and Amati relation parameters are fitted jointly. The CPL parame</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] (Why) Are AI Models Dishonest?</title>
+      <link>https://arxiv.org/abs/2612.37768</link>
+      <guid isPermaLink="false">auto-f54b100f5e405b53</guid>
+      <description>arXiv:2612.37768v1 Announce Type: new Abstract: Large language models may generate &quot;dishonest&quot; claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable </description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems</title>
+      <link>https://arxiv.org/abs/2612.37838</link>
+      <guid isPermaLink="false">auto-97033299652454a1</guid>
+      <description>arXiv:2612.37838v1 Announce Type: new Abstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grad</description>
+    </item>
+    <item>
+      <title>[arXiv cs.AI] The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs</title>
+      <link>https://arxiv.org/abs/2612.37840</link>
+      <guid isPermaLink="false">auto-af58e252121f040e</guid>
+      <description>arXiv:2612.37840v1 Announce Type: new Abstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changi</description>
     </item>
   </channel>
 </rss>

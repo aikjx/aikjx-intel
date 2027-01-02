@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T10:43:25Z",
+  "generatedAt": "2027-01-02T10:53:21Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 319.0
+    "avgSourceLatencyMs": 355.5
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 350,
-      "reliabilityScore": 100
+      "latencyMs": 1087,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 222,
+      "latencyMs": 209,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 782,
+      "latencyMs": 603,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 674,
+      "latencyMs": 508,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 93,
+      "latencyMs": 58,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 103,
+      "latencyMs": 282,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 99,
+      "latencyMs": 5,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 830,
-      "reliabilityScore": 98
+      "latencyMs": 752,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 18,
+      "latencyMs": 10,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 19,
+      "latencyMs": 41,
       "reliabilityScore": 95
     }
   ],
@@ -171,36 +171,36 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1128.0,
-      "topScore": 1668,
+      "avgEngagement": 1124.25,
+      "topScore": 1680,
       "topTitle": "What if the bottleneck is software demand, not supply?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 603.25,
-      "topScore": 897,
+      "avgEngagement": 471.0,
+      "topScore": 912,
       "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 174.0,
-      "topScore": 388,
+      "avgEngagement": 175.8,
+      "topScore": 391,
       "topTitle": "The Mac I Want is Linux"
     },
     {
       "platform": "HuggingFace",
       "postCount": 5,
-      "avgEngagement": 77.0,
-      "topScore": 235,
+      "avgEngagement": 79.0,
+      "topScore": 240,
       "topTitle": "MetaEnv: Learning to Build an Agent-Native World"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 61.33,
-      "topScore": 90,
+      "avgEngagement": 62.0,
+      "topScore": 94,
       "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
   ],
