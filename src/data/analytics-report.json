@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2027-01-02T11:13:18Z",
+  "generatedAt": "2027-01-02T11:22:52Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
   "llmCallsThisRun": 0,
   "tokensSavedVsFullLlmPct": 100.0,
   "funnel": {
-    "rawCandidates": 166,
-    "dedupedFiltered": 11,
+    "rawCandidates": 167,
+    "dedupedFiltered": 12,
     "publishedSignals": 155,
     "socialPosts": 28,
     "historyArchive": 152,
-    "noiseReductionPct": 6.63,
+    "noiseReductionPct": 7.19,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 239.1
+    "avgSourceLatencyMs": 332.5
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 143,
-      "reliabilityScore": 100
+      "latencyMs": 404,
+      "reliabilityScore": 99
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 212,
+      "latencyMs": 286,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 597,
-      "reliabilityScore": 99
+      "latencyMs": 823,
+      "reliabilityScore": 98
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 626,
+      "latencyMs": 727,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 8,
+      "latencyMs": 43,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 58,
+      "latencyMs": 127,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 2,
+      "latencyMs": 124,
       "reliabilityScore": 95
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 741,
+      "latencyMs": 773,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 2,
+      "latencyMs": 9,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 2,
+      "latencyMs": 9,
       "reliabilityScore": 95
     }
   ],
@@ -171,23 +171,23 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1144.75,
-      "topScore": 1698,
+      "avgEngagement": 1148.75,
+      "topScore": 1700,
       "topTitle": "What if the bottleneck is software demand, not supply?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 502.75,
-      "topScore": 957,
+      "avgEngagement": 512.5,
+      "topScore": 967,
       "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 174.4,
-      "topScore": 394,
-      "topTitle": "The Mac I Want is Linux"
+      "avgEngagement": 100.6,
+      "topScore": 336,
+      "topTitle": "Agents Don’t Hallucinate"
     },
     {
       "platform": "HuggingFace",
@@ -199,7 +199,7 @@
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 63.33,
+      "avgEngagement": 64.33,
       "topScore": 96,
       "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
@@ -299,7 +299,7 @@
       "estimatedMonthlyCostUsd": 0.0,
       "estimatedRunLatencySec": 1.8,
       "memoryFootprintMb": 18,
-      "noiseFilterPct": 6.63,
+      "noiseFilterPct": 7.19,
       "overallScore": 96,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": true,
@@ -336,7 +336,7 @@
       "estimatedMonthlyCostUsd": 0.45,
       "estimatedRunLatencySec": 5.5,
       "memoryFootprintMb": 24,
-      "noiseFilterPct": 6.63,
+      "noiseFilterPct": 7.19,
       "overallScore": 91,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": false,
@@ -373,7 +373,7 @@
       "estimatedMonthlyCostUsd": 8.5,
       "estimatedRunLatencySec": 42.0,
       "memoryFootprintMb": 680,
-      "noiseFilterPct": 6.63,
+      "noiseFilterPct": 7.19,
       "overallScore": 68,
       "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
       "isRecommendedDefault": false,
@@ -397,6 +397,6 @@
       ]
     }
   ],
-  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 6.6% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
-  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 6.6% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 7.2% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 7.2% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
 }
