@@ -1,113 +1,113 @@
 {
-  "runId": "rust-20270102T045255Z",
-  "lastRunAt": "2027-01-02T04:52:55Z",
+  "runId": "rust-20270102T050228Z",
+  "lastRunAt": "2027-01-02T05:02:28Z",
   "scheduleInterval": "每 10 分钟自动巡检 (Rust 并行引擎)",
   "mode": "auto-rss",
   "executionReady": true,
   "totalSignals": 154,
   "addedCount": 0,
-  "dedupedCount": 20,
-  "summaryNote": "Rust 并行引擎本轮巡检完成：新增 0 条，SimHash/URL 去重 20 条，错误 0 个信源。",
+  "dedupedCount": 12,
+  "summaryNote": "Rust 并行引擎本轮巡检完成：新增 0 条，SimHash/URL 去重 12 条，错误 0 个信源。",
   "sources": [
     {
       "name": "vLLM Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 222,
+      "latencyMs": 465,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（222ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（465ms）"
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 206,
+      "latencyMs": 222,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（206ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（222ms）"
     },
     {
       "name": "uv Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 752,
+      "latencyMs": 814,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（752ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（814ms）"
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 626,
+      "latencyMs": 713,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（626ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（713ms）"
     },
     {
       "name": "arXiv cs.AI",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 36,
+      "latencyMs": 74,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（36ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（74ms）"
     },
     {
       "name": "arXiv math.GM",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 99,
+      "fetchedCount": 0,
+      "latencyMs": 111,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（99ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（111ms）"
     },
     {
       "name": "arXiv physics.gen-ph",
       "kind": "physics-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 15,
+      "fetchedCount": 0,
+      "latencyMs": 59,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（15ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（59ms）"
     },
     {
       "name": "Physics World",
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 859,
+      "latencyMs": 1055,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（859ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（1055ms）"
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 136,
+      "fetchedCount": 0,
+      "latencyMs": 112,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（136ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（112ms）"
     },
     {
       "name": "arXiv cs.AR (Hardware Architecture)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 15,
+      "fetchedCount": 0,
+      "latencyMs": 59,
       "consecutiveErrors": 0,
-      "lastCheckedAt": "2027-01-02T04:52:55Z",
-      "note": "Rust 并发抓取成功（15ms）"
+      "lastCheckedAt": "2027-01-02T05:02:28Z",
+      "note": "Rust 并发抓取成功（59ms）"
     }
   ]
 }

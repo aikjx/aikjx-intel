@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2027-01-02T04:52:57Z",
+  "generatedAt": "2027-01-02T05:02:34Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
   "llmCallsThisRun": 0,
   "tokensSavedVsFullLlmPct": 100.0,
   "funnel": {
-    "rawCandidates": 174,
-    "dedupedFiltered": 20,
+    "rawCandidates": 166,
+    "dedupedFiltered": 12,
     "publishedSignals": 154,
     "socialPosts": 28,
     "historyArchive": 151,
-    "noiseReductionPct": 11.49,
+    "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 296.6
+    "avgSourceLatencyMs": 368.4
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 222,
-      "reliabilityScore": 100
+      "latencyMs": 465,
+      "reliabilityScore": 99
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 206,
+      "latencyMs": 222,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 752,
-      "reliabilityScore": 99
+      "latencyMs": 814,
+      "reliabilityScore": 98
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 626,
+      "latencyMs": 713,
       "reliabilityScore": 99
     },
     {
@@ -54,48 +54,48 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 36,
+      "latencyMs": 74,
       "reliabilityScore": 100
     },
     {
       "name": "arXiv math.GM",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 99,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 111,
+      "reliabilityScore": 95
     },
     {
       "name": "arXiv physics.gen-ph",
       "kind": "physics-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 15,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 59,
+      "reliabilityScore": 95
     },
     {
       "name": "Physics World",
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 859,
+      "latencyMs": 1055,
       "reliabilityScore": 98
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 136,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 112,
+      "reliabilityScore": 95
     },
     {
       "name": "arXiv cs.AR (Hardware Architecture)",
       "kind": "arxiv-rss",
       "status": "ok",
-      "fetchedCount": 2,
-      "latencyMs": 15,
-      "reliabilityScore": 100
+      "fetchedCount": 0,
+      "latencyMs": 59,
+      "reliabilityScore": 95
     }
   ],
   "domainDistribution": [
@@ -171,22 +171,22 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1197.25,
-      "topScore": 2366,
+      "avgEngagement": 1203.25,
+      "topScore": 2379,
       "topTitle": "Ask HN: What career will you switch to when AI replaces developers?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 388.5,
-      "topScore": 735,
+      "avgEngagement": 397.0,
+      "topScore": 741,
       "topTitle": "Please enjoy the first cat photo of 2027, I assure you there will be others"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 154.4,
-      "topScore": 370,
+      "avgEngagement": 154.8,
+      "topScore": 372,
       "topTitle": "The Mac I Want is Linux"
     },
     {
@@ -299,7 +299,7 @@
       "estimatedMonthlyCostUsd": 0.0,
       "estimatedRunLatencySec": 1.8,
       "memoryFootprintMb": 18,
-      "noiseFilterPct": 11.49,
+      "noiseFilterPct": 7.23,
       "overallScore": 96,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": true,
@@ -336,7 +336,7 @@
       "estimatedMonthlyCostUsd": 0.45,
       "estimatedRunLatencySec": 5.5,
       "memoryFootprintMb": 24,
-      "noiseFilterPct": 11.49,
+      "noiseFilterPct": 7.23,
       "overallScore": 91,
       "licenseSafety": "Permissive Only (MIT / Apache-2.0 / BSD)",
       "isRecommendedDefault": false,
@@ -373,7 +373,7 @@
       "estimatedMonthlyCostUsd": 8.5,
       "estimatedRunLatencySec": 42.0,
       "memoryFootprintMb": 680,
-      "noiseFilterPct": 11.49,
+      "noiseFilterPct": 7.23,
       "overallScore": 68,
       "licenseSafety": "Apache-2.0 (Crawl4AI Attribution Required)",
       "isRecommendedDefault": false,
@@ -397,6 +397,6 @@
       ]
     }
   ],
-  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 11.5% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
-  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 11.5% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
+  "recommendationZh": "当前默认首选【zero-token】作为 10 分钟常驻采集配置：0 Token 消耗、0 密钥依赖、SimHash 去重过滤 7.2% 噪声且合规闸门全通过；当需要双语导读时再按需切换【min-token】（仅对 Top-3 增量调用 LLM，实测仍节省 >92% Token）。",
+  "recommendationEn": "Recommended default for 10-min unattended collection is [zero-token]: 0 LLM tokens, $0 recurring API cost, 7.2% noise reduction via SimHash/URL dedup; switch to [min-token] only for Top-3 novel breaking digests (still saving >92% tokens vs full-page LLM crawling)."
 }
