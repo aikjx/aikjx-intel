@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T053322Z",
-  "generatedAt": "2027-01-02T05:33:22Z",
+  "runId": "social-20270102T054251Z",
+  "generatedAt": "2027-01-02T05:42:51Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 68%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,10 +71,10 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（475 赞 / 968 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（479 赞 / 975 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2411,
+      "engagementScore": 2429,
       "publishedAt": "2027-01-01"
     },
     {
@@ -101,20 +101,20 @@
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（750 赞 / 243 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（752 赞 / 243 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1236,
+      "engagementScore": 1238,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（424 赞 / 382 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（427 赞 / 386 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1188,
+      "engagementScore": 1199,
       "publishedAt": "2027-01-01"
     },
     {
@@ -124,17 +124,17 @@
       "summary": "Please enjoy the first cat photo of 2027, I assure you there will be others",
       "url": "https://mastodon.social/@scalzi/117889135013224516",
       "topic": "科技与效率泛谈",
-      "engagementScore": 753,
+      "engagementScore": 761,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（337 赞 / 203 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（340 赞 / 205 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 743,
+      "engagementScore": 750,
       "publishedAt": "2027-01-01"
     },
     {
@@ -151,10 +151,10 @@
       "id": "hn-51148557",
       "platform": "Hacker News",
       "title": "Newer Claude seems more willing to implement user tracking",
-      "summary": "HN 首页热议（284 赞 / 103 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（284 赞 / 104 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 490,
+      "engagementScore": 492,
       "publishedAt": "2027-01-01"
     },
     {
@@ -164,7 +164,7 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 418,
+      "engagementScore": 428,
       "publishedAt": "2027-01-02"
     },
     {
@@ -184,17 +184,7 @@
       "summary": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：",
       "url": "https://www.v2ex.com/t/1269262",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 336,
-      "publishedAt": "2027-01-02"
-    },
-    {
-      "id": "masto-117889950662474809",
-      "platform": "Mastodon",
-      "title": "The main reason to drop a MOAB right now is to generate news that we dropped a MOAB beca",
-      "summary": "The main reason to drop a MOAB right now is to generate news that we dropped a MOAB because dropping a MOAB sounds way cooler than raping kids on Epstein’s island, and because Hegseth is a weak-ass mo",
-      "url": "https://mstdn.social/@mcnado/117889950555778374",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 312,
+      "engagementScore": 340,
       "publishedAt": "2027-01-02"
     },
     {
@@ -218,6 +208,16 @@
       "publishedAt": "2026-12-22"
     },
     {
+      "id": "masto-117890263079994741",
+      "platform": "Mastodon",
+      "title": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as",
+      "summary": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as soon as possible. Trump is desperately trying to maintain relevance by unleashing violence in the U.S. and abro",
+      "url": "https://mastodon.social/@heidilifeldman/117890263079994741",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 161,
+      "publishedAt": "2027-01-02"
+    },
+    {
       "id": "v2-1269250",
       "platform": "V2EX",
       "title": "下单近 200 次肯德基外送在今年最后一天被拉黑",
@@ -225,16 +225,6 @@
       "url": "https://www.v2ex.com/t/1269250",
       "topic": "科技与效率泛谈",
       "engagementScore": 152,
-      "publishedAt": "2027-01-02"
-    },
-    {
-      "id": "masto-117890263079994741",
-      "platform": "Mastodon",
-      "title": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as",
-      "summary": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as soon as possible. Trump is desperately trying to maintain relevance by unleashing violence in the U.S. and abro",
-      "url": "https://mastodon.social/@heidilifeldman/117890263079994741",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 146,
       "publishedAt": "2027-01-02"
     },
     {
@@ -246,6 +236,16 @@
       "topic": "科技与效率泛谈",
       "engagementScore": 140,
       "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "masto-117890309108010157",
+      "platform": "Mastodon",
+      "title": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb o",
+      "summary": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb of H-6 high explosives. It is the largest and most powerful non-nuclear weapon that the US military has. Each bom",
+      "url": "https://mastodon.social/@QasimRashid/117890309108010157",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 131,
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "v2-1269358",
@@ -301,10 +301,10 @@
       "id": "lob-plbpv3",
       "platform": "Lobsters",
       "title": "meta: Add a neutral \"I disagree\" flag",
-      "summary": "Lobsters 硬核系统社区讨论（标签: meta，10 分 / 5 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: meta，10 分 / 6 评论）。",
       "url": "https://lobste.rs/s/plbpv3",
       "topic": "科技与效率泛谈",
-      "engagementScore": 40,
+      "engagementScore": 42,
       "publishedAt": "2027-01-01"
     },
     {
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 354,
-      "note": "Rust 合规公开接口并发抓取成功（354ms）"
+      "latencyMs": 207,
+      "note": "Rust 合规公开接口并发抓取成功（207ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 105,
-      "note": "Rust 合规公开接口并发抓取成功（105ms）"
+      "latencyMs": 107,
+      "note": "Rust 合规公开接口并发抓取成功（107ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 315,
-      "note": "Rust 合规公开接口并发抓取成功（315ms）"
+      "latencyMs": 228,
+      "note": "Rust 合规公开接口并发抓取成功（228ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 69,
-      "note": "Rust 合规公开接口并发抓取成功（69ms）"
+      "latencyMs": 70,
+      "note": "Rust 合规公开接口并发抓取成功（70ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 1037,
-      "note": "Rust 合规公开接口并发抓取成功（1037ms）"
+      "latencyMs": 550,
+      "note": "Rust 合规公开接口并发抓取成功（550ms）"
     }
   ]
 }
