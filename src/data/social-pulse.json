@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T075729Z",
-  "generatedAt": "2027-01-02T07:57:29Z",
+  "runId": "social-20270102T080330Z",
+  "generatedAt": "2027-01-02T08:03:30Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,10 +71,10 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（522 赞 / 1033 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（524 赞 / 1040 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2588,
+      "engagementScore": 2604,
       "publishedAt": "2027-01-01"
     },
     {
@@ -91,40 +91,40 @@
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（573 赞 / 501 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（574 赞 / 501 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1575,
+      "engagementScore": 1576,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（488 赞 / 440 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（492 赞 / 444 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1368,
+      "engagementScore": 1380,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（781 赞 / 248 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（781 赞 / 249 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1277,
+      "engagementScore": 1279,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（361 赞 / 220 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（362 赞 / 220 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 801,
+      "engagementScore": 802,
       "publishedAt": "2027-01-01"
     },
     {
@@ -134,27 +134,27 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 610,
+      "engagementScore": 619,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51150413",
       "platform": "Hacker News",
       "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "HN 首页热议（383 赞 / 99 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（384 赞 / 99 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "topic": "科技与效率泛谈",
-      "engagementScore": 581,
+      "engagementScore": 582,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（417 赞 / 63 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（424 赞 / 66 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 543,
+      "engagementScore": 556,
       "publishedAt": "2027-01-02"
     },
     {
@@ -164,7 +164,7 @@
       "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
       "url": "https://fediscience.org/@petergleick/117890461439630750",
       "topic": "科技与效率泛谈",
-      "engagementScore": 451,
+      "engagementScore": 470,
       "publishedAt": "2027-01-02"
     },
     {
@@ -194,7 +194,7 @@
       "summary": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb of H-6 high explosives. It is the largest and most powerful non-nuclear weapon that the US military has. Each bom",
       "url": "https://mastodon.social/@QasimRashid/117890309108010157",
       "topic": "科技与效率泛谈",
-      "engagementScore": 291,
+      "engagementScore": 297,
       "publishedAt": "2027-01-02"
     },
     {
@@ -224,7 +224,7 @@
       "summary": "Ozymandias Greets You for Caturday # Caturday # CatsOfMastodon # CatsOfFediverse # digitalphotography # Ozzy # ozymandias # himilayancat # ragdollcat # closeup # stjohns # portland # nogenerativeai",
       "url": "https://mastodon.social/@RicardoWang/117890877401528545",
       "topic": "科技与效率泛谈",
-      "engagementScore": 95,
+      "engagementScore": 100,
       "publishedAt": "2027-01-02"
     },
     {
@@ -248,6 +248,16 @@
       "publishedAt": "2027-01-02"
     },
     {
+      "id": "lob-plbpv3",
+      "platform": "Lobsters",
+      "title": "meta: Add a neutral \"I disagree\" flag",
+      "summary": "Lobsters 硬核系统社区讨论（标签: meta，14 分 / 9 评论）。",
+      "url": "https://lobste.rs/s/plbpv3",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 60,
+      "publishedAt": "2027-01-01"
+    },
+    {
       "id": "lob-gmvfn9",
       "platform": "Lobsters",
       "title": "Qubes virtio-gpu Technical Preview",
@@ -266,16 +276,6 @@
       "topic": "科技与效率泛谈",
       "engagementScore": 60,
       "publishedAt": "2027-01-02"
-    },
-    {
-      "id": "lob-plbpv3",
-      "platform": "Lobsters",
-      "title": "meta: Add a neutral \"I disagree\" flag",
-      "summary": "Lobsters 硬核系统社区讨论（标签: meta，13 分 / 9 评论）。",
-      "url": "https://lobste.rs/s/plbpv3",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 57,
-      "publishedAt": "2027-01-01"
     },
     {
       "id": "lob-uhjlwk",
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 314,
-      "note": "Rust 合规公开接口并发抓取成功（314ms）"
+      "latencyMs": 813,
+      "note": "Rust 合规公开接口并发抓取成功（813ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 154,
-      "note": "Rust 合规公开接口并发抓取成功（154ms）"
+      "latencyMs": 181,
+      "note": "Rust 合规公开接口并发抓取成功（181ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 308,
-      "note": "Rust 合规公开接口并发抓取成功（308ms）"
+      "latencyMs": 485,
+      "note": "Rust 合规公开接口并发抓取成功（485ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 192,
-      "note": "Rust 合规公开接口并发抓取成功（192ms）"
+      "latencyMs": 122,
+      "note": "Rust 合规公开接口并发抓取成功（122ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 772,
-      "note": "Rust 合规公开接口并发抓取成功（772ms）"
+      "latencyMs": 1136,
+      "note": "Rust 合规公开接口并发抓取成功（1136ms）"
     }
   ]
 }
