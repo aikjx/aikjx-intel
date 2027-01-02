@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:43:21Z",
+  "generatedAt": "2027-01-02T11:52:47Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.19,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 259.8
+    "avgSourceLatencyMs": 309.8
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 784,
+      "latencyMs": 706,
       "reliabilityScore": 99
     },
     {
@@ -30,7 +30,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 186,
+      "latencyMs": 156,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 415,
+      "latencyMs": 486,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 423,
+      "latencyMs": 463,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 8,
+      "latencyMs": 76,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 51,
+      "latencyMs": 131,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 52,
+      "latencyMs": 131,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 676,
-      "reliabilityScore": 99
+      "latencyMs": 920,
+      "reliabilityScore": 98
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 1,
+      "latencyMs": 14,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 2,
+      "latencyMs": 15,
       "reliabilityScore": 95
     }
   ],
@@ -171,21 +171,21 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1156.63,
-      "topScore": 1710,
+      "avgEngagement": 1160.25,
+      "topScore": 1713,
       "topTitle": "What if the bottleneck is software demand, not supply?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 531.5,
-      "topScore": 980,
-      "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
+      "avgEngagement": 319.75,
+      "topScore": 726,
+      "topTitle": "the coolest thing about solar and wind energy is you don't need to bomb or invade anothe"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 89.0,
+      "avgEngagement": 90.6,
       "topScore": 338,
       "topTitle": "Agents Don’t Hallucinate"
     },
@@ -199,7 +199,7 @@
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 64.67,
+      "avgEngagement": 65.0,
       "topScore": 96,
       "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
