@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:23:22Z",
+  "generatedAt": "2027-01-02T09:32:58Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 284.9
+    "avgSourceLatencyMs": 314.7
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 228,
-      "reliabilityScore": 100
+      "latencyMs": 900,
+      "reliabilityScore": 98
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 198,
+      "latencyMs": 290,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 719,
+      "latencyMs": 507,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 560,
+      "latencyMs": 511,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 50,
+      "latencyMs": 35,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 109,
+      "latencyMs": 80,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 116,
+      "latencyMs": 8,
       "reliabilityScore": 95
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 851,
+      "latencyMs": 803,
       "reliabilityScore": 98
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 10,
+      "latencyMs": 6,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 8,
+      "latencyMs": 7,
       "reliabilityScore": 95
     }
   ],
@@ -171,15 +171,15 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1076.25,
+      "avgEngagement": 1081.75,
       "topScore": 1647,
       "topTitle": "River-1-Base: 2.66T-parameter open-weight model"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 450.75,
-      "topScore": 706,
+      "avgEngagement": 475.25,
+      "topScore": 735,
       "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
     },
     {

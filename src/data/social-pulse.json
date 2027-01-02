@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T092321Z",
-  "generatedAt": "2027-01-02T09:23:21Z",
+  "runId": "social-20270102T093257Z",
+  "generatedAt": "2027-01-02T09:32:57Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 68%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -72,40 +72,40 @@
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（593 赞 / 511 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（595 赞 / 513 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1615,
+      "engagementScore": 1621,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（527 赞 / 465 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（531 赞 / 470 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1457,
+      "engagementScore": 1471,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（795 赞 / 251 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（796 赞 / 251 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1297,
+      "engagementScore": 1298,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（379 赞 / 226 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（382 赞 / 227 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 831,
+      "engagementScore": 836,
       "publishedAt": "2027-01-01"
     },
     {
@@ -115,7 +115,7 @@
       "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
       "url": "https://fediscience.org/@petergleick/117890461439630750",
       "topic": "科技与效率泛谈",
-      "engagementScore": 706,
+      "engagementScore": 735,
       "publishedAt": "2027-01-02"
     },
     {
@@ -125,37 +125,37 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 700,
+      "engagementScore": 710,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（484 赞 / 82 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（491 赞 / 86 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 648,
+      "engagementScore": 663,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51150413",
       "platform": "Hacker News",
       "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "HN 首页热议（391 赞 / 100 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（391 赞 / 101 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "topic": "科技与效率泛谈",
-      "engagementScore": 591,
+      "engagementScore": 593,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148557",
       "platform": "Hacker News",
       "title": "Newer Claude seems more willing to implement user tracking",
-      "summary": "HN 首页热议（302 赞 / 111 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（303 赞 / 111 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 524,
+      "engagementScore": 525,
       "publishedAt": "2027-01-01"
     },
     {
@@ -175,7 +175,7 @@
       "summary": "the coolest thing about solar and wind energy is you don't need to bomb or invade another country to get it",
       "url": "https://mastodon.social/@greenpeace/117891247049881672",
       "topic": "科技与效率泛谈",
-      "engagementScore": 316,
+      "engagementScore": 356,
       "publishedAt": "2027-01-02"
     },
     {
@@ -209,6 +209,16 @@
       "publishedAt": "2026-12-30"
     },
     {
+      "id": "masto-117891398903990604",
+      "platform": "Mastodon",
+      "title": "# notesArt # mastoArt # art # illustration # fediArt",
+      "summary": "# notesArt # mastoArt # art # illustration # fediArt",
+      "url": "https://mastodon.social/@csilverman/117891398903990604",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 100,
+      "publishedAt": "2027-01-02"
+    },
+    {
       "id": "v2-1269358",
       "platform": "V2EX",
       "title": "一个自动标注难词的 实时翻译字幕 app，送兑换码",
@@ -237,16 +247,6 @@
       "topic": "科技与效率泛谈",
       "engagementScore": 81,
       "publishedAt": "2027-01-01"
-    },
-    {
-      "id": "masto-117891398903990604",
-      "platform": "Mastodon",
-      "title": "# notesArt # mastoArt # art # illustration # fediArt",
-      "summary": "# notesArt # mastoArt # art # illustration # fediArt",
-      "url": "https://mastodon.social/@csilverman/117891398903990604",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 81,
-      "publishedAt": "2027-01-02"
     },
     {
       "id": "v2-1269361",
@@ -344,36 +344,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 299,
-      "note": "Rust 合规公开接口并发抓取成功（299ms）"
+      "latencyMs": 250,
+      "note": "Rust 合规公开接口并发抓取成功（250ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 278,
-      "note": "Rust 合规公开接口并发抓取成功（278ms）"
+      "latencyMs": 156,
+      "note": "Rust 合规公开接口并发抓取成功（156ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 151,
-      "note": "Rust 合规公开接口并发抓取成功（151ms）"
+      "latencyMs": 467,
+      "note": "Rust 合规公开接口并发抓取成功（467ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 139,
-      "note": "Rust 合规公开接口并发抓取成功（139ms）"
+      "latencyMs": 44,
+      "note": "Rust 合规公开接口并发抓取成功（44ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 542,
-      "note": "Rust 合规公开接口并发抓取成功（542ms）"
+      "latencyMs": 508,
+      "note": "Rust 合规公开接口并发抓取成功（508ms）"
     }
   ]
 }
