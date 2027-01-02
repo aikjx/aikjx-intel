@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:32:58Z",
+  "generatedAt": "2027-01-02T09:43:25Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 314.7
+    "avgSourceLatencyMs": 230.7
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 900,
-      "reliabilityScore": 98
+      "latencyMs": 145,
+      "reliabilityScore": 100
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 290,
+      "latencyMs": 311,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 507,
-      "reliabilityScore": 99
+      "latencyMs": 123,
+      "reliabilityScore": 100
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 511,
+      "latencyMs": 552,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 35,
+      "latencyMs": 6,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 80,
+      "latencyMs": 43,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 8,
+      "latencyMs": 44,
       "reliabilityScore": 95
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 803,
+      "latencyMs": 1080,
       "reliabilityScore": 98
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 6,
+      "latencyMs": 1,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 7,
+      "latencyMs": 2,
       "reliabilityScore": 95
     }
   ],
@@ -171,21 +171,21 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1081.75,
-      "topScore": 1647,
+      "avgEngagement": 1086.5,
+      "topScore": 1649,
       "topTitle": "River-1-Base: 2.66T-parameter open-weight model"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 475.25,
-      "topScore": 735,
+      "avgEngagement": 498.25,
+      "topScore": 768,
       "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 167.6,
+      "avgEngagement": 170.0,
       "topScore": 386,
       "topTitle": "The Mac I Want is Linux"
     },
