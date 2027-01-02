@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T09:02:53Z",
+  "generatedAt": "2027-01-02T09:13:25Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 297.0
+    "avgSourceLatencyMs": 265.6
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 214,
-      "reliabilityScore": 100
+      "latencyMs": 772,
+      "reliabilityScore": 99
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 234,
+      "latencyMs": 187,
       "reliabilityScore": 100
     },
     {
@@ -38,7 +38,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 664,
+      "latencyMs": 501,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 579,
+      "latencyMs": 477,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 71,
+      "latencyMs": 10,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 113,
+      "latencyMs": 49,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 14,
+      "latencyMs": 48,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 954,
-      "reliabilityScore": 98
+      "latencyMs": 608,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 112,
+      "latencyMs": 2,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 15,
+      "latencyMs": 2,
       "reliabilityScore": 95
     }
   ],
@@ -171,22 +171,22 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1068.13,
-      "topScore": 1646,
+      "avgEngagement": 1072.13,
+      "topScore": 1647,
       "topTitle": "River-1-Base: 2.66T-parameter open-weight model"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 421.25,
-      "topScore": 691,
+      "avgEngagement": 445.25,
+      "topScore": 696,
       "topTitle": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fund"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
       "avgEngagement": 167.6,
-      "topScore": 383,
+      "topScore": 386,
       "topTitle": "The Mac I Want is Linux"
     },
     {
@@ -199,8 +199,8 @@
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 56.33,
-      "topScore": 88,
+      "avgEngagement": 57.0,
+      "topScore": 90,
       "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
   ],
