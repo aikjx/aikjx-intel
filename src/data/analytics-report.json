@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:03:37Z",
+  "generatedAt": "2027-01-02T06:13:18Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 240.5
+    "avgSourceLatencyMs": 316.5
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 161,
-      "reliabilityScore": 100
+      "latencyMs": 772,
+      "reliabilityScore": 99
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 226,
+      "latencyMs": 247,
       "reliabilityScore": 100
     },
     {
@@ -38,23 +38,23 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 120,
-      "reliabilityScore": 100
+      "latencyMs": 549,
+      "reliabilityScore": 99
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 556,
-      "reliabilityScore": 99
+      "latencyMs": 838,
+      "reliabilityScore": 98
     },
     {
       "name": "arXiv cs.AI",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 12,
+      "latencyMs": 8,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 97,
+      "latencyMs": 119,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 92,
+      "latencyMs": 119,
       "reliabilityScore": 95
     },
     {
@@ -78,8 +78,8 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 1137,
-      "reliabilityScore": 98
+      "latencyMs": 509,
+      "reliabilityScore": 99
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
@@ -171,28 +171,28 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1224.63,
-      "topScore": 2451,
+      "avgEngagement": 1229.38,
+      "topScore": 2452,
       "topTitle": "Ask HN: What career will you switch to when AI replaces developers?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 387.75,
-      "topScore": 769,
+      "avgEngagement": 398.75,
+      "topScore": 778,
       "topTitle": "Please enjoy the first cat photo of 2027, I assure you there will be others"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 157.0,
+      "avgEngagement": 158.0,
       "topScore": 372,
       "topTitle": "The Mac I Want is Linux"
     },
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 126.33,
+      "avgEngagement": 126.67,
       "topScore": 346,
       "topTitle": "[Opus 5.6 免费用] 新年回馈 V 友，评论送 $100 Claude 额度！"
     },
