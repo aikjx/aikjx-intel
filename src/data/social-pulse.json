@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T065228Z",
-  "generatedAt": "2027-01-02T06:52:28Z",
+  "runId": "social-20270102T070238Z",
+  "generatedAt": "2027-01-02T07:02:38Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,60 +71,60 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（502 赞 / 995 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（504 赞 / 1000 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2492,
+      "engagementScore": 2504,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（1100 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1102 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1634,
+      "engagementScore": 1636,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（558 赞 / 496 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（561 赞 / 496 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1550,
+      "engagementScore": 1553,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（456 赞 / 414 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（465 赞 / 419 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1284,
+      "engagementScore": 1303,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（766 赞 / 246 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（770 赞 / 247 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1258,
+      "engagementScore": 1264,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（352 赞 / 218 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（354 赞 / 219 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 788,
+      "engagementScore": 792,
       "publishedAt": "2027-01-01"
     },
     {
@@ -144,17 +144,17 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 509,
+      "engagementScore": 516,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（353 赞 / 55 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（372 赞 / 57 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 463,
+      "engagementScore": 486,
       "publishedAt": "2027-01-02"
     },
     {
@@ -174,17 +174,17 @@
       "summary": "感谢各位 V 友一直以来的支持！ 新年到来之际，为回馈社区，特意准备了一波元旦限时福利： 🎁 元旦专属福利 免费体验 Claude Opus 5.6 回帖送 $100 Claude Code 额度 限时活动，领取后 3 天内用完 参与方式 访问：https://freemodel.dev 活动时间：",
       "url": "https://www.v2ex.com/t/1269262",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 348,
+      "engagementScore": 350,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "lob-y8xygr",
       "platform": "Lobsters",
       "title": "Agents Don’t Hallucinate",
-      "summary": "Lobsters 硬核系统社区讨论（标签: ai，68 分 / 40 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: ai，68 分 / 41 评论）。",
       "url": "https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 284,
+      "engagementScore": 286,
       "publishedAt": "2027-01-01"
     },
     {
@@ -194,7 +194,7 @@
       "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
       "url": "https://fediscience.org/@petergleick/117890461439630750",
       "topic": "科技与效率泛谈",
-      "engagementScore": 263,
+      "engagementScore": 280,
       "publishedAt": "2027-01-02"
     },
     {
@@ -204,7 +204,7 @@
       "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the w",
       "url": "https://huggingface.co/papers/2612.39189",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 225,
+      "engagementScore": 230,
       "publishedAt": "2026-12-22"
     },
     {
@@ -214,7 +214,7 @@
       "summary": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as soon as possible. Trump is desperately trying to maintain relevance by unleashing violence in the U.S. and abro",
       "url": "https://mastodon.social/@heidilifeldman/117890263079994741",
       "topic": "科技与效率泛谈",
-      "engagementScore": 213,
+      "engagementScore": 226,
       "publishedAt": "2027-01-02"
     },
     {
@@ -224,7 +224,7 @@
       "summary": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb of H-6 high explosives. It is the largest and most powerful non-nuclear weapon that the US military has. Each bom",
       "url": "https://mastodon.social/@QasimRashid/117890309108010157",
       "topic": "科技与效率泛谈",
-      "engagementScore": 202,
+      "engagementScore": 214,
       "publishedAt": "2027-01-02"
     },
     {
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 3416,
-      "note": "Rust 合规公开接口并发抓取成功（3416ms）"
+      "latencyMs": 2399,
+      "note": "Rust 合规公开接口并发抓取成功（2399ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 160,
-      "note": "Rust 合规公开接口并发抓取成功（160ms）"
+      "latencyMs": 148,
+      "note": "Rust 合规公开接口并发抓取成功（148ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 206,
-      "note": "Rust 合规公开接口并发抓取成功（206ms）"
+      "latencyMs": 227,
+      "note": "Rust 合规公开接口并发抓取成功（227ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 196,
-      "note": "Rust 合规公开接口并发抓取成功（196ms）"
+      "latencyMs": 198,
+      "note": "Rust 合规公开接口并发抓取成功（198ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 940,
-      "note": "Rust 合规公开接口并发抓取成功（940ms）"
+      "latencyMs": 1570,
+      "note": "Rust 合规公开接口并发抓取成功（1570ms）"
     }
   ]
 }
