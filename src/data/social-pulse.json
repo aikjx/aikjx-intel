@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T110251Z",
-  "generatedAt": "2027-01-02T11:02:51Z",
+  "runId": "social-20270102T111316Z",
+  "generatedAt": "2027-01-02T11:13:16Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 75%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -60,10 +60,10 @@
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（616 赞 / 535 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（620 赞 / 539 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1686,
+      "engagementScore": 1698,
       "publishedAt": "2027-01-01"
     },
     {
@@ -80,20 +80,20 @@
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（571 赞 / 501 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（574 赞 / 503 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1573,
+      "engagementScore": 1580,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（806 赞 / 253 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（808 赞 / 253 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1312,
+      "engagementScore": 1314,
       "publishedAt": "2027-01-01"
     },
     {
@@ -103,37 +103,37 @@
       "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
       "url": "https://fediscience.org/@petergleick/117890461439630750",
       "topic": "科技与效率泛谈",
-      "engagementScore": 937,
+      "engagementScore": 957,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（397 赞 / 232 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（400 赞 / 238 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 861,
+      "engagementScore": 876,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（551 赞 / 98 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（557 赞 / 99 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 747,
+      "engagementScore": 755,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51155182",
       "platform": "Hacker News",
       "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "summary": "HN 首页热议（316 赞 / 174 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（319 赞 / 177 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.petervijeh.com/projects/iran-strike",
       "topic": "科技与效率泛谈",
-      "engagementScore": 664,
+      "engagementScore": 673,
       "publishedAt": "2027-01-02"
     },
     {
@@ -143,17 +143,17 @@
       "summary": "the coolest thing about solar and wind energy is you don't need to bomb or invade another country to get it",
       "url": "https://mastodon.social/@greenpeace/117891247049881672",
       "topic": "科技与效率泛谈",
-      "engagementScore": 617,
+      "engagementScore": 649,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51150413",
       "platform": "Hacker News",
       "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "HN 首页热议（398 赞 / 103 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（400 赞 / 104 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "topic": "科技与效率泛谈",
-      "engagementScore": 604,
+      "engagementScore": 608,
       "publishedAt": "2027-01-01"
     },
     {
@@ -193,7 +193,7 @@
       "summary": "# notesArt # mastoArt # art # illustration # fediArt",
       "url": "https://mastodon.social/@csilverman/117891398903990604",
       "topic": "科技与效率泛谈",
-      "engagementScore": 200,
+      "engagementScore": 206,
       "publishedAt": "2027-01-02"
     },
     {
@@ -203,7 +203,7 @@
       "summary": "Another glue trap victim. This Great Horned Owl needed countless baths at Gold Country Wildlife Rescue, California. Reconditioning owl feathers and readying for release takes a very long time. Want to",
       "url": "https://mas.to/@owlsintowels/117891532824930516",
       "topic": "科技与效率泛谈",
-      "engagementScore": 194,
+      "engagementScore": 199,
       "publishedAt": "2027-01-02"
     },
     {
@@ -263,7 +263,7 @@
       "summary": "首先请对方定义什么是大厂，见过太多打着“国内大厂蒸馏”名义收号的骗子的人连国内模型厂的名字都报不全，只听过 deepseek 没听过 minimax 的比比皆是。 真大厂难道搞不定在海外找几十号人注冊账号？真大厂需要偷偷摸摸找民间不知名人士牽头？真大厂会不懂风控一天报废几百个号？你是黄乐吗就帮大厂打",
       "url": "https://www.v2ex.com/t/1269386",
       "topic": "AI Agent 与编程自治",
-      "engagementScore": 56,
+      "engagementScore": 58,
       "publishedAt": "2027-01-02"
     },
     {
@@ -297,13 +297,13 @@
       "publishedAt": "2027-01-01"
     },
     {
-      "id": "lob-kujhxj",
+      "id": "lob-g72n30",
       "platform": "Lobsters",
-      "title": "Thunderbolt: a runtime for the Bolt scripting language",
-      "summary": "Lobsters 硬核系统社区讨论（标签: plt, release，5 分 / 0 评论）。",
-      "url": "https://sr.ht/~sircmpwn/thunderbolt/",
+      "title": "Exposing the \"Blood\" language as marketing trash",
+      "summary": "Lobsters 硬核系统社区讨论（标签: programming，3 分 / 1 评论）。",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
       "topic": "科技与效率泛谈",
-      "engagementScore": 15,
+      "engagementScore": 11,
       "publishedAt": "2027-01-02"
     },
     {
@@ -342,36 +342,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 969,
-      "note": "Rust 合规公开接口并发抓取成功（969ms）"
+      "latencyMs": 264,
+      "note": "Rust 合规公开接口并发抓取成功（264ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 141,
-      "note": "Rust 合规公开接口并发抓取成功（141ms）"
+      "latencyMs": 102,
+      "note": "Rust 合规公开接口并发抓取成功（102ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 302,
-      "note": "Rust 合规公开接口并发抓取成功（302ms）"
+      "latencyMs": 151,
+      "note": "Rust 合规公开接口并发抓取成功（151ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 165,
-      "note": "Rust 合规公开接口并发抓取成功（165ms）"
+      "latencyMs": 156,
+      "note": "Rust 合规公开接口并发抓取成功（156ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 422,
-      "note": "Rust 合规公开接口并发抓取成功（422ms）"
+      "latencyMs": 2751,
+      "note": "Rust 合规公开接口并发抓取成功（2751ms）"
     }
   ]
 }
