@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:22:52Z",
+  "generatedAt": "2027-01-02T11:32:49Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.19,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 332.5
+    "avgSourceLatencyMs": 217.5
   },
   "sourceEfficiency": [
     {
@@ -22,15 +22,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 404,
-      "reliabilityScore": 99
+      "latencyMs": 61,
+      "reliabilityScore": 100
     },
     {
       "name": "Lean 4 Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 286,
+      "latencyMs": 178,
       "reliabilityScore": 100
     },
     {
@@ -38,15 +38,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 823,
-      "reliabilityScore": 98
+      "latencyMs": 512,
+      "reliabilityScore": 99
     },
     {
       "name": "Tailwind CSS Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 727,
+      "latencyMs": 514,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 43,
+      "latencyMs": 28,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 127,
+      "latencyMs": 75,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 124,
+      "latencyMs": 75,
       "reliabilityScore": 95
     },
     {
@@ -78,7 +78,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 773,
+      "latencyMs": 721,
       "reliabilityScore": 99
     },
     {
@@ -86,7 +86,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 9,
+      "latencyMs": 5,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 9,
+      "latencyMs": 6,
       "reliabilityScore": 95
     }
   ],
@@ -171,29 +171,29 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1148.75,
-      "topScore": 1700,
+      "avgEngagement": 1153.38,
+      "topScore": 1707,
       "topTitle": "What if the bottleneck is software demand, not supply?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 512.5,
-      "topScore": 967,
+      "avgEngagement": 524.75,
+      "topScore": 977,
       "topTitle": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in Amer"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 100.6,
+      "avgEngagement": 104.8,
       "topScore": 336,
       "topTitle": "Agents Don’t Hallucinate"
     },
     {
       "platform": "HuggingFace",
       "postCount": 5,
-      "avgEngagement": 79.0,
-      "topScore": 240,
+      "avgEngagement": 80.0,
+      "topScore": 245,
       "topTitle": "MetaEnv: Learning to Build an Agent-Native World"
     },
     {
