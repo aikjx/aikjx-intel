@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T075236Z",
-  "generatedAt": "2027-01-02T07:52:36Z",
+  "runId": "social-20270102T075729Z",
+  "generatedAt": "2027-01-02T07:57:29Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,40 +71,40 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（522 赞 / 1031 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（522 赞 / 1033 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2584,
+      "engagementScore": 2588,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（1107 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1108 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1641,
+      "engagementScore": 1642,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（571 赞 / 501 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（573 赞 / 501 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1573,
+      "engagementScore": 1575,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（483 赞 / 438 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（488 赞 / 440 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1359,
+      "engagementScore": 1368,
       "publishedAt": "2027-01-01"
     },
     {
@@ -134,7 +134,7 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 605,
+      "engagementScore": 610,
       "publishedAt": "2027-01-02"
     },
     {
@@ -151,10 +151,10 @@
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（415 赞 / 63 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（417 赞 / 63 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 541,
+      "engagementScore": 543,
       "publishedAt": "2027-01-02"
     },
     {
@@ -164,7 +164,7 @@
       "summary": "Trump (and Hegseth) could claim that country X was cloning werewolves to release in American cities as justification for bombing them, and the media would just report it straight.",
       "url": "https://fediscience.org/@petergleick/117890461439630750",
       "topic": "科技与效率泛谈",
-      "engagementScore": 444,
+      "engagementScore": 451,
       "publishedAt": "2027-01-02"
     },
     {
@@ -198,16 +198,6 @@
       "publishedAt": "2027-01-02"
     },
     {
-      "id": "masto-117890263079994741",
-      "platform": "Mastodon",
-      "title": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as",
-      "summary": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as soon as possible. Trump is desperately trying to maintain relevance by unleashing violence in the U.S. and abro",
-      "url": "https://mastodon.social/@heidilifeldman/117890263079994741",
-      "topic": "科技与效率泛谈",
-      "engagementScore": 276,
-      "publishedAt": "2027-01-02"
-    },
-    {
       "id": "hf-2612.39189",
       "platform": "HuggingFace",
       "title": "MetaEnv: Learning to Build an Agent-Native World",
@@ -226,6 +216,16 @@
       "topic": "科技与效率泛谈",
       "engagementScore": 140,
       "publishedAt": "2026-12-30"
+    },
+    {
+      "id": "masto-117890877401528545",
+      "platform": "Mastodon",
+      "title": "Ozymandias Greets You for Caturday # Caturday # CatsOfMastodon # CatsOfFediverse # digit",
+      "summary": "Ozymandias Greets You for Caturday # Caturday # CatsOfMastodon # CatsOfFediverse # digitalphotography # Ozzy # ozymandias # himilayancat # ragdollcat # closeup # stjohns # portland # nogenerativeai",
+      "url": "https://mastodon.social/@RicardoWang/117890877401528545",
+      "topic": "科技与效率泛谈",
+      "engagementScore": 95,
+      "publishedAt": "2027-01-02"
     },
     {
       "id": "v2-1269358",
@@ -294,7 +294,7 @@
       "summary": "agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂 时间紧任务重 ![1000023434](https://pub.mini-tools.uk/30-day/6b4e8f1b-5ba2-44e6-af68-686967860bed.png) 追踪最",
       "url": "https://www.v2ex.com/t/1269359",
       "topic": "科技与效率泛谈",
-      "engagementScore": 38,
+      "engagementScore": 40,
       "publishedAt": "2027-01-02"
     },
     {
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 334,
-      "note": "Rust 合规公开接口并发抓取成功（334ms）"
+      "latencyMs": 314,
+      "note": "Rust 合规公开接口并发抓取成功（314ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 177,
-      "note": "Rust 合规公开接口并发抓取成功（177ms）"
+      "latencyMs": 154,
+      "note": "Rust 合规公开接口并发抓取成功（154ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 488,
-      "note": "Rust 合规公开接口并发抓取成功（488ms）"
+      "latencyMs": 308,
+      "note": "Rust 合规公开接口并发抓取成功（308ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 155,
-      "note": "Rust 合规公开接口并发抓取成功（155ms）"
+      "latencyMs": 192,
+      "note": "Rust 合规公开接口并发抓取成功（192ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 815,
-      "note": "Rust 合规公开接口并发抓取成功（815ms）"
+      "latencyMs": 772,
+      "note": "Rust 合规公开接口并发抓取成功（772ms）"
     }
   ]
 }
