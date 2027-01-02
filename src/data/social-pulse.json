@@ -1,6 +1,6 @@
 {
-  "runId": "social-20270102T062317Z",
-  "generatedAt": "2027-01-02T06:23:17Z",
+  "runId": "social-20270102T063315Z",
+  "generatedAt": "2027-01-02T06:33:15Z",
   "mode": "auto-social",
   "overallTakeaway": "Rust 并发引擎本轮完成 28 条公开讨论聚类：最高关注聚焦在『科技与效率泛谈』（占比 71%），核心议题集中在自主编程 Agent、开源推理降本、形式化验证与工程可靠性。",
   "clusters": [
@@ -71,50 +71,50 @@
       "id": "hn-51146328",
       "platform": "Hacker News",
       "title": "Ask HN: What career will you switch to when AI replaces developers?",
-      "summary": "HN 首页热议（491 赞 / 987 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（499 赞 / 991 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51146328",
       "topic": "科技与效率泛谈",
-      "engagementScore": 2465,
+      "engagementScore": 2481,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51136885",
       "platform": "Hacker News",
       "title": "River-1-Base: 2.66T-parameter open-weight model",
-      "summary": "HN 首页热议（1096 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（1098 赞 / 267 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://river.ai/river-1-base",
       "topic": "大模型与本地开源算力",
-      "engagementScore": 1630,
+      "engagementScore": 1632,
       "publishedAt": "2026-12-31"
     },
     {
       "id": "hn-51147917",
       "platform": "Hacker News",
       "title": "What if the bottleneck is software demand, not supply?",
-      "summary": "HN 首页热议（552 赞 / 494 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（553 赞 / 495 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1540,
+      "engagementScore": 1543,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147014",
       "platform": "Hacker News",
       "title": "Ask HN: What tools are you using to avoid AI lock in?",
-      "summary": "HN 首页热议（446 赞 / 409 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（454 赞 / 414 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51147014",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1264,
+      "engagementScore": 1282,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51148915",
       "platform": "Hacker News",
       "title": "TRELLIS.3",
-      "summary": "HN 首页热议（759 赞 / 243 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（765 赞 / 243 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://microsoft.github.io/TRELLIS.3/",
       "topic": "科技与效率泛谈",
-      "engagementScore": 1245,
+      "engagementScore": 1251,
       "publishedAt": "2027-01-01"
     },
     {
@@ -124,27 +124,27 @@
       "summary": "Please enjoy the first cat photo of 2027, I assure you there will be others",
       "url": "https://mastodon.social/@scalzi/117889135013224516",
       "topic": "科技与效率泛谈",
-      "engagementScore": 795,
+      "engagementScore": 811,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51147905",
       "platform": "Hacker News",
       "title": "The frustrations of Show HN in the AI age",
-      "summary": "HN 首页热议（349 赞 / 212 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（350 赞 / 215 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://timjansen.id/p/feed/post/21",
       "topic": "科技与效率泛谈",
-      "engagementScore": 773,
+      "engagementScore": 780,
       "publishedAt": "2027-01-01"
     },
     {
       "id": "hn-51150413",
       "platform": "Hacker News",
       "title": "Tell HN: Travis CI shutting down by July 2027",
-      "summary": "HN 首页热议（370 赞 / 97 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（372 赞 / 97 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://news.ycombinator.com/item?id=51150413",
       "topic": "科技与效率泛谈",
-      "engagementScore": 564,
+      "engagementScore": 566,
       "publishedAt": "2027-01-01"
     },
     {
@@ -154,27 +154,27 @@
       "summary": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fundraiser tomorrow where they will pick up people's Christmas trees in a small town. And then guess where the trees",
       "url": "https://mastodon.social/@sundogplanets/117890080455705556",
       "topic": "科技与效率泛谈",
-      "engagementScore": 487,
+      "engagementScore": 495,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "hn-51155532",
       "platform": "Hacker News",
       "title": "Stewart Brand has died",
-      "summary": "HN 首页热议（313 赞 / 51 条评论），聚焦一线工程与 AI 实战。",
+      "summary": "HN 首页热议（330 赞 / 54 条评论），聚焦一线工程与 AI 实战。",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "topic": "科技与效率泛谈",
-      "engagementScore": 415,
+      "engagementScore": 438,
       "publishedAt": "2027-01-02"
     },
     {
       "id": "lob-ejjfrn",
       "platform": "Lobsters",
       "title": "The Mac I Want is Linux",
-      "summary": "Lobsters 硬核系统社区讨论（标签: linux, mac，96 分 / 42 评论）。",
+      "summary": "Lobsters 硬核系统社区讨论（标签: linux, mac，97 分 / 43 评论）。",
       "url": "https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/",
       "topic": "软件工程与基础架构",
-      "engagementScore": 372,
+      "engagementScore": 377,
       "publishedAt": "2026-12-31"
     },
     {
@@ -214,7 +214,7 @@
       "summary": "Donald Trump, Marco Rubio, Pete Hegseth - all should be impeached, convicted, removed as soon as possible. Trump is desperately trying to maintain relevance by unleashing violence in the U.S. and abro",
       "url": "https://mastodon.social/@heidilifeldman/117890263079994741",
       "topic": "科技与效率泛谈",
-      "engagementScore": 190,
+      "engagementScore": 200,
       "publishedAt": "2027-01-02"
     },
     {
@@ -224,7 +224,7 @@
       "summary": "The \"Mother of All Bombs is 21,600 pounds and about 30 feet long, and holds ~18,700 lb of H-6 high explosives. It is the largest and most powerful non-nuclear weapon that the US military has. Each bom",
       "url": "https://mastodon.social/@QasimRashid/117890309108010157",
       "topic": "科技与效率泛谈",
-      "engagementScore": 168,
+      "engagementScore": 179,
       "publishedAt": "2027-01-02"
     },
     {
@@ -304,7 +304,7 @@
       "summary": "![otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp](https://cdn.nodeimage.com/i/otLrU12LAzc0dpoMyWMcVKC5eICYfM7g.webp) 解决不了就只能注销账户了 这个京东实在是恶心 设备是红米 turbo5 用应用分身里",
       "url": "https://www.v2ex.com/t/1269361",
       "topic": "科技与效率泛谈",
-      "engagementScore": 48,
+      "engagementScore": 52,
       "publishedAt": "2027-01-02"
     },
     {
@@ -353,36 +353,36 @@
       "platform": "Hacker News",
       "status": "ok",
       "fetchedCount": 8,
-      "latencyMs": 217,
-      "note": "Rust 合规公开接口并发抓取成功（217ms）"
+      "latencyMs": 202,
+      "note": "Rust 合规公开接口并发抓取成功（202ms）"
     },
     {
       "platform": "HuggingFace",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 76,
-      "note": "Rust 合规公开接口并发抓取成功（76ms）"
+      "latencyMs": 62,
+      "note": "Rust 合规公开接口并发抓取成功（62ms）"
     },
     {
       "platform": "Lobsters",
       "status": "ok",
       "fetchedCount": 5,
-      "latencyMs": 215,
-      "note": "Rust 合规公开接口并发抓取成功（215ms）"
+      "latencyMs": 216,
+      "note": "Rust 合规公开接口并发抓取成功（216ms）"
     },
     {
       "platform": "V2EX",
       "status": "ok",
       "fetchedCount": 6,
-      "latencyMs": 69,
-      "note": "Rust 合规公开接口并发抓取成功（69ms）"
+      "latencyMs": 75,
+      "note": "Rust 合规公开接口并发抓取成功（75ms）"
     },
     {
       "platform": "Mastodon",
       "status": "ok",
       "fetchedCount": 4,
-      "latencyMs": 2549,
-      "note": "Rust 合规公开接口并发抓取成功（2549ms）"
+      "latencyMs": 430,
+      "note": "Rust 合规公开接口并发抓取成功（430ms）"
     }
   ]
 }
