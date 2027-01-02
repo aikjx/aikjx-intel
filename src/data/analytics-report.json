@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T08:33:26Z",
+  "generatedAt": "2027-01-02T08:43:18Z",
   "activeProfile": "zero-token",
   "effectiveMode": "zero-token",
   "tokenSpentThisRun": 0,
@@ -14,7 +14,7 @@
     "noiseReductionPct": 7.23,
     "activeSourcesOk": 10,
     "activeSourcesTotal": 10,
-    "avgSourceLatencyMs": 206.5
+    "avgSourceLatencyMs": 320.6
   },
   "sourceEfficiency": [
     {
@@ -22,7 +22,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 60,
+      "latencyMs": 247,
       "reliabilityScore": 100
     },
     {
@@ -30,15 +30,15 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 185,
-      "reliabilityScore": 100
+      "latencyMs": 412,
+      "reliabilityScore": 99
     },
     {
       "name": "uv Releases",
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 483,
+      "latencyMs": 648,
       "reliabilityScore": 99
     },
     {
@@ -46,7 +46,7 @@
       "kind": "github-releases",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 457,
+      "latencyMs": 610,
       "reliabilityScore": 99
     },
     {
@@ -54,7 +54,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 29,
+      "latencyMs": 76,
       "reliabilityScore": 100
     },
     {
@@ -62,7 +62,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 58,
+      "latencyMs": 139,
       "reliabilityScore": 95
     },
     {
@@ -70,7 +70,7 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 6,
+      "latencyMs": 16,
       "reliabilityScore": 95
     },
     {
@@ -78,15 +78,15 @@
       "kind": "physics-rss",
       "status": "ok",
       "fetchedCount": 2,
-      "latencyMs": 724,
-      "reliabilityScore": 99
+      "latencyMs": 953,
+      "reliabilityScore": 98
     },
     {
       "name": "arXiv cs.RO (World Models & Robotics)",
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 57,
+      "latencyMs": 52,
       "reliabilityScore": 95
     },
     {
@@ -94,7 +94,7 @@
       "kind": "arxiv-rss",
       "status": "ok",
       "fetchedCount": 0,
-      "latencyMs": 6,
+      "latencyMs": 53,
       "reliabilityScore": 95
     }
   ],
@@ -171,21 +171,21 @@
     {
       "platform": "Hacker News",
       "postCount": 8,
-      "avgEngagement": 1324.63,
-      "topScore": 2668,
+      "avgEngagement": 1329.5,
+      "topScore": 2681,
       "topTitle": "Ask HN: What career will you switch to when AI replaces developers?"
     },
     {
       "platform": "Mastodon",
       "postCount": 4,
-      "avgEngagement": 420.5,
-      "topScore": 654,
+      "avgEngagement": 376.25,
+      "topScore": 664,
       "topTitle": "Need a ridiculous silly thing to look forward to? My child's scout group is doing a fund"
     },
     {
       "platform": "Lobsters",
       "postCount": 5,
-      "avgEngagement": 173.2,
+      "avgEngagement": 164.8,
       "topScore": 383,
       "topTitle": "The Mac I Want is Linux"
     },
@@ -199,8 +199,8 @@
     {
       "platform": "V2EX",
       "postCount": 6,
-      "avgEngagement": 54.33,
-      "topScore": 82,
+      "avgEngagement": 54.67,
+      "topScore": 84,
       "topTitle": "一个自动标注难词的 实时翻译字幕 app，送兑换码"
     }
   ],
